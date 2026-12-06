@@ -33,6 +33,20 @@ PY
 
 Python 3.14 と3.15で、入力1,269例の戻り値、例外、引数と一時領域の前後を照合しました。
 
+## 固定資料と照合する
+
+リポジトリのルートで、ロックファイルに記録された依存物を導入します。
+次に、同梱した入力と元実装の観測を確認し、各 Python の実行結果を照合します。
+
+```sh
+npm ci --prefix packages/kernel --ignore-scripts --no-audit
+node tools/python-digest-value-vectors.mjs --check
+node tools/python-digest-value-conformance.test.mjs \
+  --python "$(python3.14 -c 'import sys; print(sys.executable)')" --check
+node tools/python-digest-value-conformance.test.mjs \
+  --python "$(python3.15 -c 'import sys; print(sys.executable)')" --check
+```
+
 ![接頭辞と値から検査値を求める手順](../diagrams/python-digest-value-api.png)
 
 [図の生成元](../diagrams/python-digest-value-api.mmd)
