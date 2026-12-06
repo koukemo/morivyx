@@ -1,6 +1,6 @@
 """Compare caller-supplied external evidence; no retrieval or authority check."""
 
-from canonical import TIMESTAMP, canonical_json
+from canonical import TIMESTAMP, UNDEFINED, _canonical_json, canonical_json
 from record_validation import GRAPH_ID
 from schema_validation import DIGEST, validate_graph_element
 
@@ -10,6 +10,36 @@ ISSUES = ["EXTERNAL_REFERENCE_INCOMPLETE", "EXTERNAL_DIGEST_RULE_UNSUPPORTED", "
           "EXTERNAL_TARGET_MISSING", "EXTERNAL_VERSION_CHANGED", "EXTERNAL_DIGEST_CHANGED"]
 RETRIEVAL_FIELDS = {"resolved": {"status", "comparedAt", "digest", "digestRule", "externalVersion"},
                     "missing": {"status", "comparedAt", "method"}, "unavailable": {"status", "comparedAt", "reason"}}
+
+
+def _spread_report_value(value):
+    """Copy the enumerable properties used by the Node report projections."""
+    if type(value) is dict:
+        return value.copy()
+    if type(value) is list:
+        return {str(index): child for index, child in enumerate(value)}
+    if type(value) is str:
+        units = value.encode("utf-16-le", "surrogatepass")
+        return {
+            str(offset // 2): units[offset:offset + 2].decode("utf-16-le", "surrogatepass")
+            for offset in range(0, len(units), 2)
+        }
+    return {}
+
+
+def _canonical_report_content(report):
+    # All original entry points validate the input before removing the root id.
+    _canonical_json(report, digest_contract=True)
+    if report is None:
+        raise TypeError("Cannot destructure property 'id' of 'report' as it is null.")
+    content = _spread_report_value(report)
+    content.pop("id", None)
+    return content
+
+
+def external_artifact_report_canonical_json(report=UNDEFINED, *_ignored):
+    """Return the original canonical projection with artifact lists in input order."""
+    return _canonical_json(_canonical_report_content(report), digest_contract=True)
 
 
 def mapping(value):
