@@ -49,22 +49,36 @@ def unicode_text(value):
 
 
 def timestamp_text(value):
+    return _timestamp_text(value)
+
+
+def _timestamp_text(value, *, digest_contract=False):
     match = TIMESTAMP.fullmatch(value)
     if not match:
         return value
     year, month, day, hour, minute, second = map(int, match.groups()[:6])
     fraction, zone, sign, offset_hour, offset_minute = match.groups()[6:]
     oh, om = int(offset_hour or 0), int(offset_minute or 0)
-    if om > 59 or oh > 14 or (oh == 14 and om):
+    invalid_zone = om > 59 or oh > 14 or (oh == 14 and om)
+    if invalid_zone and not digest_contract:
         raise ValueError("invalid time zone")
     # Gregorian leap years repeat every 400 years. Translate into datetime's
     # supported range to preserve the contract's year 0000 and boundary checks.
     translated_year = 400 + year % 400
-    local = datetime.datetime(translated_year, month, day, hour, minute, second)
+    try:
+        local = datetime.datetime(translated_year, month, day, hour, minute, second)
+    except ValueError:
+        if digest_contract:
+            raise TypeError(f"無効な日時です: {value}") from None
+        raise
+    if invalid_zone:
+        raise TypeError(f"無効な時間帯です: {value}")
     offset = (oh * 60 + om) * (-1 if sign == "-" else 1)
     utc = local - datetime.timedelta(minutes=offset if zone != "Z" else 0)
     utc_year = utc.year + year - translated_year
     if not 0 <= utc_year <= 9999:
+        if digest_contract:
+            raise TypeError(f"UTC変換後の年が4桁の範囲外です: {value}")
         raise ValueError("UTC year is outside the four-digit range")
     base = f"{utc_year:04d}-{utc.month:02d}-{utc.day:02d}T{utc.hour:02d}:{utc.minute:02d}:{utc.second:02d}"
     fraction = (fraction or "").rstrip("0")
@@ -77,6 +91,15 @@ def quote(value):
 
 def canonical_json(value):
     """Serialize supported logical values without depending on host map order."""
+    return _canonical_json(value)
+
+
+def _canonical_json(value, *, digest_contract=False):
+    normalize = _digest_unicode_text if digest_contract else unicode_text
+
+    def error(original, compatible):
+        return TypeError(compatible) if digest_contract else ValueError(original)
+
     output, active = [], set()
     operations = [("value", value)]
     while operations:
@@ -92,18 +115,19 @@ def canonical_json(value):
         elif type(current) is bool:
             output.append("true" if current else "false")
         elif type(current) is str:
-            output.append(quote(timestamp_text(unicode_text(current))))
+            output.append(quote(_timestamp_text(normalize(current), digest_contract=digest_contract)))
         elif type(current) in (int, float):
             if (type(current) is float and (
                 not math.isfinite(current) or not current.is_integer()
                 or (current == 0 and math.copysign(1, current) < 0)
             )) or abs(current) > 9007199254740991:
-                raise ValueError("expected a safe integer other than negative zero")
+                raise error("expected a safe integer other than negative zero",
+                            "canonical form は安全な整数だけを受け入れます。")
             output.append(str(int(current)))
         elif type(current) in (list, dict):
             identity = id(current)
             if identity in active:
-                raise ValueError("cyclic logical value")
+                raise error("cyclic logical value", "canonical form は循環参照を受け入れません。")
             active.add(identity)
             operations.append(("leave", identity))
             if type(current) is list:
@@ -115,9 +139,9 @@ def canonical_json(value):
             else:
                 normalized = {}
                 for key, child in current.items():
-                    key = unicode_text(key)
+                    key = normalize(key)
                     if key in normalized:
-                        raise ValueError("duplicate key after NFC normalization")
+                        raise error("duplicate key after NFC normalization", f"NFC 正規化後に重複する項目です: {key}")
                     normalized[key] = child
                 output.append("{")
                 operations.append(("text", "}"))
@@ -125,7 +149,9 @@ def canonical_json(value):
                     operations.append(("value", normalized[key]))
                     operations.append(("text", ("," if index else "") + quote(key) + ":"))
         else:
-            raise ValueError("unsupported logical value")
+            compatible = ("canonical form に変換できない値です: undefined" if current is UNDEFINED else
+                          "canonical form は論理値の対応表だけを受け入れます。")
+            raise error("unsupported logical value", compatible)
     return "".join(output)
 
 
@@ -214,6 +240,46 @@ class _Undefined:
 
 
 UNDEFINED = _Undefined()
+
+
+def _digest_unicode_text(value):
+    if type(value) is not str:
+        raise TypeError("canonical form の対応表は列挙可能な文字列data propertyだけを受け入れます。")
+    try:
+        return unicode_text(_helper_scalar_text(value))
+    except ValueError:
+        raise TypeError("canonical form は単独surrogateを含む文字列を受け入れません。") from None
+
+
+def _digest_prefix(value):
+    kind = type(value)
+    if kind is str:
+        return value.encode("utf-16-le", "surrogatepass")[::2]
+    if kind in (bytes, bytearray, memoryview):
+        return bytes(value)
+    if value is None or value is UNDEFINED:
+        received = _helper_string(value)
+    elif kind is bool:
+        received = f"type boolean ({_helper_string(value)})"
+    elif kind in (int, float):
+        negative_zero = kind is float and value == 0 and math.copysign(1, value) < 0
+        received = f"type number ({'-0' if negative_zero else _helper_string(value)})"
+    elif kind is list:
+        received = "an instance of Array"
+    else:
+        received = "an instance of Object"
+    error = TypeError('The "data" argument must be of type string or an instance of Buffer, '
+                      f"TypedArray, or DataView. Received {received}")
+    error.code = "ERR_INVALID_ARG_TYPE"
+    raise error
+
+
+def digest_value(prefix=UNDEFINED, value=UNDEFINED, *_ignored):
+    """Hash a raw byte or UTF-16 low-byte prefix and a canonical logical value."""
+    state = hashlib.sha256(_digest_prefix(prefix))
+    state.update(b"\0")
+    state.update(_canonical_json(value, digest_contract=True).encode("utf-8"))
+    return f"sha256:{state.hexdigest()}"
 
 
 def _helper_scalar_text(value):

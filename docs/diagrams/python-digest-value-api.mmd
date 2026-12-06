@@ -1,0 +1,8 @@
+flowchart TD
+    start["接頭辞と論理値を渡す"] --> prefix{"文字列かバイト列か"}
+    prefix -->|対象| encode["文字列の下位バイトまたは<br/>バイト列の内容を得る"]
+    prefix -->|対象外| prefixError["接頭辞の例外を返す"]
+    encode --> value{"論理値を正規化できるか"}
+    value -->|可| digest["接頭辞、値が0の1バイト、<br/>正規化した値から検査値を求める"]
+    value -->|不可| valueError["論理値の例外を返す"]
+    digest --> done["検査値を返す"]
