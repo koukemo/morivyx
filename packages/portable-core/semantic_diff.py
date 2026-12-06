@@ -4,9 +4,12 @@ Element revisions are caller declarations, not recomputed from element contents.
 Trace quality changes are supplied by the caller; this module runs no queries.
 """
 
-from canonical import (ENTRY_FIELDS, KINDS, UNDEFINED, _helper_property,
+from functools import cmp_to_key
+
+from canonical import (ENTRY_FIELDS, KINDS, UNDEFINED, _canonical_json, _helper_property,
                        _helper_string, _helper_text, canonical_json,
                        compare_unicode, digest, entry_key, unicode_text)
+from external_comparison import _canonical_report_content, _spread_report_value
 from record_validation import GRAPH_ID, text, timestamp
 from report_validation import TRACE_QUERIES, TRACE_STATUSES
 from schema_validation import DIGEST, STABLE_ID, PackageError, ValidationError
@@ -16,16 +19,17 @@ UNSET = object()
 INPUT = "SEMANTIC_DIFF_INPUT_INVALID"
 
 
+def _kind_index(value):
+    kind = _helper_property(value, "kind")
+    if type(kind) is not str or kind not in KINDS:
+        raise PackageError("SEMANTIC_DIFF_KIND_UNKNOWN", "/entries/kind",
+                           "未知の semantic diff 種別です: " + _helper_string(kind))
+    return KINDS.index(kind)
+
+
 def compare_semantic_diff_entries(left=UNDEFINED, right=UNDEFINED, *_ignored):
     """Compare kind order, then NFC text fields, retaining exact differences."""
-    kinds = []
-    for value in (left, right):
-        kind = _helper_property(value, "kind")
-        if type(kind) is not str or kind not in KINDS:
-            raise PackageError("SEMANTIC_DIFF_KIND_UNKNOWN", "/entries/kind",
-                               "未知の semantic diff 種別です: " + _helper_string(kind))
-        kinds.append(kind)
-    comparison = KINDS.index(kinds[0]) - KINDS.index(kinds[1])
+    comparison = _kind_index(left) - _kind_index(right)
     if comparison:
         return comparison
     for field in ENTRY_FIELDS:
@@ -34,6 +38,33 @@ def compare_semantic_diff_entries(left=UNDEFINED, right=UNDEFINED, *_ignored):
         if comparison != 0:
             return comparison
     return 0
+
+
+def semantic_diff_canonical_json(report=UNDEFINED, *_ignored):
+    """Return a canonical report with entries ordered by the original comparison."""
+    content = _canonical_report_content(report)
+    entries = content.get("entries", UNDEFINED)
+    if type(entries) is not list:
+        _helper_property(entries, "map")
+        raise TypeError("entries.map is not a function")
+
+    ordered = [_spread_report_value(entry) for entry in entries]
+    # The original validates every kind before sorting, including a single entry.
+    for entry in ordered:
+        _kind_index(entry)
+    ordered.sort(key=cmp_to_key(compare_semantic_diff_entries))
+    for index in range(1, len(ordered)):
+        if compare_semantic_diff_entries(ordered[index - 1], ordered[index]) == 0:
+            raise PackageError("SEMANTIC_DIFF_ENTRY_DUPLICATE", f"/entries/{index}",
+                               "semantic diffに同じ論理順序キーのentryが重複しています。")
+
+    content["entries"] = ordered
+    return _canonical_json(content, digest_contract=True)
+
+
+def migration_semantic_diff_canonical_json(report=UNDEFINED, *_ignored):
+    """Apply the same canonical entry ordering to a migration report."""
+    return semantic_diff_canonical_json(report)
 
 
 def fail(code, path):

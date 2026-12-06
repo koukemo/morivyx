@@ -3,7 +3,12 @@
 This does not recompute revisions or validate Schema, authority or waivers.
 """
 
-from canonical import canonical_json, unicode_text
+from functools import cmp_to_key
+
+from canonical import (
+    UNDEFINED, _canonical_json, _helper_property, canonical_json, compare_unicode, unicode_text,
+)
+from external_comparison import _canonical_report_content, _spread_report_value
 from record_validation import GRAPH_ID, text, timestamp
 from schema_validation import DIGEST, STABLE_ID, ValidationError
 
@@ -24,6 +29,36 @@ CHAINS = {
     "observation-triggered-change": [("derived_from", "target", "source", "core.learning", "derived_from"),
                                      ("triggers", "source", "target", None, "triggers")],
 }
+
+
+def _trace_report_array(value, expression):
+    if type(value) is not list:
+        _helper_property(value, "map")
+        raise TypeError(f"{expression}.map is not a function")
+    return value
+
+
+def trace_report_canonical_json(report=UNDEFINED, *_ignored):
+    """Canonicalize paths and missing labels using the original report rules."""
+    content = _canonical_report_content(report)
+    paths = _trace_report_array(content.get("paths", UNDEFINED), "paths")
+    projected = []
+    for path in paths:
+        hops = _trace_report_array(_helper_property(path, "hops"), "path.hops")
+        projected.append({"hops": [_spread_report_value(hop) for hop in hops]})
+
+    def compare_paths(left, right):
+        return compare_unicode(_canonical_json(left, digest_contract=True),
+                               _canonical_json(right, digest_contract=True))
+
+    projected.sort(key=cmp_to_key(compare_paths))
+    missing = set()
+    for item in _trace_report_array(content.get("missing", UNDEFINED), "content.missing"):
+        if type(item) is not str:
+            raise TypeError("expected a string")
+        missing.add(unicode_text(item))
+    content["paths"], content["missing"] = projected, sorted(missing)
+    return _canonical_json(content, digest_contract=True)
 
 
 def fail(code, path):
