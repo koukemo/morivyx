@@ -1,0 +1,11093 @@
+{
+  "format": "morivyx.digest-value-vectors/1",
+  "count": 1269,
+  "cases": [
+    {
+      "id": "digestValue/000",
+      "args": [
+        "",
+        null
+      ]
+    },
+    {
+      "id": "digestValue/001",
+      "args": [
+        "",
+        {
+          "label": "é"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/002",
+      "args": [
+        "",
+        [
+          1,
+          true
+        ]
+      ]
+    },
+    {
+      "id": "digestValue/003",
+      "args": [
+        "",
+        1.5
+      ]
+    },
+    {
+      "id": "digestValue/004",
+      "args": [
+        "test-domain",
+        null
+      ]
+    },
+    {
+      "id": "digestValue/005",
+      "args": [
+        "test-domain",
+        {
+          "label": "é"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/006",
+      "args": [
+        "test-domain",
+        [
+          1,
+          true
+        ]
+      ]
+    },
+    {
+      "id": "digestValue/007",
+      "args": [
+        "test-domain",
+        1.5
+      ]
+    },
+    {
+      "id": "digestValue/008",
+      "args": [
+        "é",
+        null
+      ]
+    },
+    {
+      "id": "digestValue/009",
+      "args": [
+        "é",
+        {
+          "label": "é"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/010",
+      "args": [
+        "é",
+        [
+          1,
+          true
+        ]
+      ]
+    },
+    {
+      "id": "digestValue/011",
+      "args": [
+        "é",
+        1.5
+      ]
+    },
+    {
+      "id": "digestValue/012",
+      "args": [
+        "𐀀",
+        null
+      ]
+    },
+    {
+      "id": "digestValue/013",
+      "args": [
+        "𐀀",
+        {
+          "label": "é"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/014",
+      "args": [
+        "𐀀",
+        [
+          1,
+          true
+        ]
+      ]
+    },
+    {
+      "id": "digestValue/015",
+      "args": [
+        "𐀀",
+        1.5
+      ]
+    },
+    {
+      "id": "digestValue/016",
+      "args": [
+        "\ud800",
+        null
+      ]
+    },
+    {
+      "id": "digestValue/017",
+      "args": [
+        "\ud800",
+        {
+          "label": "é"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/018",
+      "args": [
+        "\ud800",
+        [
+          1,
+          true
+        ]
+      ]
+    },
+    {
+      "id": "digestValue/019",
+      "args": [
+        "\ud800",
+        1.5
+      ]
+    },
+    {
+      "id": "digestValue/020",
+      "args": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "digestValue/021",
+      "args": [
+        null,
+        {
+          "label": "é"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/022",
+      "args": [
+        null,
+        [
+          1,
+          true
+        ]
+      ]
+    },
+    {
+      "id": "digestValue/023",
+      "args": [
+        null,
+        1.5
+      ]
+    },
+    {
+      "id": "digestValue/024",
+      "args": [
+        42,
+        null
+      ]
+    },
+    {
+      "id": "digestValue/025",
+      "args": [
+        42,
+        {
+          "label": "é"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/026",
+      "args": [
+        42,
+        [
+          1,
+          true
+        ]
+      ]
+    },
+    {
+      "id": "digestValue/027",
+      "args": [
+        42,
+        1.5
+      ]
+    },
+    {
+      "id": "digestValue/028",
+      "args": [
+        {
+          "$fixture": "bytes",
+          "hex": "6162"
+        },
+        null
+      ]
+    },
+    {
+      "id": "digestValue/029",
+      "args": [
+        {
+          "$fixture": "bytes",
+          "hex": "6162"
+        },
+        {
+          "label": "é"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/030",
+      "args": [
+        {
+          "$fixture": "bytes",
+          "hex": "6162"
+        },
+        [
+          1,
+          true
+        ]
+      ]
+    },
+    {
+      "id": "digestValue/031",
+      "args": [
+        {
+          "$fixture": "bytes",
+          "hex": "6162"
+        },
+        1.5
+      ]
+    },
+    {
+      "id": "digestValue/extended/0000",
+      "args": [
+        "",
+        null
+      ]
+    },
+    {
+      "id": "digestValue/extended/0001",
+      "args": [
+        "",
+        false
+      ]
+    },
+    {
+      "id": "digestValue/extended/0002",
+      "args": [
+        "",
+        true
+      ]
+    },
+    {
+      "id": "digestValue/extended/0003",
+      "args": [
+        "",
+        ""
+      ]
+    },
+    {
+      "id": "digestValue/extended/0004",
+      "args": [
+        "",
+        "a"
+      ]
+    },
+    {
+      "id": "digestValue/extended/0005",
+      "args": [
+        "",
+        "é"
+      ]
+    },
+    {
+      "id": "digestValue/extended/0006",
+      "args": [
+        "",
+        "é"
+      ]
+    },
+    {
+      "id": "digestValue/extended/0007",
+      "args": [
+        "",
+        "𐀀"
+      ]
+    },
+    {
+      "id": "digestValue/extended/0008",
+      "args": [
+        "",
+        "\ud800"
+      ]
+    },
+    {
+      "id": "digestValue/extended/0009",
+      "args": [
+        "",
+        "\udc00"
+      ]
+    },
+    {
+      "id": "digestValue/extended/0010",
+      "args": [
+        "",
+        0
+      ]
+    },
+    {
+      "id": "digestValue/extended/0011",
+      "args": [
+        "",
+        1
+      ]
+    },
+    {
+      "id": "digestValue/extended/0012",
+      "args": [
+        "",
+        -1
+      ]
+    },
+    {
+      "id": "digestValue/extended/0013",
+      "args": [
+        "",
+        9007199254740991
+      ]
+    },
+    {
+      "id": "digestValue/extended/0014",
+      "args": [
+        "",
+        -9007199254740991
+      ]
+    },
+    {
+      "id": "digestValue/extended/0015",
+      "args": [
+        "",
+        9007199254740992
+      ]
+    },
+    {
+      "id": "digestValue/extended/0016",
+      "args": [
+        "",
+        1.5
+      ]
+    },
+    {
+      "id": "digestValue/extended/0017",
+      "args": [
+        "",
+        {
+          "$fixture": "negative-zero"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0018",
+      "args": [
+        "",
+        {
+          "$fixture": "nan"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0019",
+      "args": [
+        "",
+        {
+          "$fixture": "infinity"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0020",
+      "args": [
+        "",
+        {
+          "$fixture": "negative-infinity"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0021",
+      "args": [
+        "",
+        {
+          "$fixture": "undefined"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0022",
+      "args": [
+        "",
+        []
+      ]
+    },
+    {
+      "id": "digestValue/extended/0023",
+      "args": [
+        "",
+        [
+          1,
+          true
+        ]
+      ]
+    },
+    {
+      "id": "digestValue/extended/0024",
+      "args": [
+        "",
+        [
+          null,
+          "é"
+        ]
+      ]
+    },
+    {
+      "id": "digestValue/extended/0025",
+      "args": [
+        "",
+        {}
+      ]
+    },
+    {
+      "id": "digestValue/extended/0026",
+      "args": [
+        "",
+        {
+          "label": "é"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0027",
+      "args": [
+        "",
+        {
+          "b": 2,
+          "a": 1
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0028",
+      "args": [
+        "",
+        {
+          "é": 1,
+          "é": 2
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0029",
+      "args": [
+        "",
+        {
+          "": 1,
+          "~x": 2
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0030",
+      "args": [
+        "",
+        {
+          "value": {
+            "$fixture": "undefined"
+          }
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0031",
+      "args": [
+        "",
+        {
+          "value": {
+            "$fixture": "negative-zero"
+          }
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0032",
+      "args": [
+        "",
+        {
+          "$fixture": "bytes",
+          "hex": "6162"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0033",
+      "args": [
+        "",
+        {
+          "$fixture": "cycle"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0034",
+      "args": [
+        "",
+        "2026-11-18T12:34:56.1200+01:30"
+      ]
+    },
+    {
+      "id": "digestValue/extended/0035",
+      "args": [
+        "",
+        "0000-01-01T00:00:00Z"
+      ]
+    },
+    {
+      "id": "digestValue/extended/0036",
+      "args": [
+        "",
+        "9999-12-31T23:59:59-14:00"
+      ]
+    },
+    {
+      "id": "digestValue/extended/0037",
+      "args": [
+        "test-domain",
+        null
+      ]
+    },
+    {
+      "id": "digestValue/extended/0038",
+      "args": [
+        "test-domain",
+        false
+      ]
+    },
+    {
+      "id": "digestValue/extended/0039",
+      "args": [
+        "test-domain",
+        true
+      ]
+    },
+    {
+      "id": "digestValue/extended/0040",
+      "args": [
+        "test-domain",
+        ""
+      ]
+    },
+    {
+      "id": "digestValue/extended/0041",
+      "args": [
+        "test-domain",
+        "a"
+      ]
+    },
+    {
+      "id": "digestValue/extended/0042",
+      "args": [
+        "test-domain",
+        "é"
+      ]
+    },
+    {
+      "id": "digestValue/extended/0043",
+      "args": [
+        "test-domain",
+        "é"
+      ]
+    },
+    {
+      "id": "digestValue/extended/0044",
+      "args": [
+        "test-domain",
+        "𐀀"
+      ]
+    },
+    {
+      "id": "digestValue/extended/0045",
+      "args": [
+        "test-domain",
+        "\ud800"
+      ]
+    },
+    {
+      "id": "digestValue/extended/0046",
+      "args": [
+        "test-domain",
+        "\udc00"
+      ]
+    },
+    {
+      "id": "digestValue/extended/0047",
+      "args": [
+        "test-domain",
+        0
+      ]
+    },
+    {
+      "id": "digestValue/extended/0048",
+      "args": [
+        "test-domain",
+        1
+      ]
+    },
+    {
+      "id": "digestValue/extended/0049",
+      "args": [
+        "test-domain",
+        -1
+      ]
+    },
+    {
+      "id": "digestValue/extended/0050",
+      "args": [
+        "test-domain",
+        9007199254740991
+      ]
+    },
+    {
+      "id": "digestValue/extended/0051",
+      "args": [
+        "test-domain",
+        -9007199254740991
+      ]
+    },
+    {
+      "id": "digestValue/extended/0052",
+      "args": [
+        "test-domain",
+        9007199254740992
+      ]
+    },
+    {
+      "id": "digestValue/extended/0053",
+      "args": [
+        "test-domain",
+        1.5
+      ]
+    },
+    {
+      "id": "digestValue/extended/0054",
+      "args": [
+        "test-domain",
+        {
+          "$fixture": "negative-zero"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0055",
+      "args": [
+        "test-domain",
+        {
+          "$fixture": "nan"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0056",
+      "args": [
+        "test-domain",
+        {
+          "$fixture": "infinity"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0057",
+      "args": [
+        "test-domain",
+        {
+          "$fixture": "negative-infinity"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0058",
+      "args": [
+        "test-domain",
+        {
+          "$fixture": "undefined"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0059",
+      "args": [
+        "test-domain",
+        []
+      ]
+    },
+    {
+      "id": "digestValue/extended/0060",
+      "args": [
+        "test-domain",
+        [
+          1,
+          true
+        ]
+      ]
+    },
+    {
+      "id": "digestValue/extended/0061",
+      "args": [
+        "test-domain",
+        [
+          null,
+          "é"
+        ]
+      ]
+    },
+    {
+      "id": "digestValue/extended/0062",
+      "args": [
+        "test-domain",
+        {}
+      ]
+    },
+    {
+      "id": "digestValue/extended/0063",
+      "args": [
+        "test-domain",
+        {
+          "label": "é"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0064",
+      "args": [
+        "test-domain",
+        {
+          "b": 2,
+          "a": 1
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0065",
+      "args": [
+        "test-domain",
+        {
+          "é": 1,
+          "é": 2
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0066",
+      "args": [
+        "test-domain",
+        {
+          "": 1,
+          "~x": 2
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0067",
+      "args": [
+        "test-domain",
+        {
+          "value": {
+            "$fixture": "undefined"
+          }
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0068",
+      "args": [
+        "test-domain",
+        {
+          "value": {
+            "$fixture": "negative-zero"
+          }
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0069",
+      "args": [
+        "test-domain",
+        {
+          "$fixture": "bytes",
+          "hex": "6162"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0070",
+      "args": [
+        "test-domain",
+        {
+          "$fixture": "cycle"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0071",
+      "args": [
+        "test-domain",
+        "2026-11-18T12:34:56.1200+01:30"
+      ]
+    },
+    {
+      "id": "digestValue/extended/0072",
+      "args": [
+        "test-domain",
+        "0000-01-01T00:00:00Z"
+      ]
+    },
+    {
+      "id": "digestValue/extended/0073",
+      "args": [
+        "test-domain",
+        "9999-12-31T23:59:59-14:00"
+      ]
+    },
+    {
+      "id": "digestValue/extended/0074",
+      "args": [
+        "morivyx:probe:v1",
+        null
+      ]
+    },
+    {
+      "id": "digestValue/extended/0075",
+      "args": [
+        "morivyx:probe:v1",
+        false
+      ]
+    },
+    {
+      "id": "digestValue/extended/0076",
+      "args": [
+        "morivyx:probe:v1",
+        true
+      ]
+    },
+    {
+      "id": "digestValue/extended/0077",
+      "args": [
+        "morivyx:probe:v1",
+        ""
+      ]
+    },
+    {
+      "id": "digestValue/extended/0078",
+      "args": [
+        "morivyx:probe:v1",
+        "a"
+      ]
+    },
+    {
+      "id": "digestValue/extended/0079",
+      "args": [
+        "morivyx:probe:v1",
+        "é"
+      ]
+    },
+    {
+      "id": "digestValue/extended/0080",
+      "args": [
+        "morivyx:probe:v1",
+        "é"
+      ]
+    },
+    {
+      "id": "digestValue/extended/0081",
+      "args": [
+        "morivyx:probe:v1",
+        "𐀀"
+      ]
+    },
+    {
+      "id": "digestValue/extended/0082",
+      "args": [
+        "morivyx:probe:v1",
+        "\ud800"
+      ]
+    },
+    {
+      "id": "digestValue/extended/0083",
+      "args": [
+        "morivyx:probe:v1",
+        "\udc00"
+      ]
+    },
+    {
+      "id": "digestValue/extended/0084",
+      "args": [
+        "morivyx:probe:v1",
+        0
+      ]
+    },
+    {
+      "id": "digestValue/extended/0085",
+      "args": [
+        "morivyx:probe:v1",
+        1
+      ]
+    },
+    {
+      "id": "digestValue/extended/0086",
+      "args": [
+        "morivyx:probe:v1",
+        -1
+      ]
+    },
+    {
+      "id": "digestValue/extended/0087",
+      "args": [
+        "morivyx:probe:v1",
+        9007199254740991
+      ]
+    },
+    {
+      "id": "digestValue/extended/0088",
+      "args": [
+        "morivyx:probe:v1",
+        -9007199254740991
+      ]
+    },
+    {
+      "id": "digestValue/extended/0089",
+      "args": [
+        "morivyx:probe:v1",
+        9007199254740992
+      ]
+    },
+    {
+      "id": "digestValue/extended/0090",
+      "args": [
+        "morivyx:probe:v1",
+        1.5
+      ]
+    },
+    {
+      "id": "digestValue/extended/0091",
+      "args": [
+        "morivyx:probe:v1",
+        {
+          "$fixture": "negative-zero"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0092",
+      "args": [
+        "morivyx:probe:v1",
+        {
+          "$fixture": "nan"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0093",
+      "args": [
+        "morivyx:probe:v1",
+        {
+          "$fixture": "infinity"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0094",
+      "args": [
+        "morivyx:probe:v1",
+        {
+          "$fixture": "negative-infinity"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0095",
+      "args": [
+        "morivyx:probe:v1",
+        {
+          "$fixture": "undefined"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0096",
+      "args": [
+        "morivyx:probe:v1",
+        []
+      ]
+    },
+    {
+      "id": "digestValue/extended/0097",
+      "args": [
+        "morivyx:probe:v1",
+        [
+          1,
+          true
+        ]
+      ]
+    },
+    {
+      "id": "digestValue/extended/0098",
+      "args": [
+        "morivyx:probe:v1",
+        [
+          null,
+          "é"
+        ]
+      ]
+    },
+    {
+      "id": "digestValue/extended/0099",
+      "args": [
+        "morivyx:probe:v1",
+        {}
+      ]
+    },
+    {
+      "id": "digestValue/extended/0100",
+      "args": [
+        "morivyx:probe:v1",
+        {
+          "label": "é"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0101",
+      "args": [
+        "morivyx:probe:v1",
+        {
+          "b": 2,
+          "a": 1
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0102",
+      "args": [
+        "morivyx:probe:v1",
+        {
+          "é": 1,
+          "é": 2
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0103",
+      "args": [
+        "morivyx:probe:v1",
+        {
+          "": 1,
+          "~x": 2
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0104",
+      "args": [
+        "morivyx:probe:v1",
+        {
+          "value": {
+            "$fixture": "undefined"
+          }
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0105",
+      "args": [
+        "morivyx:probe:v1",
+        {
+          "value": {
+            "$fixture": "negative-zero"
+          }
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0106",
+      "args": [
+        "morivyx:probe:v1",
+        {
+          "$fixture": "bytes",
+          "hex": "6162"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0107",
+      "args": [
+        "morivyx:probe:v1",
+        {
+          "$fixture": "cycle"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0108",
+      "args": [
+        "morivyx:probe:v1",
+        "2026-11-18T12:34:56.1200+01:30"
+      ]
+    },
+    {
+      "id": "digestValue/extended/0109",
+      "args": [
+        "morivyx:probe:v1",
+        "0000-01-01T00:00:00Z"
+      ]
+    },
+    {
+      "id": "digestValue/extended/0110",
+      "args": [
+        "morivyx:probe:v1",
+        "9999-12-31T23:59:59-14:00"
+      ]
+    },
+    {
+      "id": "digestValue/extended/0111",
+      "args": [
+        "é",
+        null
+      ]
+    },
+    {
+      "id": "digestValue/extended/0112",
+      "args": [
+        "é",
+        false
+      ]
+    },
+    {
+      "id": "digestValue/extended/0113",
+      "args": [
+        "é",
+        true
+      ]
+    },
+    {
+      "id": "digestValue/extended/0114",
+      "args": [
+        "é",
+        ""
+      ]
+    },
+    {
+      "id": "digestValue/extended/0115",
+      "args": [
+        "é",
+        "a"
+      ]
+    },
+    {
+      "id": "digestValue/extended/0116",
+      "args": [
+        "é",
+        "é"
+      ]
+    },
+    {
+      "id": "digestValue/extended/0117",
+      "args": [
+        "é",
+        "é"
+      ]
+    },
+    {
+      "id": "digestValue/extended/0118",
+      "args": [
+        "é",
+        "𐀀"
+      ]
+    },
+    {
+      "id": "digestValue/extended/0119",
+      "args": [
+        "é",
+        "\ud800"
+      ]
+    },
+    {
+      "id": "digestValue/extended/0120",
+      "args": [
+        "é",
+        "\udc00"
+      ]
+    },
+    {
+      "id": "digestValue/extended/0121",
+      "args": [
+        "é",
+        0
+      ]
+    },
+    {
+      "id": "digestValue/extended/0122",
+      "args": [
+        "é",
+        1
+      ]
+    },
+    {
+      "id": "digestValue/extended/0123",
+      "args": [
+        "é",
+        -1
+      ]
+    },
+    {
+      "id": "digestValue/extended/0124",
+      "args": [
+        "é",
+        9007199254740991
+      ]
+    },
+    {
+      "id": "digestValue/extended/0125",
+      "args": [
+        "é",
+        -9007199254740991
+      ]
+    },
+    {
+      "id": "digestValue/extended/0126",
+      "args": [
+        "é",
+        9007199254740992
+      ]
+    },
+    {
+      "id": "digestValue/extended/0127",
+      "args": [
+        "é",
+        1.5
+      ]
+    },
+    {
+      "id": "digestValue/extended/0128",
+      "args": [
+        "é",
+        {
+          "$fixture": "negative-zero"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0129",
+      "args": [
+        "é",
+        {
+          "$fixture": "nan"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0130",
+      "args": [
+        "é",
+        {
+          "$fixture": "infinity"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0131",
+      "args": [
+        "é",
+        {
+          "$fixture": "negative-infinity"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0132",
+      "args": [
+        "é",
+        {
+          "$fixture": "undefined"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0133",
+      "args": [
+        "é",
+        []
+      ]
+    },
+    {
+      "id": "digestValue/extended/0134",
+      "args": [
+        "é",
+        [
+          1,
+          true
+        ]
+      ]
+    },
+    {
+      "id": "digestValue/extended/0135",
+      "args": [
+        "é",
+        [
+          null,
+          "é"
+        ]
+      ]
+    },
+    {
+      "id": "digestValue/extended/0136",
+      "args": [
+        "é",
+        {}
+      ]
+    },
+    {
+      "id": "digestValue/extended/0137",
+      "args": [
+        "é",
+        {
+          "label": "é"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0138",
+      "args": [
+        "é",
+        {
+          "b": 2,
+          "a": 1
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0139",
+      "args": [
+        "é",
+        {
+          "é": 1,
+          "é": 2
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0140",
+      "args": [
+        "é",
+        {
+          "": 1,
+          "~x": 2
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0141",
+      "args": [
+        "é",
+        {
+          "value": {
+            "$fixture": "undefined"
+          }
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0142",
+      "args": [
+        "é",
+        {
+          "value": {
+            "$fixture": "negative-zero"
+          }
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0143",
+      "args": [
+        "é",
+        {
+          "$fixture": "bytes",
+          "hex": "6162"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0144",
+      "args": [
+        "é",
+        {
+          "$fixture": "cycle"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0145",
+      "args": [
+        "é",
+        "2026-11-18T12:34:56.1200+01:30"
+      ]
+    },
+    {
+      "id": "digestValue/extended/0146",
+      "args": [
+        "é",
+        "0000-01-01T00:00:00Z"
+      ]
+    },
+    {
+      "id": "digestValue/extended/0147",
+      "args": [
+        "é",
+        "9999-12-31T23:59:59-14:00"
+      ]
+    },
+    {
+      "id": "digestValue/extended/0148",
+      "args": [
+        "é",
+        null
+      ]
+    },
+    {
+      "id": "digestValue/extended/0149",
+      "args": [
+        "é",
+        false
+      ]
+    },
+    {
+      "id": "digestValue/extended/0150",
+      "args": [
+        "é",
+        true
+      ]
+    },
+    {
+      "id": "digestValue/extended/0151",
+      "args": [
+        "é",
+        ""
+      ]
+    },
+    {
+      "id": "digestValue/extended/0152",
+      "args": [
+        "é",
+        "a"
+      ]
+    },
+    {
+      "id": "digestValue/extended/0153",
+      "args": [
+        "é",
+        "é"
+      ]
+    },
+    {
+      "id": "digestValue/extended/0154",
+      "args": [
+        "é",
+        "é"
+      ]
+    },
+    {
+      "id": "digestValue/extended/0155",
+      "args": [
+        "é",
+        "𐀀"
+      ]
+    },
+    {
+      "id": "digestValue/extended/0156",
+      "args": [
+        "é",
+        "\ud800"
+      ]
+    },
+    {
+      "id": "digestValue/extended/0157",
+      "args": [
+        "é",
+        "\udc00"
+      ]
+    },
+    {
+      "id": "digestValue/extended/0158",
+      "args": [
+        "é",
+        0
+      ]
+    },
+    {
+      "id": "digestValue/extended/0159",
+      "args": [
+        "é",
+        1
+      ]
+    },
+    {
+      "id": "digestValue/extended/0160",
+      "args": [
+        "é",
+        -1
+      ]
+    },
+    {
+      "id": "digestValue/extended/0161",
+      "args": [
+        "é",
+        9007199254740991
+      ]
+    },
+    {
+      "id": "digestValue/extended/0162",
+      "args": [
+        "é",
+        -9007199254740991
+      ]
+    },
+    {
+      "id": "digestValue/extended/0163",
+      "args": [
+        "é",
+        9007199254740992
+      ]
+    },
+    {
+      "id": "digestValue/extended/0164",
+      "args": [
+        "é",
+        1.5
+      ]
+    },
+    {
+      "id": "digestValue/extended/0165",
+      "args": [
+        "é",
+        {
+          "$fixture": "negative-zero"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0166",
+      "args": [
+        "é",
+        {
+          "$fixture": "nan"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0167",
+      "args": [
+        "é",
+        {
+          "$fixture": "infinity"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0168",
+      "args": [
+        "é",
+        {
+          "$fixture": "negative-infinity"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0169",
+      "args": [
+        "é",
+        {
+          "$fixture": "undefined"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0170",
+      "args": [
+        "é",
+        []
+      ]
+    },
+    {
+      "id": "digestValue/extended/0171",
+      "args": [
+        "é",
+        [
+          1,
+          true
+        ]
+      ]
+    },
+    {
+      "id": "digestValue/extended/0172",
+      "args": [
+        "é",
+        [
+          null,
+          "é"
+        ]
+      ]
+    },
+    {
+      "id": "digestValue/extended/0173",
+      "args": [
+        "é",
+        {}
+      ]
+    },
+    {
+      "id": "digestValue/extended/0174",
+      "args": [
+        "é",
+        {
+          "label": "é"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0175",
+      "args": [
+        "é",
+        {
+          "b": 2,
+          "a": 1
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0176",
+      "args": [
+        "é",
+        {
+          "é": 1,
+          "é": 2
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0177",
+      "args": [
+        "é",
+        {
+          "": 1,
+          "~x": 2
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0178",
+      "args": [
+        "é",
+        {
+          "value": {
+            "$fixture": "undefined"
+          }
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0179",
+      "args": [
+        "é",
+        {
+          "value": {
+            "$fixture": "negative-zero"
+          }
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0180",
+      "args": [
+        "é",
+        {
+          "$fixture": "bytes",
+          "hex": "6162"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0181",
+      "args": [
+        "é",
+        {
+          "$fixture": "cycle"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0182",
+      "args": [
+        "é",
+        "2026-11-18T12:34:56.1200+01:30"
+      ]
+    },
+    {
+      "id": "digestValue/extended/0183",
+      "args": [
+        "é",
+        "0000-01-01T00:00:00Z"
+      ]
+    },
+    {
+      "id": "digestValue/extended/0184",
+      "args": [
+        "é",
+        "9999-12-31T23:59:59-14:00"
+      ]
+    },
+    {
+      "id": "digestValue/extended/0185",
+      "args": [
+        "Ā",
+        null
+      ]
+    },
+    {
+      "id": "digestValue/extended/0186",
+      "args": [
+        "Ā",
+        false
+      ]
+    },
+    {
+      "id": "digestValue/extended/0187",
+      "args": [
+        "Ā",
+        true
+      ]
+    },
+    {
+      "id": "digestValue/extended/0188",
+      "args": [
+        "Ā",
+        ""
+      ]
+    },
+    {
+      "id": "digestValue/extended/0189",
+      "args": [
+        "Ā",
+        "a"
+      ]
+    },
+    {
+      "id": "digestValue/extended/0190",
+      "args": [
+        "Ā",
+        "é"
+      ]
+    },
+    {
+      "id": "digestValue/extended/0191",
+      "args": [
+        "Ā",
+        "é"
+      ]
+    },
+    {
+      "id": "digestValue/extended/0192",
+      "args": [
+        "Ā",
+        "𐀀"
+      ]
+    },
+    {
+      "id": "digestValue/extended/0193",
+      "args": [
+        "Ā",
+        "\ud800"
+      ]
+    },
+    {
+      "id": "digestValue/extended/0194",
+      "args": [
+        "Ā",
+        "\udc00"
+      ]
+    },
+    {
+      "id": "digestValue/extended/0195",
+      "args": [
+        "Ā",
+        0
+      ]
+    },
+    {
+      "id": "digestValue/extended/0196",
+      "args": [
+        "Ā",
+        1
+      ]
+    },
+    {
+      "id": "digestValue/extended/0197",
+      "args": [
+        "Ā",
+        -1
+      ]
+    },
+    {
+      "id": "digestValue/extended/0198",
+      "args": [
+        "Ā",
+        9007199254740991
+      ]
+    },
+    {
+      "id": "digestValue/extended/0199",
+      "args": [
+        "Ā",
+        -9007199254740991
+      ]
+    },
+    {
+      "id": "digestValue/extended/0200",
+      "args": [
+        "Ā",
+        9007199254740992
+      ]
+    },
+    {
+      "id": "digestValue/extended/0201",
+      "args": [
+        "Ā",
+        1.5
+      ]
+    },
+    {
+      "id": "digestValue/extended/0202",
+      "args": [
+        "Ā",
+        {
+          "$fixture": "negative-zero"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0203",
+      "args": [
+        "Ā",
+        {
+          "$fixture": "nan"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0204",
+      "args": [
+        "Ā",
+        {
+          "$fixture": "infinity"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0205",
+      "args": [
+        "Ā",
+        {
+          "$fixture": "negative-infinity"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0206",
+      "args": [
+        "Ā",
+        {
+          "$fixture": "undefined"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0207",
+      "args": [
+        "Ā",
+        []
+      ]
+    },
+    {
+      "id": "digestValue/extended/0208",
+      "args": [
+        "Ā",
+        [
+          1,
+          true
+        ]
+      ]
+    },
+    {
+      "id": "digestValue/extended/0209",
+      "args": [
+        "Ā",
+        [
+          null,
+          "é"
+        ]
+      ]
+    },
+    {
+      "id": "digestValue/extended/0210",
+      "args": [
+        "Ā",
+        {}
+      ]
+    },
+    {
+      "id": "digestValue/extended/0211",
+      "args": [
+        "Ā",
+        {
+          "label": "é"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0212",
+      "args": [
+        "Ā",
+        {
+          "b": 2,
+          "a": 1
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0213",
+      "args": [
+        "Ā",
+        {
+          "é": 1,
+          "é": 2
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0214",
+      "args": [
+        "Ā",
+        {
+          "": 1,
+          "~x": 2
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0215",
+      "args": [
+        "Ā",
+        {
+          "value": {
+            "$fixture": "undefined"
+          }
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0216",
+      "args": [
+        "Ā",
+        {
+          "value": {
+            "$fixture": "negative-zero"
+          }
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0217",
+      "args": [
+        "Ā",
+        {
+          "$fixture": "bytes",
+          "hex": "6162"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0218",
+      "args": [
+        "Ā",
+        {
+          "$fixture": "cycle"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0219",
+      "args": [
+        "Ā",
+        "2026-11-18T12:34:56.1200+01:30"
+      ]
+    },
+    {
+      "id": "digestValue/extended/0220",
+      "args": [
+        "Ā",
+        "0000-01-01T00:00:00Z"
+      ]
+    },
+    {
+      "id": "digestValue/extended/0221",
+      "args": [
+        "Ā",
+        "9999-12-31T23:59:59-14:00"
+      ]
+    },
+    {
+      "id": "digestValue/extended/0222",
+      "args": [
+        "𐀀",
+        null
+      ]
+    },
+    {
+      "id": "digestValue/extended/0223",
+      "args": [
+        "𐀀",
+        false
+      ]
+    },
+    {
+      "id": "digestValue/extended/0224",
+      "args": [
+        "𐀀",
+        true
+      ]
+    },
+    {
+      "id": "digestValue/extended/0225",
+      "args": [
+        "𐀀",
+        ""
+      ]
+    },
+    {
+      "id": "digestValue/extended/0226",
+      "args": [
+        "𐀀",
+        "a"
+      ]
+    },
+    {
+      "id": "digestValue/extended/0227",
+      "args": [
+        "𐀀",
+        "é"
+      ]
+    },
+    {
+      "id": "digestValue/extended/0228",
+      "args": [
+        "𐀀",
+        "é"
+      ]
+    },
+    {
+      "id": "digestValue/extended/0229",
+      "args": [
+        "𐀀",
+        "𐀀"
+      ]
+    },
+    {
+      "id": "digestValue/extended/0230",
+      "args": [
+        "𐀀",
+        "\ud800"
+      ]
+    },
+    {
+      "id": "digestValue/extended/0231",
+      "args": [
+        "𐀀",
+        "\udc00"
+      ]
+    },
+    {
+      "id": "digestValue/extended/0232",
+      "args": [
+        "𐀀",
+        0
+      ]
+    },
+    {
+      "id": "digestValue/extended/0233",
+      "args": [
+        "𐀀",
+        1
+      ]
+    },
+    {
+      "id": "digestValue/extended/0234",
+      "args": [
+        "𐀀",
+        -1
+      ]
+    },
+    {
+      "id": "digestValue/extended/0235",
+      "args": [
+        "𐀀",
+        9007199254740991
+      ]
+    },
+    {
+      "id": "digestValue/extended/0236",
+      "args": [
+        "𐀀",
+        -9007199254740991
+      ]
+    },
+    {
+      "id": "digestValue/extended/0237",
+      "args": [
+        "𐀀",
+        9007199254740992
+      ]
+    },
+    {
+      "id": "digestValue/extended/0238",
+      "args": [
+        "𐀀",
+        1.5
+      ]
+    },
+    {
+      "id": "digestValue/extended/0239",
+      "args": [
+        "𐀀",
+        {
+          "$fixture": "negative-zero"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0240",
+      "args": [
+        "𐀀",
+        {
+          "$fixture": "nan"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0241",
+      "args": [
+        "𐀀",
+        {
+          "$fixture": "infinity"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0242",
+      "args": [
+        "𐀀",
+        {
+          "$fixture": "negative-infinity"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0243",
+      "args": [
+        "𐀀",
+        {
+          "$fixture": "undefined"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0244",
+      "args": [
+        "𐀀",
+        []
+      ]
+    },
+    {
+      "id": "digestValue/extended/0245",
+      "args": [
+        "𐀀",
+        [
+          1,
+          true
+        ]
+      ]
+    },
+    {
+      "id": "digestValue/extended/0246",
+      "args": [
+        "𐀀",
+        [
+          null,
+          "é"
+        ]
+      ]
+    },
+    {
+      "id": "digestValue/extended/0247",
+      "args": [
+        "𐀀",
+        {}
+      ]
+    },
+    {
+      "id": "digestValue/extended/0248",
+      "args": [
+        "𐀀",
+        {
+          "label": "é"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0249",
+      "args": [
+        "𐀀",
+        {
+          "b": 2,
+          "a": 1
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0250",
+      "args": [
+        "𐀀",
+        {
+          "é": 1,
+          "é": 2
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0251",
+      "args": [
+        "𐀀",
+        {
+          "": 1,
+          "~x": 2
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0252",
+      "args": [
+        "𐀀",
+        {
+          "value": {
+            "$fixture": "undefined"
+          }
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0253",
+      "args": [
+        "𐀀",
+        {
+          "value": {
+            "$fixture": "negative-zero"
+          }
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0254",
+      "args": [
+        "𐀀",
+        {
+          "$fixture": "bytes",
+          "hex": "6162"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0255",
+      "args": [
+        "𐀀",
+        {
+          "$fixture": "cycle"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0256",
+      "args": [
+        "𐀀",
+        "2026-11-18T12:34:56.1200+01:30"
+      ]
+    },
+    {
+      "id": "digestValue/extended/0257",
+      "args": [
+        "𐀀",
+        "0000-01-01T00:00:00Z"
+      ]
+    },
+    {
+      "id": "digestValue/extended/0258",
+      "args": [
+        "𐀀",
+        "9999-12-31T23:59:59-14:00"
+      ]
+    },
+    {
+      "id": "digestValue/extended/0259",
+      "args": [
+        "\ud800",
+        null
+      ]
+    },
+    {
+      "id": "digestValue/extended/0260",
+      "args": [
+        "\ud800",
+        false
+      ]
+    },
+    {
+      "id": "digestValue/extended/0261",
+      "args": [
+        "\ud800",
+        true
+      ]
+    },
+    {
+      "id": "digestValue/extended/0262",
+      "args": [
+        "\ud800",
+        ""
+      ]
+    },
+    {
+      "id": "digestValue/extended/0263",
+      "args": [
+        "\ud800",
+        "a"
+      ]
+    },
+    {
+      "id": "digestValue/extended/0264",
+      "args": [
+        "\ud800",
+        "é"
+      ]
+    },
+    {
+      "id": "digestValue/extended/0265",
+      "args": [
+        "\ud800",
+        "é"
+      ]
+    },
+    {
+      "id": "digestValue/extended/0266",
+      "args": [
+        "\ud800",
+        "𐀀"
+      ]
+    },
+    {
+      "id": "digestValue/extended/0267",
+      "args": [
+        "\ud800",
+        "\ud800"
+      ]
+    },
+    {
+      "id": "digestValue/extended/0268",
+      "args": [
+        "\ud800",
+        "\udc00"
+      ]
+    },
+    {
+      "id": "digestValue/extended/0269",
+      "args": [
+        "\ud800",
+        0
+      ]
+    },
+    {
+      "id": "digestValue/extended/0270",
+      "args": [
+        "\ud800",
+        1
+      ]
+    },
+    {
+      "id": "digestValue/extended/0271",
+      "args": [
+        "\ud800",
+        -1
+      ]
+    },
+    {
+      "id": "digestValue/extended/0272",
+      "args": [
+        "\ud800",
+        9007199254740991
+      ]
+    },
+    {
+      "id": "digestValue/extended/0273",
+      "args": [
+        "\ud800",
+        -9007199254740991
+      ]
+    },
+    {
+      "id": "digestValue/extended/0274",
+      "args": [
+        "\ud800",
+        9007199254740992
+      ]
+    },
+    {
+      "id": "digestValue/extended/0275",
+      "args": [
+        "\ud800",
+        1.5
+      ]
+    },
+    {
+      "id": "digestValue/extended/0276",
+      "args": [
+        "\ud800",
+        {
+          "$fixture": "negative-zero"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0277",
+      "args": [
+        "\ud800",
+        {
+          "$fixture": "nan"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0278",
+      "args": [
+        "\ud800",
+        {
+          "$fixture": "infinity"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0279",
+      "args": [
+        "\ud800",
+        {
+          "$fixture": "negative-infinity"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0280",
+      "args": [
+        "\ud800",
+        {
+          "$fixture": "undefined"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0281",
+      "args": [
+        "\ud800",
+        []
+      ]
+    },
+    {
+      "id": "digestValue/extended/0282",
+      "args": [
+        "\ud800",
+        [
+          1,
+          true
+        ]
+      ]
+    },
+    {
+      "id": "digestValue/extended/0283",
+      "args": [
+        "\ud800",
+        [
+          null,
+          "é"
+        ]
+      ]
+    },
+    {
+      "id": "digestValue/extended/0284",
+      "args": [
+        "\ud800",
+        {}
+      ]
+    },
+    {
+      "id": "digestValue/extended/0285",
+      "args": [
+        "\ud800",
+        {
+          "label": "é"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0286",
+      "args": [
+        "\ud800",
+        {
+          "b": 2,
+          "a": 1
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0287",
+      "args": [
+        "\ud800",
+        {
+          "é": 1,
+          "é": 2
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0288",
+      "args": [
+        "\ud800",
+        {
+          "": 1,
+          "~x": 2
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0289",
+      "args": [
+        "\ud800",
+        {
+          "value": {
+            "$fixture": "undefined"
+          }
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0290",
+      "args": [
+        "\ud800",
+        {
+          "value": {
+            "$fixture": "negative-zero"
+          }
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0291",
+      "args": [
+        "\ud800",
+        {
+          "$fixture": "bytes",
+          "hex": "6162"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0292",
+      "args": [
+        "\ud800",
+        {
+          "$fixture": "cycle"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0293",
+      "args": [
+        "\ud800",
+        "2026-11-18T12:34:56.1200+01:30"
+      ]
+    },
+    {
+      "id": "digestValue/extended/0294",
+      "args": [
+        "\ud800",
+        "0000-01-01T00:00:00Z"
+      ]
+    },
+    {
+      "id": "digestValue/extended/0295",
+      "args": [
+        "\ud800",
+        "9999-12-31T23:59:59-14:00"
+      ]
+    },
+    {
+      "id": "digestValue/extended/0296",
+      "args": [
+        "\udc00",
+        null
+      ]
+    },
+    {
+      "id": "digestValue/extended/0297",
+      "args": [
+        "\udc00",
+        false
+      ]
+    },
+    {
+      "id": "digestValue/extended/0298",
+      "args": [
+        "\udc00",
+        true
+      ]
+    },
+    {
+      "id": "digestValue/extended/0299",
+      "args": [
+        "\udc00",
+        ""
+      ]
+    },
+    {
+      "id": "digestValue/extended/0300",
+      "args": [
+        "\udc00",
+        "a"
+      ]
+    },
+    {
+      "id": "digestValue/extended/0301",
+      "args": [
+        "\udc00",
+        "é"
+      ]
+    },
+    {
+      "id": "digestValue/extended/0302",
+      "args": [
+        "\udc00",
+        "é"
+      ]
+    },
+    {
+      "id": "digestValue/extended/0303",
+      "args": [
+        "\udc00",
+        "𐀀"
+      ]
+    },
+    {
+      "id": "digestValue/extended/0304",
+      "args": [
+        "\udc00",
+        "\ud800"
+      ]
+    },
+    {
+      "id": "digestValue/extended/0305",
+      "args": [
+        "\udc00",
+        "\udc00"
+      ]
+    },
+    {
+      "id": "digestValue/extended/0306",
+      "args": [
+        "\udc00",
+        0
+      ]
+    },
+    {
+      "id": "digestValue/extended/0307",
+      "args": [
+        "\udc00",
+        1
+      ]
+    },
+    {
+      "id": "digestValue/extended/0308",
+      "args": [
+        "\udc00",
+        -1
+      ]
+    },
+    {
+      "id": "digestValue/extended/0309",
+      "args": [
+        "\udc00",
+        9007199254740991
+      ]
+    },
+    {
+      "id": "digestValue/extended/0310",
+      "args": [
+        "\udc00",
+        -9007199254740991
+      ]
+    },
+    {
+      "id": "digestValue/extended/0311",
+      "args": [
+        "\udc00",
+        9007199254740992
+      ]
+    },
+    {
+      "id": "digestValue/extended/0312",
+      "args": [
+        "\udc00",
+        1.5
+      ]
+    },
+    {
+      "id": "digestValue/extended/0313",
+      "args": [
+        "\udc00",
+        {
+          "$fixture": "negative-zero"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0314",
+      "args": [
+        "\udc00",
+        {
+          "$fixture": "nan"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0315",
+      "args": [
+        "\udc00",
+        {
+          "$fixture": "infinity"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0316",
+      "args": [
+        "\udc00",
+        {
+          "$fixture": "negative-infinity"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0317",
+      "args": [
+        "\udc00",
+        {
+          "$fixture": "undefined"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0318",
+      "args": [
+        "\udc00",
+        []
+      ]
+    },
+    {
+      "id": "digestValue/extended/0319",
+      "args": [
+        "\udc00",
+        [
+          1,
+          true
+        ]
+      ]
+    },
+    {
+      "id": "digestValue/extended/0320",
+      "args": [
+        "\udc00",
+        [
+          null,
+          "é"
+        ]
+      ]
+    },
+    {
+      "id": "digestValue/extended/0321",
+      "args": [
+        "\udc00",
+        {}
+      ]
+    },
+    {
+      "id": "digestValue/extended/0322",
+      "args": [
+        "\udc00",
+        {
+          "label": "é"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0323",
+      "args": [
+        "\udc00",
+        {
+          "b": 2,
+          "a": 1
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0324",
+      "args": [
+        "\udc00",
+        {
+          "é": 1,
+          "é": 2
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0325",
+      "args": [
+        "\udc00",
+        {
+          "": 1,
+          "~x": 2
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0326",
+      "args": [
+        "\udc00",
+        {
+          "value": {
+            "$fixture": "undefined"
+          }
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0327",
+      "args": [
+        "\udc00",
+        {
+          "value": {
+            "$fixture": "negative-zero"
+          }
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0328",
+      "args": [
+        "\udc00",
+        {
+          "$fixture": "bytes",
+          "hex": "6162"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0329",
+      "args": [
+        "\udc00",
+        {
+          "$fixture": "cycle"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0330",
+      "args": [
+        "\udc00",
+        "2026-11-18T12:34:56.1200+01:30"
+      ]
+    },
+    {
+      "id": "digestValue/extended/0331",
+      "args": [
+        "\udc00",
+        "0000-01-01T00:00:00Z"
+      ]
+    },
+    {
+      "id": "digestValue/extended/0332",
+      "args": [
+        "\udc00",
+        "9999-12-31T23:59:59-14:00"
+      ]
+    },
+    {
+      "id": "digestValue/extended/0333",
+      "args": [
+        "𐀀",
+        null
+      ]
+    },
+    {
+      "id": "digestValue/extended/0334",
+      "args": [
+        "𐀀",
+        false
+      ]
+    },
+    {
+      "id": "digestValue/extended/0335",
+      "args": [
+        "𐀀",
+        true
+      ]
+    },
+    {
+      "id": "digestValue/extended/0336",
+      "args": [
+        "𐀀",
+        ""
+      ]
+    },
+    {
+      "id": "digestValue/extended/0337",
+      "args": [
+        "𐀀",
+        "a"
+      ]
+    },
+    {
+      "id": "digestValue/extended/0338",
+      "args": [
+        "𐀀",
+        "é"
+      ]
+    },
+    {
+      "id": "digestValue/extended/0339",
+      "args": [
+        "𐀀",
+        "é"
+      ]
+    },
+    {
+      "id": "digestValue/extended/0340",
+      "args": [
+        "𐀀",
+        "𐀀"
+      ]
+    },
+    {
+      "id": "digestValue/extended/0341",
+      "args": [
+        "𐀀",
+        "\ud800"
+      ]
+    },
+    {
+      "id": "digestValue/extended/0342",
+      "args": [
+        "𐀀",
+        "\udc00"
+      ]
+    },
+    {
+      "id": "digestValue/extended/0343",
+      "args": [
+        "𐀀",
+        0
+      ]
+    },
+    {
+      "id": "digestValue/extended/0344",
+      "args": [
+        "𐀀",
+        1
+      ]
+    },
+    {
+      "id": "digestValue/extended/0345",
+      "args": [
+        "𐀀",
+        -1
+      ]
+    },
+    {
+      "id": "digestValue/extended/0346",
+      "args": [
+        "𐀀",
+        9007199254740991
+      ]
+    },
+    {
+      "id": "digestValue/extended/0347",
+      "args": [
+        "𐀀",
+        -9007199254740991
+      ]
+    },
+    {
+      "id": "digestValue/extended/0348",
+      "args": [
+        "𐀀",
+        9007199254740992
+      ]
+    },
+    {
+      "id": "digestValue/extended/0349",
+      "args": [
+        "𐀀",
+        1.5
+      ]
+    },
+    {
+      "id": "digestValue/extended/0350",
+      "args": [
+        "𐀀",
+        {
+          "$fixture": "negative-zero"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0351",
+      "args": [
+        "𐀀",
+        {
+          "$fixture": "nan"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0352",
+      "args": [
+        "𐀀",
+        {
+          "$fixture": "infinity"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0353",
+      "args": [
+        "𐀀",
+        {
+          "$fixture": "negative-infinity"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0354",
+      "args": [
+        "𐀀",
+        {
+          "$fixture": "undefined"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0355",
+      "args": [
+        "𐀀",
+        []
+      ]
+    },
+    {
+      "id": "digestValue/extended/0356",
+      "args": [
+        "𐀀",
+        [
+          1,
+          true
+        ]
+      ]
+    },
+    {
+      "id": "digestValue/extended/0357",
+      "args": [
+        "𐀀",
+        [
+          null,
+          "é"
+        ]
+      ]
+    },
+    {
+      "id": "digestValue/extended/0358",
+      "args": [
+        "𐀀",
+        {}
+      ]
+    },
+    {
+      "id": "digestValue/extended/0359",
+      "args": [
+        "𐀀",
+        {
+          "label": "é"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0360",
+      "args": [
+        "𐀀",
+        {
+          "b": 2,
+          "a": 1
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0361",
+      "args": [
+        "𐀀",
+        {
+          "é": 1,
+          "é": 2
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0362",
+      "args": [
+        "𐀀",
+        {
+          "": 1,
+          "~x": 2
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0363",
+      "args": [
+        "𐀀",
+        {
+          "value": {
+            "$fixture": "undefined"
+          }
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0364",
+      "args": [
+        "𐀀",
+        {
+          "value": {
+            "$fixture": "negative-zero"
+          }
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0365",
+      "args": [
+        "𐀀",
+        {
+          "$fixture": "bytes",
+          "hex": "6162"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0366",
+      "args": [
+        "𐀀",
+        {
+          "$fixture": "cycle"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0367",
+      "args": [
+        "𐀀",
+        "2026-11-18T12:34:56.1200+01:30"
+      ]
+    },
+    {
+      "id": "digestValue/extended/0368",
+      "args": [
+        "𐀀",
+        "0000-01-01T00:00:00Z"
+      ]
+    },
+    {
+      "id": "digestValue/extended/0369",
+      "args": [
+        "𐀀",
+        "9999-12-31T23:59:59-14:00"
+      ]
+    },
+    {
+      "id": "digestValue/extended/0370",
+      "args": [
+        "😀",
+        null
+      ]
+    },
+    {
+      "id": "digestValue/extended/0371",
+      "args": [
+        "😀",
+        false
+      ]
+    },
+    {
+      "id": "digestValue/extended/0372",
+      "args": [
+        "😀",
+        true
+      ]
+    },
+    {
+      "id": "digestValue/extended/0373",
+      "args": [
+        "😀",
+        ""
+      ]
+    },
+    {
+      "id": "digestValue/extended/0374",
+      "args": [
+        "😀",
+        "a"
+      ]
+    },
+    {
+      "id": "digestValue/extended/0375",
+      "args": [
+        "😀",
+        "é"
+      ]
+    },
+    {
+      "id": "digestValue/extended/0376",
+      "args": [
+        "😀",
+        "é"
+      ]
+    },
+    {
+      "id": "digestValue/extended/0377",
+      "args": [
+        "😀",
+        "𐀀"
+      ]
+    },
+    {
+      "id": "digestValue/extended/0378",
+      "args": [
+        "😀",
+        "\ud800"
+      ]
+    },
+    {
+      "id": "digestValue/extended/0379",
+      "args": [
+        "😀",
+        "\udc00"
+      ]
+    },
+    {
+      "id": "digestValue/extended/0380",
+      "args": [
+        "😀",
+        0
+      ]
+    },
+    {
+      "id": "digestValue/extended/0381",
+      "args": [
+        "😀",
+        1
+      ]
+    },
+    {
+      "id": "digestValue/extended/0382",
+      "args": [
+        "😀",
+        -1
+      ]
+    },
+    {
+      "id": "digestValue/extended/0383",
+      "args": [
+        "😀",
+        9007199254740991
+      ]
+    },
+    {
+      "id": "digestValue/extended/0384",
+      "args": [
+        "😀",
+        -9007199254740991
+      ]
+    },
+    {
+      "id": "digestValue/extended/0385",
+      "args": [
+        "😀",
+        9007199254740992
+      ]
+    },
+    {
+      "id": "digestValue/extended/0386",
+      "args": [
+        "😀",
+        1.5
+      ]
+    },
+    {
+      "id": "digestValue/extended/0387",
+      "args": [
+        "😀",
+        {
+          "$fixture": "negative-zero"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0388",
+      "args": [
+        "😀",
+        {
+          "$fixture": "nan"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0389",
+      "args": [
+        "😀",
+        {
+          "$fixture": "infinity"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0390",
+      "args": [
+        "😀",
+        {
+          "$fixture": "negative-infinity"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0391",
+      "args": [
+        "😀",
+        {
+          "$fixture": "undefined"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0392",
+      "args": [
+        "😀",
+        []
+      ]
+    },
+    {
+      "id": "digestValue/extended/0393",
+      "args": [
+        "😀",
+        [
+          1,
+          true
+        ]
+      ]
+    },
+    {
+      "id": "digestValue/extended/0394",
+      "args": [
+        "😀",
+        [
+          null,
+          "é"
+        ]
+      ]
+    },
+    {
+      "id": "digestValue/extended/0395",
+      "args": [
+        "😀",
+        {}
+      ]
+    },
+    {
+      "id": "digestValue/extended/0396",
+      "args": [
+        "😀",
+        {
+          "label": "é"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0397",
+      "args": [
+        "😀",
+        {
+          "b": 2,
+          "a": 1
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0398",
+      "args": [
+        "😀",
+        {
+          "é": 1,
+          "é": 2
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0399",
+      "args": [
+        "😀",
+        {
+          "": 1,
+          "~x": 2
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0400",
+      "args": [
+        "😀",
+        {
+          "value": {
+            "$fixture": "undefined"
+          }
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0401",
+      "args": [
+        "😀",
+        {
+          "value": {
+            "$fixture": "negative-zero"
+          }
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0402",
+      "args": [
+        "😀",
+        {
+          "$fixture": "bytes",
+          "hex": "6162"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0403",
+      "args": [
+        "😀",
+        {
+          "$fixture": "cycle"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0404",
+      "args": [
+        "😀",
+        "2026-11-18T12:34:56.1200+01:30"
+      ]
+    },
+    {
+      "id": "digestValue/extended/0405",
+      "args": [
+        "😀",
+        "0000-01-01T00:00:00Z"
+      ]
+    },
+    {
+      "id": "digestValue/extended/0406",
+      "args": [
+        "😀",
+        "9999-12-31T23:59:59-14:00"
+      ]
+    },
+    {
+      "id": "digestValue/extended/0407",
+      "args": [
+        "日本語",
+        null
+      ]
+    },
+    {
+      "id": "digestValue/extended/0408",
+      "args": [
+        "日本語",
+        false
+      ]
+    },
+    {
+      "id": "digestValue/extended/0409",
+      "args": [
+        "日本語",
+        true
+      ]
+    },
+    {
+      "id": "digestValue/extended/0410",
+      "args": [
+        "日本語",
+        ""
+      ]
+    },
+    {
+      "id": "digestValue/extended/0411",
+      "args": [
+        "日本語",
+        "a"
+      ]
+    },
+    {
+      "id": "digestValue/extended/0412",
+      "args": [
+        "日本語",
+        "é"
+      ]
+    },
+    {
+      "id": "digestValue/extended/0413",
+      "args": [
+        "日本語",
+        "é"
+      ]
+    },
+    {
+      "id": "digestValue/extended/0414",
+      "args": [
+        "日本語",
+        "𐀀"
+      ]
+    },
+    {
+      "id": "digestValue/extended/0415",
+      "args": [
+        "日本語",
+        "\ud800"
+      ]
+    },
+    {
+      "id": "digestValue/extended/0416",
+      "args": [
+        "日本語",
+        "\udc00"
+      ]
+    },
+    {
+      "id": "digestValue/extended/0417",
+      "args": [
+        "日本語",
+        0
+      ]
+    },
+    {
+      "id": "digestValue/extended/0418",
+      "args": [
+        "日本語",
+        1
+      ]
+    },
+    {
+      "id": "digestValue/extended/0419",
+      "args": [
+        "日本語",
+        -1
+      ]
+    },
+    {
+      "id": "digestValue/extended/0420",
+      "args": [
+        "日本語",
+        9007199254740991
+      ]
+    },
+    {
+      "id": "digestValue/extended/0421",
+      "args": [
+        "日本語",
+        -9007199254740991
+      ]
+    },
+    {
+      "id": "digestValue/extended/0422",
+      "args": [
+        "日本語",
+        9007199254740992
+      ]
+    },
+    {
+      "id": "digestValue/extended/0423",
+      "args": [
+        "日本語",
+        1.5
+      ]
+    },
+    {
+      "id": "digestValue/extended/0424",
+      "args": [
+        "日本語",
+        {
+          "$fixture": "negative-zero"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0425",
+      "args": [
+        "日本語",
+        {
+          "$fixture": "nan"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0426",
+      "args": [
+        "日本語",
+        {
+          "$fixture": "infinity"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0427",
+      "args": [
+        "日本語",
+        {
+          "$fixture": "negative-infinity"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0428",
+      "args": [
+        "日本語",
+        {
+          "$fixture": "undefined"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0429",
+      "args": [
+        "日本語",
+        []
+      ]
+    },
+    {
+      "id": "digestValue/extended/0430",
+      "args": [
+        "日本語",
+        [
+          1,
+          true
+        ]
+      ]
+    },
+    {
+      "id": "digestValue/extended/0431",
+      "args": [
+        "日本語",
+        [
+          null,
+          "é"
+        ]
+      ]
+    },
+    {
+      "id": "digestValue/extended/0432",
+      "args": [
+        "日本語",
+        {}
+      ]
+    },
+    {
+      "id": "digestValue/extended/0433",
+      "args": [
+        "日本語",
+        {
+          "label": "é"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0434",
+      "args": [
+        "日本語",
+        {
+          "b": 2,
+          "a": 1
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0435",
+      "args": [
+        "日本語",
+        {
+          "é": 1,
+          "é": 2
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0436",
+      "args": [
+        "日本語",
+        {
+          "": 1,
+          "~x": 2
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0437",
+      "args": [
+        "日本語",
+        {
+          "value": {
+            "$fixture": "undefined"
+          }
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0438",
+      "args": [
+        "日本語",
+        {
+          "value": {
+            "$fixture": "negative-zero"
+          }
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0439",
+      "args": [
+        "日本語",
+        {
+          "$fixture": "bytes",
+          "hex": "6162"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0440",
+      "args": [
+        "日本語",
+        {
+          "$fixture": "cycle"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0441",
+      "args": [
+        "日本語",
+        "2026-11-18T12:34:56.1200+01:30"
+      ]
+    },
+    {
+      "id": "digestValue/extended/0442",
+      "args": [
+        "日本語",
+        "0000-01-01T00:00:00Z"
+      ]
+    },
+    {
+      "id": "digestValue/extended/0443",
+      "args": [
+        "日本語",
+        "9999-12-31T23:59:59-14:00"
+      ]
+    },
+    {
+      "id": "digestValue/extended/0444",
+      "args": [
+        "\u0000",
+        null
+      ]
+    },
+    {
+      "id": "digestValue/extended/0445",
+      "args": [
+        "\u0000",
+        false
+      ]
+    },
+    {
+      "id": "digestValue/extended/0446",
+      "args": [
+        "\u0000",
+        true
+      ]
+    },
+    {
+      "id": "digestValue/extended/0447",
+      "args": [
+        "\u0000",
+        ""
+      ]
+    },
+    {
+      "id": "digestValue/extended/0448",
+      "args": [
+        "\u0000",
+        "a"
+      ]
+    },
+    {
+      "id": "digestValue/extended/0449",
+      "args": [
+        "\u0000",
+        "é"
+      ]
+    },
+    {
+      "id": "digestValue/extended/0450",
+      "args": [
+        "\u0000",
+        "é"
+      ]
+    },
+    {
+      "id": "digestValue/extended/0451",
+      "args": [
+        "\u0000",
+        "𐀀"
+      ]
+    },
+    {
+      "id": "digestValue/extended/0452",
+      "args": [
+        "\u0000",
+        "\ud800"
+      ]
+    },
+    {
+      "id": "digestValue/extended/0453",
+      "args": [
+        "\u0000",
+        "\udc00"
+      ]
+    },
+    {
+      "id": "digestValue/extended/0454",
+      "args": [
+        "\u0000",
+        0
+      ]
+    },
+    {
+      "id": "digestValue/extended/0455",
+      "args": [
+        "\u0000",
+        1
+      ]
+    },
+    {
+      "id": "digestValue/extended/0456",
+      "args": [
+        "\u0000",
+        -1
+      ]
+    },
+    {
+      "id": "digestValue/extended/0457",
+      "args": [
+        "\u0000",
+        9007199254740991
+      ]
+    },
+    {
+      "id": "digestValue/extended/0458",
+      "args": [
+        "\u0000",
+        -9007199254740991
+      ]
+    },
+    {
+      "id": "digestValue/extended/0459",
+      "args": [
+        "\u0000",
+        9007199254740992
+      ]
+    },
+    {
+      "id": "digestValue/extended/0460",
+      "args": [
+        "\u0000",
+        1.5
+      ]
+    },
+    {
+      "id": "digestValue/extended/0461",
+      "args": [
+        "\u0000",
+        {
+          "$fixture": "negative-zero"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0462",
+      "args": [
+        "\u0000",
+        {
+          "$fixture": "nan"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0463",
+      "args": [
+        "\u0000",
+        {
+          "$fixture": "infinity"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0464",
+      "args": [
+        "\u0000",
+        {
+          "$fixture": "negative-infinity"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0465",
+      "args": [
+        "\u0000",
+        {
+          "$fixture": "undefined"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0466",
+      "args": [
+        "\u0000",
+        []
+      ]
+    },
+    {
+      "id": "digestValue/extended/0467",
+      "args": [
+        "\u0000",
+        [
+          1,
+          true
+        ]
+      ]
+    },
+    {
+      "id": "digestValue/extended/0468",
+      "args": [
+        "\u0000",
+        [
+          null,
+          "é"
+        ]
+      ]
+    },
+    {
+      "id": "digestValue/extended/0469",
+      "args": [
+        "\u0000",
+        {}
+      ]
+    },
+    {
+      "id": "digestValue/extended/0470",
+      "args": [
+        "\u0000",
+        {
+          "label": "é"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0471",
+      "args": [
+        "\u0000",
+        {
+          "b": 2,
+          "a": 1
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0472",
+      "args": [
+        "\u0000",
+        {
+          "é": 1,
+          "é": 2
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0473",
+      "args": [
+        "\u0000",
+        {
+          "": 1,
+          "~x": 2
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0474",
+      "args": [
+        "\u0000",
+        {
+          "value": {
+            "$fixture": "undefined"
+          }
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0475",
+      "args": [
+        "\u0000",
+        {
+          "value": {
+            "$fixture": "negative-zero"
+          }
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0476",
+      "args": [
+        "\u0000",
+        {
+          "$fixture": "bytes",
+          "hex": "6162"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0477",
+      "args": [
+        "\u0000",
+        {
+          "$fixture": "cycle"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0478",
+      "args": [
+        "\u0000",
+        "2026-11-18T12:34:56.1200+01:30"
+      ]
+    },
+    {
+      "id": "digestValue/extended/0479",
+      "args": [
+        "\u0000",
+        "0000-01-01T00:00:00Z"
+      ]
+    },
+    {
+      "id": "digestValue/extended/0480",
+      "args": [
+        "\u0000",
+        "9999-12-31T23:59:59-14:00"
+      ]
+    },
+    {
+      "id": "digestValue/extended/0481",
+      "args": [
+        "a\u0000b",
+        null
+      ]
+    },
+    {
+      "id": "digestValue/extended/0482",
+      "args": [
+        "a\u0000b",
+        false
+      ]
+    },
+    {
+      "id": "digestValue/extended/0483",
+      "args": [
+        "a\u0000b",
+        true
+      ]
+    },
+    {
+      "id": "digestValue/extended/0484",
+      "args": [
+        "a\u0000b",
+        ""
+      ]
+    },
+    {
+      "id": "digestValue/extended/0485",
+      "args": [
+        "a\u0000b",
+        "a"
+      ]
+    },
+    {
+      "id": "digestValue/extended/0486",
+      "args": [
+        "a\u0000b",
+        "é"
+      ]
+    },
+    {
+      "id": "digestValue/extended/0487",
+      "args": [
+        "a\u0000b",
+        "é"
+      ]
+    },
+    {
+      "id": "digestValue/extended/0488",
+      "args": [
+        "a\u0000b",
+        "𐀀"
+      ]
+    },
+    {
+      "id": "digestValue/extended/0489",
+      "args": [
+        "a\u0000b",
+        "\ud800"
+      ]
+    },
+    {
+      "id": "digestValue/extended/0490",
+      "args": [
+        "a\u0000b",
+        "\udc00"
+      ]
+    },
+    {
+      "id": "digestValue/extended/0491",
+      "args": [
+        "a\u0000b",
+        0
+      ]
+    },
+    {
+      "id": "digestValue/extended/0492",
+      "args": [
+        "a\u0000b",
+        1
+      ]
+    },
+    {
+      "id": "digestValue/extended/0493",
+      "args": [
+        "a\u0000b",
+        -1
+      ]
+    },
+    {
+      "id": "digestValue/extended/0494",
+      "args": [
+        "a\u0000b",
+        9007199254740991
+      ]
+    },
+    {
+      "id": "digestValue/extended/0495",
+      "args": [
+        "a\u0000b",
+        -9007199254740991
+      ]
+    },
+    {
+      "id": "digestValue/extended/0496",
+      "args": [
+        "a\u0000b",
+        9007199254740992
+      ]
+    },
+    {
+      "id": "digestValue/extended/0497",
+      "args": [
+        "a\u0000b",
+        1.5
+      ]
+    },
+    {
+      "id": "digestValue/extended/0498",
+      "args": [
+        "a\u0000b",
+        {
+          "$fixture": "negative-zero"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0499",
+      "args": [
+        "a\u0000b",
+        {
+          "$fixture": "nan"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0500",
+      "args": [
+        "a\u0000b",
+        {
+          "$fixture": "infinity"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0501",
+      "args": [
+        "a\u0000b",
+        {
+          "$fixture": "negative-infinity"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0502",
+      "args": [
+        "a\u0000b",
+        {
+          "$fixture": "undefined"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0503",
+      "args": [
+        "a\u0000b",
+        []
+      ]
+    },
+    {
+      "id": "digestValue/extended/0504",
+      "args": [
+        "a\u0000b",
+        [
+          1,
+          true
+        ]
+      ]
+    },
+    {
+      "id": "digestValue/extended/0505",
+      "args": [
+        "a\u0000b",
+        [
+          null,
+          "é"
+        ]
+      ]
+    },
+    {
+      "id": "digestValue/extended/0506",
+      "args": [
+        "a\u0000b",
+        {}
+      ]
+    },
+    {
+      "id": "digestValue/extended/0507",
+      "args": [
+        "a\u0000b",
+        {
+          "label": "é"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0508",
+      "args": [
+        "a\u0000b",
+        {
+          "b": 2,
+          "a": 1
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0509",
+      "args": [
+        "a\u0000b",
+        {
+          "é": 1,
+          "é": 2
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0510",
+      "args": [
+        "a\u0000b",
+        {
+          "": 1,
+          "~x": 2
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0511",
+      "args": [
+        "a\u0000b",
+        {
+          "value": {
+            "$fixture": "undefined"
+          }
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0512",
+      "args": [
+        "a\u0000b",
+        {
+          "value": {
+            "$fixture": "negative-zero"
+          }
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0513",
+      "args": [
+        "a\u0000b",
+        {
+          "$fixture": "bytes",
+          "hex": "6162"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0514",
+      "args": [
+        "a\u0000b",
+        {
+          "$fixture": "cycle"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0515",
+      "args": [
+        "a\u0000b",
+        "2026-11-18T12:34:56.1200+01:30"
+      ]
+    },
+    {
+      "id": "digestValue/extended/0516",
+      "args": [
+        "a\u0000b",
+        "0000-01-01T00:00:00Z"
+      ]
+    },
+    {
+      "id": "digestValue/extended/0517",
+      "args": [
+        "a\u0000b",
+        "9999-12-31T23:59:59-14:00"
+      ]
+    },
+    {
+      "id": "digestValue/extended/0518",
+      "args": [
+        " a ",
+        null
+      ]
+    },
+    {
+      "id": "digestValue/extended/0519",
+      "args": [
+        " a ",
+        false
+      ]
+    },
+    {
+      "id": "digestValue/extended/0520",
+      "args": [
+        " a ",
+        true
+      ]
+    },
+    {
+      "id": "digestValue/extended/0521",
+      "args": [
+        " a ",
+        ""
+      ]
+    },
+    {
+      "id": "digestValue/extended/0522",
+      "args": [
+        " a ",
+        "a"
+      ]
+    },
+    {
+      "id": "digestValue/extended/0523",
+      "args": [
+        " a ",
+        "é"
+      ]
+    },
+    {
+      "id": "digestValue/extended/0524",
+      "args": [
+        " a ",
+        "é"
+      ]
+    },
+    {
+      "id": "digestValue/extended/0525",
+      "args": [
+        " a ",
+        "𐀀"
+      ]
+    },
+    {
+      "id": "digestValue/extended/0526",
+      "args": [
+        " a ",
+        "\ud800"
+      ]
+    },
+    {
+      "id": "digestValue/extended/0527",
+      "args": [
+        " a ",
+        "\udc00"
+      ]
+    },
+    {
+      "id": "digestValue/extended/0528",
+      "args": [
+        " a ",
+        0
+      ]
+    },
+    {
+      "id": "digestValue/extended/0529",
+      "args": [
+        " a ",
+        1
+      ]
+    },
+    {
+      "id": "digestValue/extended/0530",
+      "args": [
+        " a ",
+        -1
+      ]
+    },
+    {
+      "id": "digestValue/extended/0531",
+      "args": [
+        " a ",
+        9007199254740991
+      ]
+    },
+    {
+      "id": "digestValue/extended/0532",
+      "args": [
+        " a ",
+        -9007199254740991
+      ]
+    },
+    {
+      "id": "digestValue/extended/0533",
+      "args": [
+        " a ",
+        9007199254740992
+      ]
+    },
+    {
+      "id": "digestValue/extended/0534",
+      "args": [
+        " a ",
+        1.5
+      ]
+    },
+    {
+      "id": "digestValue/extended/0535",
+      "args": [
+        " a ",
+        {
+          "$fixture": "negative-zero"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0536",
+      "args": [
+        " a ",
+        {
+          "$fixture": "nan"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0537",
+      "args": [
+        " a ",
+        {
+          "$fixture": "infinity"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0538",
+      "args": [
+        " a ",
+        {
+          "$fixture": "negative-infinity"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0539",
+      "args": [
+        " a ",
+        {
+          "$fixture": "undefined"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0540",
+      "args": [
+        " a ",
+        []
+      ]
+    },
+    {
+      "id": "digestValue/extended/0541",
+      "args": [
+        " a ",
+        [
+          1,
+          true
+        ]
+      ]
+    },
+    {
+      "id": "digestValue/extended/0542",
+      "args": [
+        " a ",
+        [
+          null,
+          "é"
+        ]
+      ]
+    },
+    {
+      "id": "digestValue/extended/0543",
+      "args": [
+        " a ",
+        {}
+      ]
+    },
+    {
+      "id": "digestValue/extended/0544",
+      "args": [
+        " a ",
+        {
+          "label": "é"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0545",
+      "args": [
+        " a ",
+        {
+          "b": 2,
+          "a": 1
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0546",
+      "args": [
+        " a ",
+        {
+          "é": 1,
+          "é": 2
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0547",
+      "args": [
+        " a ",
+        {
+          "": 1,
+          "~x": 2
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0548",
+      "args": [
+        " a ",
+        {
+          "value": {
+            "$fixture": "undefined"
+          }
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0549",
+      "args": [
+        " a ",
+        {
+          "value": {
+            "$fixture": "negative-zero"
+          }
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0550",
+      "args": [
+        " a ",
+        {
+          "$fixture": "bytes",
+          "hex": "6162"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0551",
+      "args": [
+        " a ",
+        {
+          "$fixture": "cycle"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0552",
+      "args": [
+        " a ",
+        "2026-11-18T12:34:56.1200+01:30"
+      ]
+    },
+    {
+      "id": "digestValue/extended/0553",
+      "args": [
+        " a ",
+        "0000-01-01T00:00:00Z"
+      ]
+    },
+    {
+      "id": "digestValue/extended/0554",
+      "args": [
+        " a ",
+        "9999-12-31T23:59:59-14:00"
+      ]
+    },
+    {
+      "id": "digestValue/extended/0555",
+      "args": [
+        "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        null
+      ]
+    },
+    {
+      "id": "digestValue/extended/0556",
+      "args": [
+        "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        false
+      ]
+    },
+    {
+      "id": "digestValue/extended/0557",
+      "args": [
+        "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        true
+      ]
+    },
+    {
+      "id": "digestValue/extended/0558",
+      "args": [
+        "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        ""
+      ]
+    },
+    {
+      "id": "digestValue/extended/0559",
+      "args": [
+        "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "a"
+      ]
+    },
+    {
+      "id": "digestValue/extended/0560",
+      "args": [
+        "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "é"
+      ]
+    },
+    {
+      "id": "digestValue/extended/0561",
+      "args": [
+        "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "é"
+      ]
+    },
+    {
+      "id": "digestValue/extended/0562",
+      "args": [
+        "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "𐀀"
+      ]
+    },
+    {
+      "id": "digestValue/extended/0563",
+      "args": [
+        "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "\ud800"
+      ]
+    },
+    {
+      "id": "digestValue/extended/0564",
+      "args": [
+        "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "\udc00"
+      ]
+    },
+    {
+      "id": "digestValue/extended/0565",
+      "args": [
+        "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        0
+      ]
+    },
+    {
+      "id": "digestValue/extended/0566",
+      "args": [
+        "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        1
+      ]
+    },
+    {
+      "id": "digestValue/extended/0567",
+      "args": [
+        "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        -1
+      ]
+    },
+    {
+      "id": "digestValue/extended/0568",
+      "args": [
+        "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        9007199254740991
+      ]
+    },
+    {
+      "id": "digestValue/extended/0569",
+      "args": [
+        "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        -9007199254740991
+      ]
+    },
+    {
+      "id": "digestValue/extended/0570",
+      "args": [
+        "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        9007199254740992
+      ]
+    },
+    {
+      "id": "digestValue/extended/0571",
+      "args": [
+        "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        1.5
+      ]
+    },
+    {
+      "id": "digestValue/extended/0572",
+      "args": [
+        "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        {
+          "$fixture": "negative-zero"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0573",
+      "args": [
+        "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        {
+          "$fixture": "nan"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0574",
+      "args": [
+        "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        {
+          "$fixture": "infinity"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0575",
+      "args": [
+        "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        {
+          "$fixture": "negative-infinity"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0576",
+      "args": [
+        "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        {
+          "$fixture": "undefined"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0577",
+      "args": [
+        "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        []
+      ]
+    },
+    {
+      "id": "digestValue/extended/0578",
+      "args": [
+        "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        [
+          1,
+          true
+        ]
+      ]
+    },
+    {
+      "id": "digestValue/extended/0579",
+      "args": [
+        "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        [
+          null,
+          "é"
+        ]
+      ]
+    },
+    {
+      "id": "digestValue/extended/0580",
+      "args": [
+        "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        {}
+      ]
+    },
+    {
+      "id": "digestValue/extended/0581",
+      "args": [
+        "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        {
+          "label": "é"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0582",
+      "args": [
+        "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        {
+          "b": 2,
+          "a": 1
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0583",
+      "args": [
+        "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        {
+          "é": 1,
+          "é": 2
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0584",
+      "args": [
+        "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        {
+          "": 1,
+          "~x": 2
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0585",
+      "args": [
+        "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        {
+          "value": {
+            "$fixture": "undefined"
+          }
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0586",
+      "args": [
+        "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        {
+          "value": {
+            "$fixture": "negative-zero"
+          }
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0587",
+      "args": [
+        "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        {
+          "$fixture": "bytes",
+          "hex": "6162"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0588",
+      "args": [
+        "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        {
+          "$fixture": "cycle"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0589",
+      "args": [
+        "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "2026-11-18T12:34:56.1200+01:30"
+      ]
+    },
+    {
+      "id": "digestValue/extended/0590",
+      "args": [
+        "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "0000-01-01T00:00:00Z"
+      ]
+    },
+    {
+      "id": "digestValue/extended/0591",
+      "args": [
+        "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "9999-12-31T23:59:59-14:00"
+      ]
+    },
+    {
+      "id": "digestValue/extended/0592",
+      "args": [
+        {
+          "$fixture": "bytes",
+          "hex": ""
+        },
+        null
+      ]
+    },
+    {
+      "id": "digestValue/extended/0593",
+      "args": [
+        {
+          "$fixture": "bytes",
+          "hex": ""
+        },
+        false
+      ]
+    },
+    {
+      "id": "digestValue/extended/0594",
+      "args": [
+        {
+          "$fixture": "bytes",
+          "hex": ""
+        },
+        true
+      ]
+    },
+    {
+      "id": "digestValue/extended/0595",
+      "args": [
+        {
+          "$fixture": "bytes",
+          "hex": ""
+        },
+        ""
+      ]
+    },
+    {
+      "id": "digestValue/extended/0596",
+      "args": [
+        {
+          "$fixture": "bytes",
+          "hex": ""
+        },
+        "a"
+      ]
+    },
+    {
+      "id": "digestValue/extended/0597",
+      "args": [
+        {
+          "$fixture": "bytes",
+          "hex": ""
+        },
+        "é"
+      ]
+    },
+    {
+      "id": "digestValue/extended/0598",
+      "args": [
+        {
+          "$fixture": "bytes",
+          "hex": ""
+        },
+        "é"
+      ]
+    },
+    {
+      "id": "digestValue/extended/0599",
+      "args": [
+        {
+          "$fixture": "bytes",
+          "hex": ""
+        },
+        "𐀀"
+      ]
+    },
+    {
+      "id": "digestValue/extended/0600",
+      "args": [
+        {
+          "$fixture": "bytes",
+          "hex": ""
+        },
+        "\ud800"
+      ]
+    },
+    {
+      "id": "digestValue/extended/0601",
+      "args": [
+        {
+          "$fixture": "bytes",
+          "hex": ""
+        },
+        "\udc00"
+      ]
+    },
+    {
+      "id": "digestValue/extended/0602",
+      "args": [
+        {
+          "$fixture": "bytes",
+          "hex": ""
+        },
+        0
+      ]
+    },
+    {
+      "id": "digestValue/extended/0603",
+      "args": [
+        {
+          "$fixture": "bytes",
+          "hex": ""
+        },
+        1
+      ]
+    },
+    {
+      "id": "digestValue/extended/0604",
+      "args": [
+        {
+          "$fixture": "bytes",
+          "hex": ""
+        },
+        -1
+      ]
+    },
+    {
+      "id": "digestValue/extended/0605",
+      "args": [
+        {
+          "$fixture": "bytes",
+          "hex": ""
+        },
+        9007199254740991
+      ]
+    },
+    {
+      "id": "digestValue/extended/0606",
+      "args": [
+        {
+          "$fixture": "bytes",
+          "hex": ""
+        },
+        -9007199254740991
+      ]
+    },
+    {
+      "id": "digestValue/extended/0607",
+      "args": [
+        {
+          "$fixture": "bytes",
+          "hex": ""
+        },
+        9007199254740992
+      ]
+    },
+    {
+      "id": "digestValue/extended/0608",
+      "args": [
+        {
+          "$fixture": "bytes",
+          "hex": ""
+        },
+        1.5
+      ]
+    },
+    {
+      "id": "digestValue/extended/0609",
+      "args": [
+        {
+          "$fixture": "bytes",
+          "hex": ""
+        },
+        {
+          "$fixture": "negative-zero"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0610",
+      "args": [
+        {
+          "$fixture": "bytes",
+          "hex": ""
+        },
+        {
+          "$fixture": "nan"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0611",
+      "args": [
+        {
+          "$fixture": "bytes",
+          "hex": ""
+        },
+        {
+          "$fixture": "infinity"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0612",
+      "args": [
+        {
+          "$fixture": "bytes",
+          "hex": ""
+        },
+        {
+          "$fixture": "negative-infinity"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0613",
+      "args": [
+        {
+          "$fixture": "bytes",
+          "hex": ""
+        },
+        {
+          "$fixture": "undefined"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0614",
+      "args": [
+        {
+          "$fixture": "bytes",
+          "hex": ""
+        },
+        []
+      ]
+    },
+    {
+      "id": "digestValue/extended/0615",
+      "args": [
+        {
+          "$fixture": "bytes",
+          "hex": ""
+        },
+        [
+          1,
+          true
+        ]
+      ]
+    },
+    {
+      "id": "digestValue/extended/0616",
+      "args": [
+        {
+          "$fixture": "bytes",
+          "hex": ""
+        },
+        [
+          null,
+          "é"
+        ]
+      ]
+    },
+    {
+      "id": "digestValue/extended/0617",
+      "args": [
+        {
+          "$fixture": "bytes",
+          "hex": ""
+        },
+        {}
+      ]
+    },
+    {
+      "id": "digestValue/extended/0618",
+      "args": [
+        {
+          "$fixture": "bytes",
+          "hex": ""
+        },
+        {
+          "label": "é"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0619",
+      "args": [
+        {
+          "$fixture": "bytes",
+          "hex": ""
+        },
+        {
+          "b": 2,
+          "a": 1
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0620",
+      "args": [
+        {
+          "$fixture": "bytes",
+          "hex": ""
+        },
+        {
+          "é": 1,
+          "é": 2
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0621",
+      "args": [
+        {
+          "$fixture": "bytes",
+          "hex": ""
+        },
+        {
+          "": 1,
+          "~x": 2
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0622",
+      "args": [
+        {
+          "$fixture": "bytes",
+          "hex": ""
+        },
+        {
+          "value": {
+            "$fixture": "undefined"
+          }
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0623",
+      "args": [
+        {
+          "$fixture": "bytes",
+          "hex": ""
+        },
+        {
+          "value": {
+            "$fixture": "negative-zero"
+          }
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0624",
+      "args": [
+        {
+          "$fixture": "bytes",
+          "hex": ""
+        },
+        {
+          "$fixture": "bytes",
+          "hex": "6162"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0625",
+      "args": [
+        {
+          "$fixture": "bytes",
+          "hex": ""
+        },
+        {
+          "$fixture": "cycle"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0626",
+      "args": [
+        {
+          "$fixture": "bytes",
+          "hex": ""
+        },
+        "2026-11-18T12:34:56.1200+01:30"
+      ]
+    },
+    {
+      "id": "digestValue/extended/0627",
+      "args": [
+        {
+          "$fixture": "bytes",
+          "hex": ""
+        },
+        "0000-01-01T00:00:00Z"
+      ]
+    },
+    {
+      "id": "digestValue/extended/0628",
+      "args": [
+        {
+          "$fixture": "bytes",
+          "hex": ""
+        },
+        "9999-12-31T23:59:59-14:00"
+      ]
+    },
+    {
+      "id": "digestValue/extended/0629",
+      "args": [
+        {
+          "$fixture": "bytes",
+          "hex": "6162"
+        },
+        null
+      ]
+    },
+    {
+      "id": "digestValue/extended/0630",
+      "args": [
+        {
+          "$fixture": "bytes",
+          "hex": "6162"
+        },
+        false
+      ]
+    },
+    {
+      "id": "digestValue/extended/0631",
+      "args": [
+        {
+          "$fixture": "bytes",
+          "hex": "6162"
+        },
+        true
+      ]
+    },
+    {
+      "id": "digestValue/extended/0632",
+      "args": [
+        {
+          "$fixture": "bytes",
+          "hex": "6162"
+        },
+        ""
+      ]
+    },
+    {
+      "id": "digestValue/extended/0633",
+      "args": [
+        {
+          "$fixture": "bytes",
+          "hex": "6162"
+        },
+        "a"
+      ]
+    },
+    {
+      "id": "digestValue/extended/0634",
+      "args": [
+        {
+          "$fixture": "bytes",
+          "hex": "6162"
+        },
+        "é"
+      ]
+    },
+    {
+      "id": "digestValue/extended/0635",
+      "args": [
+        {
+          "$fixture": "bytes",
+          "hex": "6162"
+        },
+        "é"
+      ]
+    },
+    {
+      "id": "digestValue/extended/0636",
+      "args": [
+        {
+          "$fixture": "bytes",
+          "hex": "6162"
+        },
+        "𐀀"
+      ]
+    },
+    {
+      "id": "digestValue/extended/0637",
+      "args": [
+        {
+          "$fixture": "bytes",
+          "hex": "6162"
+        },
+        "\ud800"
+      ]
+    },
+    {
+      "id": "digestValue/extended/0638",
+      "args": [
+        {
+          "$fixture": "bytes",
+          "hex": "6162"
+        },
+        "\udc00"
+      ]
+    },
+    {
+      "id": "digestValue/extended/0639",
+      "args": [
+        {
+          "$fixture": "bytes",
+          "hex": "6162"
+        },
+        0
+      ]
+    },
+    {
+      "id": "digestValue/extended/0640",
+      "args": [
+        {
+          "$fixture": "bytes",
+          "hex": "6162"
+        },
+        1
+      ]
+    },
+    {
+      "id": "digestValue/extended/0641",
+      "args": [
+        {
+          "$fixture": "bytes",
+          "hex": "6162"
+        },
+        -1
+      ]
+    },
+    {
+      "id": "digestValue/extended/0642",
+      "args": [
+        {
+          "$fixture": "bytes",
+          "hex": "6162"
+        },
+        9007199254740991
+      ]
+    },
+    {
+      "id": "digestValue/extended/0643",
+      "args": [
+        {
+          "$fixture": "bytes",
+          "hex": "6162"
+        },
+        -9007199254740991
+      ]
+    },
+    {
+      "id": "digestValue/extended/0644",
+      "args": [
+        {
+          "$fixture": "bytes",
+          "hex": "6162"
+        },
+        9007199254740992
+      ]
+    },
+    {
+      "id": "digestValue/extended/0645",
+      "args": [
+        {
+          "$fixture": "bytes",
+          "hex": "6162"
+        },
+        1.5
+      ]
+    },
+    {
+      "id": "digestValue/extended/0646",
+      "args": [
+        {
+          "$fixture": "bytes",
+          "hex": "6162"
+        },
+        {
+          "$fixture": "negative-zero"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0647",
+      "args": [
+        {
+          "$fixture": "bytes",
+          "hex": "6162"
+        },
+        {
+          "$fixture": "nan"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0648",
+      "args": [
+        {
+          "$fixture": "bytes",
+          "hex": "6162"
+        },
+        {
+          "$fixture": "infinity"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0649",
+      "args": [
+        {
+          "$fixture": "bytes",
+          "hex": "6162"
+        },
+        {
+          "$fixture": "negative-infinity"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0650",
+      "args": [
+        {
+          "$fixture": "bytes",
+          "hex": "6162"
+        },
+        {
+          "$fixture": "undefined"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0651",
+      "args": [
+        {
+          "$fixture": "bytes",
+          "hex": "6162"
+        },
+        []
+      ]
+    },
+    {
+      "id": "digestValue/extended/0652",
+      "args": [
+        {
+          "$fixture": "bytes",
+          "hex": "6162"
+        },
+        [
+          1,
+          true
+        ]
+      ]
+    },
+    {
+      "id": "digestValue/extended/0653",
+      "args": [
+        {
+          "$fixture": "bytes",
+          "hex": "6162"
+        },
+        [
+          null,
+          "é"
+        ]
+      ]
+    },
+    {
+      "id": "digestValue/extended/0654",
+      "args": [
+        {
+          "$fixture": "bytes",
+          "hex": "6162"
+        },
+        {}
+      ]
+    },
+    {
+      "id": "digestValue/extended/0655",
+      "args": [
+        {
+          "$fixture": "bytes",
+          "hex": "6162"
+        },
+        {
+          "label": "é"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0656",
+      "args": [
+        {
+          "$fixture": "bytes",
+          "hex": "6162"
+        },
+        {
+          "b": 2,
+          "a": 1
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0657",
+      "args": [
+        {
+          "$fixture": "bytes",
+          "hex": "6162"
+        },
+        {
+          "é": 1,
+          "é": 2
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0658",
+      "args": [
+        {
+          "$fixture": "bytes",
+          "hex": "6162"
+        },
+        {
+          "": 1,
+          "~x": 2
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0659",
+      "args": [
+        {
+          "$fixture": "bytes",
+          "hex": "6162"
+        },
+        {
+          "value": {
+            "$fixture": "undefined"
+          }
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0660",
+      "args": [
+        {
+          "$fixture": "bytes",
+          "hex": "6162"
+        },
+        {
+          "value": {
+            "$fixture": "negative-zero"
+          }
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0661",
+      "args": [
+        {
+          "$fixture": "bytes",
+          "hex": "6162"
+        },
+        {
+          "$fixture": "bytes",
+          "hex": "6162"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0662",
+      "args": [
+        {
+          "$fixture": "bytes",
+          "hex": "6162"
+        },
+        {
+          "$fixture": "cycle"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0663",
+      "args": [
+        {
+          "$fixture": "bytes",
+          "hex": "6162"
+        },
+        "2026-11-18T12:34:56.1200+01:30"
+      ]
+    },
+    {
+      "id": "digestValue/extended/0664",
+      "args": [
+        {
+          "$fixture": "bytes",
+          "hex": "6162"
+        },
+        "0000-01-01T00:00:00Z"
+      ]
+    },
+    {
+      "id": "digestValue/extended/0665",
+      "args": [
+        {
+          "$fixture": "bytes",
+          "hex": "6162"
+        },
+        "9999-12-31T23:59:59-14:00"
+      ]
+    },
+    {
+      "id": "digestValue/extended/0666",
+      "args": [
+        {
+          "$fixture": "bytes",
+          "hex": "00ff80c3a9"
+        },
+        null
+      ]
+    },
+    {
+      "id": "digestValue/extended/0667",
+      "args": [
+        {
+          "$fixture": "bytes",
+          "hex": "00ff80c3a9"
+        },
+        false
+      ]
+    },
+    {
+      "id": "digestValue/extended/0668",
+      "args": [
+        {
+          "$fixture": "bytes",
+          "hex": "00ff80c3a9"
+        },
+        true
+      ]
+    },
+    {
+      "id": "digestValue/extended/0669",
+      "args": [
+        {
+          "$fixture": "bytes",
+          "hex": "00ff80c3a9"
+        },
+        ""
+      ]
+    },
+    {
+      "id": "digestValue/extended/0670",
+      "args": [
+        {
+          "$fixture": "bytes",
+          "hex": "00ff80c3a9"
+        },
+        "a"
+      ]
+    },
+    {
+      "id": "digestValue/extended/0671",
+      "args": [
+        {
+          "$fixture": "bytes",
+          "hex": "00ff80c3a9"
+        },
+        "é"
+      ]
+    },
+    {
+      "id": "digestValue/extended/0672",
+      "args": [
+        {
+          "$fixture": "bytes",
+          "hex": "00ff80c3a9"
+        },
+        "é"
+      ]
+    },
+    {
+      "id": "digestValue/extended/0673",
+      "args": [
+        {
+          "$fixture": "bytes",
+          "hex": "00ff80c3a9"
+        },
+        "𐀀"
+      ]
+    },
+    {
+      "id": "digestValue/extended/0674",
+      "args": [
+        {
+          "$fixture": "bytes",
+          "hex": "00ff80c3a9"
+        },
+        "\ud800"
+      ]
+    },
+    {
+      "id": "digestValue/extended/0675",
+      "args": [
+        {
+          "$fixture": "bytes",
+          "hex": "00ff80c3a9"
+        },
+        "\udc00"
+      ]
+    },
+    {
+      "id": "digestValue/extended/0676",
+      "args": [
+        {
+          "$fixture": "bytes",
+          "hex": "00ff80c3a9"
+        },
+        0
+      ]
+    },
+    {
+      "id": "digestValue/extended/0677",
+      "args": [
+        {
+          "$fixture": "bytes",
+          "hex": "00ff80c3a9"
+        },
+        1
+      ]
+    },
+    {
+      "id": "digestValue/extended/0678",
+      "args": [
+        {
+          "$fixture": "bytes",
+          "hex": "00ff80c3a9"
+        },
+        -1
+      ]
+    },
+    {
+      "id": "digestValue/extended/0679",
+      "args": [
+        {
+          "$fixture": "bytes",
+          "hex": "00ff80c3a9"
+        },
+        9007199254740991
+      ]
+    },
+    {
+      "id": "digestValue/extended/0680",
+      "args": [
+        {
+          "$fixture": "bytes",
+          "hex": "00ff80c3a9"
+        },
+        -9007199254740991
+      ]
+    },
+    {
+      "id": "digestValue/extended/0681",
+      "args": [
+        {
+          "$fixture": "bytes",
+          "hex": "00ff80c3a9"
+        },
+        9007199254740992
+      ]
+    },
+    {
+      "id": "digestValue/extended/0682",
+      "args": [
+        {
+          "$fixture": "bytes",
+          "hex": "00ff80c3a9"
+        },
+        1.5
+      ]
+    },
+    {
+      "id": "digestValue/extended/0683",
+      "args": [
+        {
+          "$fixture": "bytes",
+          "hex": "00ff80c3a9"
+        },
+        {
+          "$fixture": "negative-zero"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0684",
+      "args": [
+        {
+          "$fixture": "bytes",
+          "hex": "00ff80c3a9"
+        },
+        {
+          "$fixture": "nan"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0685",
+      "args": [
+        {
+          "$fixture": "bytes",
+          "hex": "00ff80c3a9"
+        },
+        {
+          "$fixture": "infinity"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0686",
+      "args": [
+        {
+          "$fixture": "bytes",
+          "hex": "00ff80c3a9"
+        },
+        {
+          "$fixture": "negative-infinity"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0687",
+      "args": [
+        {
+          "$fixture": "bytes",
+          "hex": "00ff80c3a9"
+        },
+        {
+          "$fixture": "undefined"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0688",
+      "args": [
+        {
+          "$fixture": "bytes",
+          "hex": "00ff80c3a9"
+        },
+        []
+      ]
+    },
+    {
+      "id": "digestValue/extended/0689",
+      "args": [
+        {
+          "$fixture": "bytes",
+          "hex": "00ff80c3a9"
+        },
+        [
+          1,
+          true
+        ]
+      ]
+    },
+    {
+      "id": "digestValue/extended/0690",
+      "args": [
+        {
+          "$fixture": "bytes",
+          "hex": "00ff80c3a9"
+        },
+        [
+          null,
+          "é"
+        ]
+      ]
+    },
+    {
+      "id": "digestValue/extended/0691",
+      "args": [
+        {
+          "$fixture": "bytes",
+          "hex": "00ff80c3a9"
+        },
+        {}
+      ]
+    },
+    {
+      "id": "digestValue/extended/0692",
+      "args": [
+        {
+          "$fixture": "bytes",
+          "hex": "00ff80c3a9"
+        },
+        {
+          "label": "é"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0693",
+      "args": [
+        {
+          "$fixture": "bytes",
+          "hex": "00ff80c3a9"
+        },
+        {
+          "b": 2,
+          "a": 1
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0694",
+      "args": [
+        {
+          "$fixture": "bytes",
+          "hex": "00ff80c3a9"
+        },
+        {
+          "é": 1,
+          "é": 2
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0695",
+      "args": [
+        {
+          "$fixture": "bytes",
+          "hex": "00ff80c3a9"
+        },
+        {
+          "": 1,
+          "~x": 2
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0696",
+      "args": [
+        {
+          "$fixture": "bytes",
+          "hex": "00ff80c3a9"
+        },
+        {
+          "value": {
+            "$fixture": "undefined"
+          }
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0697",
+      "args": [
+        {
+          "$fixture": "bytes",
+          "hex": "00ff80c3a9"
+        },
+        {
+          "value": {
+            "$fixture": "negative-zero"
+          }
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0698",
+      "args": [
+        {
+          "$fixture": "bytes",
+          "hex": "00ff80c3a9"
+        },
+        {
+          "$fixture": "bytes",
+          "hex": "6162"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0699",
+      "args": [
+        {
+          "$fixture": "bytes",
+          "hex": "00ff80c3a9"
+        },
+        {
+          "$fixture": "cycle"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0700",
+      "args": [
+        {
+          "$fixture": "bytes",
+          "hex": "00ff80c3a9"
+        },
+        "2026-11-18T12:34:56.1200+01:30"
+      ]
+    },
+    {
+      "id": "digestValue/extended/0701",
+      "args": [
+        {
+          "$fixture": "bytes",
+          "hex": "00ff80c3a9"
+        },
+        "0000-01-01T00:00:00Z"
+      ]
+    },
+    {
+      "id": "digestValue/extended/0702",
+      "args": [
+        {
+          "$fixture": "bytes",
+          "hex": "00ff80c3a9"
+        },
+        "9999-12-31T23:59:59-14:00"
+      ]
+    },
+    {
+      "id": "digestValue/extended/0703",
+      "args": [
+        {
+          "$fixture": "undefined"
+        },
+        null
+      ]
+    },
+    {
+      "id": "digestValue/extended/0704",
+      "args": [
+        {
+          "$fixture": "undefined"
+        },
+        false
+      ]
+    },
+    {
+      "id": "digestValue/extended/0705",
+      "args": [
+        {
+          "$fixture": "undefined"
+        },
+        true
+      ]
+    },
+    {
+      "id": "digestValue/extended/0706",
+      "args": [
+        {
+          "$fixture": "undefined"
+        },
+        ""
+      ]
+    },
+    {
+      "id": "digestValue/extended/0707",
+      "args": [
+        {
+          "$fixture": "undefined"
+        },
+        "a"
+      ]
+    },
+    {
+      "id": "digestValue/extended/0708",
+      "args": [
+        {
+          "$fixture": "undefined"
+        },
+        "é"
+      ]
+    },
+    {
+      "id": "digestValue/extended/0709",
+      "args": [
+        {
+          "$fixture": "undefined"
+        },
+        "é"
+      ]
+    },
+    {
+      "id": "digestValue/extended/0710",
+      "args": [
+        {
+          "$fixture": "undefined"
+        },
+        "𐀀"
+      ]
+    },
+    {
+      "id": "digestValue/extended/0711",
+      "args": [
+        {
+          "$fixture": "undefined"
+        },
+        "\ud800"
+      ]
+    },
+    {
+      "id": "digestValue/extended/0712",
+      "args": [
+        {
+          "$fixture": "undefined"
+        },
+        "\udc00"
+      ]
+    },
+    {
+      "id": "digestValue/extended/0713",
+      "args": [
+        {
+          "$fixture": "undefined"
+        },
+        0
+      ]
+    },
+    {
+      "id": "digestValue/extended/0714",
+      "args": [
+        {
+          "$fixture": "undefined"
+        },
+        1
+      ]
+    },
+    {
+      "id": "digestValue/extended/0715",
+      "args": [
+        {
+          "$fixture": "undefined"
+        },
+        -1
+      ]
+    },
+    {
+      "id": "digestValue/extended/0716",
+      "args": [
+        {
+          "$fixture": "undefined"
+        },
+        9007199254740991
+      ]
+    },
+    {
+      "id": "digestValue/extended/0717",
+      "args": [
+        {
+          "$fixture": "undefined"
+        },
+        -9007199254740991
+      ]
+    },
+    {
+      "id": "digestValue/extended/0718",
+      "args": [
+        {
+          "$fixture": "undefined"
+        },
+        9007199254740992
+      ]
+    },
+    {
+      "id": "digestValue/extended/0719",
+      "args": [
+        {
+          "$fixture": "undefined"
+        },
+        1.5
+      ]
+    },
+    {
+      "id": "digestValue/extended/0720",
+      "args": [
+        {
+          "$fixture": "undefined"
+        },
+        {
+          "$fixture": "negative-zero"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0721",
+      "args": [
+        {
+          "$fixture": "undefined"
+        },
+        {
+          "$fixture": "nan"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0722",
+      "args": [
+        {
+          "$fixture": "undefined"
+        },
+        {
+          "$fixture": "infinity"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0723",
+      "args": [
+        {
+          "$fixture": "undefined"
+        },
+        {
+          "$fixture": "negative-infinity"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0724",
+      "args": [
+        {
+          "$fixture": "undefined"
+        },
+        {
+          "$fixture": "undefined"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0725",
+      "args": [
+        {
+          "$fixture": "undefined"
+        },
+        []
+      ]
+    },
+    {
+      "id": "digestValue/extended/0726",
+      "args": [
+        {
+          "$fixture": "undefined"
+        },
+        [
+          1,
+          true
+        ]
+      ]
+    },
+    {
+      "id": "digestValue/extended/0727",
+      "args": [
+        {
+          "$fixture": "undefined"
+        },
+        [
+          null,
+          "é"
+        ]
+      ]
+    },
+    {
+      "id": "digestValue/extended/0728",
+      "args": [
+        {
+          "$fixture": "undefined"
+        },
+        {}
+      ]
+    },
+    {
+      "id": "digestValue/extended/0729",
+      "args": [
+        {
+          "$fixture": "undefined"
+        },
+        {
+          "label": "é"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0730",
+      "args": [
+        {
+          "$fixture": "undefined"
+        },
+        {
+          "b": 2,
+          "a": 1
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0731",
+      "args": [
+        {
+          "$fixture": "undefined"
+        },
+        {
+          "é": 1,
+          "é": 2
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0732",
+      "args": [
+        {
+          "$fixture": "undefined"
+        },
+        {
+          "": 1,
+          "~x": 2
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0733",
+      "args": [
+        {
+          "$fixture": "undefined"
+        },
+        {
+          "value": {
+            "$fixture": "undefined"
+          }
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0734",
+      "args": [
+        {
+          "$fixture": "undefined"
+        },
+        {
+          "value": {
+            "$fixture": "negative-zero"
+          }
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0735",
+      "args": [
+        {
+          "$fixture": "undefined"
+        },
+        {
+          "$fixture": "bytes",
+          "hex": "6162"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0736",
+      "args": [
+        {
+          "$fixture": "undefined"
+        },
+        {
+          "$fixture": "cycle"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0737",
+      "args": [
+        {
+          "$fixture": "undefined"
+        },
+        "2026-11-18T12:34:56.1200+01:30"
+      ]
+    },
+    {
+      "id": "digestValue/extended/0738",
+      "args": [
+        {
+          "$fixture": "undefined"
+        },
+        "0000-01-01T00:00:00Z"
+      ]
+    },
+    {
+      "id": "digestValue/extended/0739",
+      "args": [
+        {
+          "$fixture": "undefined"
+        },
+        "9999-12-31T23:59:59-14:00"
+      ]
+    },
+    {
+      "id": "digestValue/extended/0740",
+      "args": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "digestValue/extended/0741",
+      "args": [
+        null,
+        false
+      ]
+    },
+    {
+      "id": "digestValue/extended/0742",
+      "args": [
+        null,
+        true
+      ]
+    },
+    {
+      "id": "digestValue/extended/0743",
+      "args": [
+        null,
+        ""
+      ]
+    },
+    {
+      "id": "digestValue/extended/0744",
+      "args": [
+        null,
+        "a"
+      ]
+    },
+    {
+      "id": "digestValue/extended/0745",
+      "args": [
+        null,
+        "é"
+      ]
+    },
+    {
+      "id": "digestValue/extended/0746",
+      "args": [
+        null,
+        "é"
+      ]
+    },
+    {
+      "id": "digestValue/extended/0747",
+      "args": [
+        null,
+        "𐀀"
+      ]
+    },
+    {
+      "id": "digestValue/extended/0748",
+      "args": [
+        null,
+        "\ud800"
+      ]
+    },
+    {
+      "id": "digestValue/extended/0749",
+      "args": [
+        null,
+        "\udc00"
+      ]
+    },
+    {
+      "id": "digestValue/extended/0750",
+      "args": [
+        null,
+        0
+      ]
+    },
+    {
+      "id": "digestValue/extended/0751",
+      "args": [
+        null,
+        1
+      ]
+    },
+    {
+      "id": "digestValue/extended/0752",
+      "args": [
+        null,
+        -1
+      ]
+    },
+    {
+      "id": "digestValue/extended/0753",
+      "args": [
+        null,
+        9007199254740991
+      ]
+    },
+    {
+      "id": "digestValue/extended/0754",
+      "args": [
+        null,
+        -9007199254740991
+      ]
+    },
+    {
+      "id": "digestValue/extended/0755",
+      "args": [
+        null,
+        9007199254740992
+      ]
+    },
+    {
+      "id": "digestValue/extended/0756",
+      "args": [
+        null,
+        1.5
+      ]
+    },
+    {
+      "id": "digestValue/extended/0757",
+      "args": [
+        null,
+        {
+          "$fixture": "negative-zero"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0758",
+      "args": [
+        null,
+        {
+          "$fixture": "nan"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0759",
+      "args": [
+        null,
+        {
+          "$fixture": "infinity"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0760",
+      "args": [
+        null,
+        {
+          "$fixture": "negative-infinity"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0761",
+      "args": [
+        null,
+        {
+          "$fixture": "undefined"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0762",
+      "args": [
+        null,
+        []
+      ]
+    },
+    {
+      "id": "digestValue/extended/0763",
+      "args": [
+        null,
+        [
+          1,
+          true
+        ]
+      ]
+    },
+    {
+      "id": "digestValue/extended/0764",
+      "args": [
+        null,
+        [
+          null,
+          "é"
+        ]
+      ]
+    },
+    {
+      "id": "digestValue/extended/0765",
+      "args": [
+        null,
+        {}
+      ]
+    },
+    {
+      "id": "digestValue/extended/0766",
+      "args": [
+        null,
+        {
+          "label": "é"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0767",
+      "args": [
+        null,
+        {
+          "b": 2,
+          "a": 1
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0768",
+      "args": [
+        null,
+        {
+          "é": 1,
+          "é": 2
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0769",
+      "args": [
+        null,
+        {
+          "": 1,
+          "~x": 2
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0770",
+      "args": [
+        null,
+        {
+          "value": {
+            "$fixture": "undefined"
+          }
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0771",
+      "args": [
+        null,
+        {
+          "value": {
+            "$fixture": "negative-zero"
+          }
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0772",
+      "args": [
+        null,
+        {
+          "$fixture": "bytes",
+          "hex": "6162"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0773",
+      "args": [
+        null,
+        {
+          "$fixture": "cycle"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0774",
+      "args": [
+        null,
+        "2026-11-18T12:34:56.1200+01:30"
+      ]
+    },
+    {
+      "id": "digestValue/extended/0775",
+      "args": [
+        null,
+        "0000-01-01T00:00:00Z"
+      ]
+    },
+    {
+      "id": "digestValue/extended/0776",
+      "args": [
+        null,
+        "9999-12-31T23:59:59-14:00"
+      ]
+    },
+    {
+      "id": "digestValue/extended/0777",
+      "args": [
+        false,
+        null
+      ]
+    },
+    {
+      "id": "digestValue/extended/0778",
+      "args": [
+        false,
+        false
+      ]
+    },
+    {
+      "id": "digestValue/extended/0779",
+      "args": [
+        false,
+        true
+      ]
+    },
+    {
+      "id": "digestValue/extended/0780",
+      "args": [
+        false,
+        ""
+      ]
+    },
+    {
+      "id": "digestValue/extended/0781",
+      "args": [
+        false,
+        "a"
+      ]
+    },
+    {
+      "id": "digestValue/extended/0782",
+      "args": [
+        false,
+        "é"
+      ]
+    },
+    {
+      "id": "digestValue/extended/0783",
+      "args": [
+        false,
+        "é"
+      ]
+    },
+    {
+      "id": "digestValue/extended/0784",
+      "args": [
+        false,
+        "𐀀"
+      ]
+    },
+    {
+      "id": "digestValue/extended/0785",
+      "args": [
+        false,
+        "\ud800"
+      ]
+    },
+    {
+      "id": "digestValue/extended/0786",
+      "args": [
+        false,
+        "\udc00"
+      ]
+    },
+    {
+      "id": "digestValue/extended/0787",
+      "args": [
+        false,
+        0
+      ]
+    },
+    {
+      "id": "digestValue/extended/0788",
+      "args": [
+        false,
+        1
+      ]
+    },
+    {
+      "id": "digestValue/extended/0789",
+      "args": [
+        false,
+        -1
+      ]
+    },
+    {
+      "id": "digestValue/extended/0790",
+      "args": [
+        false,
+        9007199254740991
+      ]
+    },
+    {
+      "id": "digestValue/extended/0791",
+      "args": [
+        false,
+        -9007199254740991
+      ]
+    },
+    {
+      "id": "digestValue/extended/0792",
+      "args": [
+        false,
+        9007199254740992
+      ]
+    },
+    {
+      "id": "digestValue/extended/0793",
+      "args": [
+        false,
+        1.5
+      ]
+    },
+    {
+      "id": "digestValue/extended/0794",
+      "args": [
+        false,
+        {
+          "$fixture": "negative-zero"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0795",
+      "args": [
+        false,
+        {
+          "$fixture": "nan"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0796",
+      "args": [
+        false,
+        {
+          "$fixture": "infinity"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0797",
+      "args": [
+        false,
+        {
+          "$fixture": "negative-infinity"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0798",
+      "args": [
+        false,
+        {
+          "$fixture": "undefined"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0799",
+      "args": [
+        false,
+        []
+      ]
+    },
+    {
+      "id": "digestValue/extended/0800",
+      "args": [
+        false,
+        [
+          1,
+          true
+        ]
+      ]
+    },
+    {
+      "id": "digestValue/extended/0801",
+      "args": [
+        false,
+        [
+          null,
+          "é"
+        ]
+      ]
+    },
+    {
+      "id": "digestValue/extended/0802",
+      "args": [
+        false,
+        {}
+      ]
+    },
+    {
+      "id": "digestValue/extended/0803",
+      "args": [
+        false,
+        {
+          "label": "é"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0804",
+      "args": [
+        false,
+        {
+          "b": 2,
+          "a": 1
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0805",
+      "args": [
+        false,
+        {
+          "é": 1,
+          "é": 2
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0806",
+      "args": [
+        false,
+        {
+          "": 1,
+          "~x": 2
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0807",
+      "args": [
+        false,
+        {
+          "value": {
+            "$fixture": "undefined"
+          }
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0808",
+      "args": [
+        false,
+        {
+          "value": {
+            "$fixture": "negative-zero"
+          }
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0809",
+      "args": [
+        false,
+        {
+          "$fixture": "bytes",
+          "hex": "6162"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0810",
+      "args": [
+        false,
+        {
+          "$fixture": "cycle"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0811",
+      "args": [
+        false,
+        "2026-11-18T12:34:56.1200+01:30"
+      ]
+    },
+    {
+      "id": "digestValue/extended/0812",
+      "args": [
+        false,
+        "0000-01-01T00:00:00Z"
+      ]
+    },
+    {
+      "id": "digestValue/extended/0813",
+      "args": [
+        false,
+        "9999-12-31T23:59:59-14:00"
+      ]
+    },
+    {
+      "id": "digestValue/extended/0814",
+      "args": [
+        true,
+        null
+      ]
+    },
+    {
+      "id": "digestValue/extended/0815",
+      "args": [
+        true,
+        false
+      ]
+    },
+    {
+      "id": "digestValue/extended/0816",
+      "args": [
+        true,
+        true
+      ]
+    },
+    {
+      "id": "digestValue/extended/0817",
+      "args": [
+        true,
+        ""
+      ]
+    },
+    {
+      "id": "digestValue/extended/0818",
+      "args": [
+        true,
+        "a"
+      ]
+    },
+    {
+      "id": "digestValue/extended/0819",
+      "args": [
+        true,
+        "é"
+      ]
+    },
+    {
+      "id": "digestValue/extended/0820",
+      "args": [
+        true,
+        "é"
+      ]
+    },
+    {
+      "id": "digestValue/extended/0821",
+      "args": [
+        true,
+        "𐀀"
+      ]
+    },
+    {
+      "id": "digestValue/extended/0822",
+      "args": [
+        true,
+        "\ud800"
+      ]
+    },
+    {
+      "id": "digestValue/extended/0823",
+      "args": [
+        true,
+        "\udc00"
+      ]
+    },
+    {
+      "id": "digestValue/extended/0824",
+      "args": [
+        true,
+        0
+      ]
+    },
+    {
+      "id": "digestValue/extended/0825",
+      "args": [
+        true,
+        1
+      ]
+    },
+    {
+      "id": "digestValue/extended/0826",
+      "args": [
+        true,
+        -1
+      ]
+    },
+    {
+      "id": "digestValue/extended/0827",
+      "args": [
+        true,
+        9007199254740991
+      ]
+    },
+    {
+      "id": "digestValue/extended/0828",
+      "args": [
+        true,
+        -9007199254740991
+      ]
+    },
+    {
+      "id": "digestValue/extended/0829",
+      "args": [
+        true,
+        9007199254740992
+      ]
+    },
+    {
+      "id": "digestValue/extended/0830",
+      "args": [
+        true,
+        1.5
+      ]
+    },
+    {
+      "id": "digestValue/extended/0831",
+      "args": [
+        true,
+        {
+          "$fixture": "negative-zero"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0832",
+      "args": [
+        true,
+        {
+          "$fixture": "nan"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0833",
+      "args": [
+        true,
+        {
+          "$fixture": "infinity"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0834",
+      "args": [
+        true,
+        {
+          "$fixture": "negative-infinity"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0835",
+      "args": [
+        true,
+        {
+          "$fixture": "undefined"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0836",
+      "args": [
+        true,
+        []
+      ]
+    },
+    {
+      "id": "digestValue/extended/0837",
+      "args": [
+        true,
+        [
+          1,
+          true
+        ]
+      ]
+    },
+    {
+      "id": "digestValue/extended/0838",
+      "args": [
+        true,
+        [
+          null,
+          "é"
+        ]
+      ]
+    },
+    {
+      "id": "digestValue/extended/0839",
+      "args": [
+        true,
+        {}
+      ]
+    },
+    {
+      "id": "digestValue/extended/0840",
+      "args": [
+        true,
+        {
+          "label": "é"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0841",
+      "args": [
+        true,
+        {
+          "b": 2,
+          "a": 1
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0842",
+      "args": [
+        true,
+        {
+          "é": 1,
+          "é": 2
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0843",
+      "args": [
+        true,
+        {
+          "": 1,
+          "~x": 2
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0844",
+      "args": [
+        true,
+        {
+          "value": {
+            "$fixture": "undefined"
+          }
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0845",
+      "args": [
+        true,
+        {
+          "value": {
+            "$fixture": "negative-zero"
+          }
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0846",
+      "args": [
+        true,
+        {
+          "$fixture": "bytes",
+          "hex": "6162"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0847",
+      "args": [
+        true,
+        {
+          "$fixture": "cycle"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0848",
+      "args": [
+        true,
+        "2026-11-18T12:34:56.1200+01:30"
+      ]
+    },
+    {
+      "id": "digestValue/extended/0849",
+      "args": [
+        true,
+        "0000-01-01T00:00:00Z"
+      ]
+    },
+    {
+      "id": "digestValue/extended/0850",
+      "args": [
+        true,
+        "9999-12-31T23:59:59-14:00"
+      ]
+    },
+    {
+      "id": "digestValue/extended/0851",
+      "args": [
+        0,
+        null
+      ]
+    },
+    {
+      "id": "digestValue/extended/0852",
+      "args": [
+        0,
+        false
+      ]
+    },
+    {
+      "id": "digestValue/extended/0853",
+      "args": [
+        0,
+        true
+      ]
+    },
+    {
+      "id": "digestValue/extended/0854",
+      "args": [
+        0,
+        ""
+      ]
+    },
+    {
+      "id": "digestValue/extended/0855",
+      "args": [
+        0,
+        "a"
+      ]
+    },
+    {
+      "id": "digestValue/extended/0856",
+      "args": [
+        0,
+        "é"
+      ]
+    },
+    {
+      "id": "digestValue/extended/0857",
+      "args": [
+        0,
+        "é"
+      ]
+    },
+    {
+      "id": "digestValue/extended/0858",
+      "args": [
+        0,
+        "𐀀"
+      ]
+    },
+    {
+      "id": "digestValue/extended/0859",
+      "args": [
+        0,
+        "\ud800"
+      ]
+    },
+    {
+      "id": "digestValue/extended/0860",
+      "args": [
+        0,
+        "\udc00"
+      ]
+    },
+    {
+      "id": "digestValue/extended/0861",
+      "args": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": "digestValue/extended/0862",
+      "args": [
+        0,
+        1
+      ]
+    },
+    {
+      "id": "digestValue/extended/0863",
+      "args": [
+        0,
+        -1
+      ]
+    },
+    {
+      "id": "digestValue/extended/0864",
+      "args": [
+        0,
+        9007199254740991
+      ]
+    },
+    {
+      "id": "digestValue/extended/0865",
+      "args": [
+        0,
+        -9007199254740991
+      ]
+    },
+    {
+      "id": "digestValue/extended/0866",
+      "args": [
+        0,
+        9007199254740992
+      ]
+    },
+    {
+      "id": "digestValue/extended/0867",
+      "args": [
+        0,
+        1.5
+      ]
+    },
+    {
+      "id": "digestValue/extended/0868",
+      "args": [
+        0,
+        {
+          "$fixture": "negative-zero"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0869",
+      "args": [
+        0,
+        {
+          "$fixture": "nan"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0870",
+      "args": [
+        0,
+        {
+          "$fixture": "infinity"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0871",
+      "args": [
+        0,
+        {
+          "$fixture": "negative-infinity"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0872",
+      "args": [
+        0,
+        {
+          "$fixture": "undefined"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0873",
+      "args": [
+        0,
+        []
+      ]
+    },
+    {
+      "id": "digestValue/extended/0874",
+      "args": [
+        0,
+        [
+          1,
+          true
+        ]
+      ]
+    },
+    {
+      "id": "digestValue/extended/0875",
+      "args": [
+        0,
+        [
+          null,
+          "é"
+        ]
+      ]
+    },
+    {
+      "id": "digestValue/extended/0876",
+      "args": [
+        0,
+        {}
+      ]
+    },
+    {
+      "id": "digestValue/extended/0877",
+      "args": [
+        0,
+        {
+          "label": "é"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0878",
+      "args": [
+        0,
+        {
+          "b": 2,
+          "a": 1
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0879",
+      "args": [
+        0,
+        {
+          "é": 1,
+          "é": 2
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0880",
+      "args": [
+        0,
+        {
+          "": 1,
+          "~x": 2
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0881",
+      "args": [
+        0,
+        {
+          "value": {
+            "$fixture": "undefined"
+          }
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0882",
+      "args": [
+        0,
+        {
+          "value": {
+            "$fixture": "negative-zero"
+          }
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0883",
+      "args": [
+        0,
+        {
+          "$fixture": "bytes",
+          "hex": "6162"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0884",
+      "args": [
+        0,
+        {
+          "$fixture": "cycle"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0885",
+      "args": [
+        0,
+        "2026-11-18T12:34:56.1200+01:30"
+      ]
+    },
+    {
+      "id": "digestValue/extended/0886",
+      "args": [
+        0,
+        "0000-01-01T00:00:00Z"
+      ]
+    },
+    {
+      "id": "digestValue/extended/0887",
+      "args": [
+        0,
+        "9999-12-31T23:59:59-14:00"
+      ]
+    },
+    {
+      "id": "digestValue/extended/0888",
+      "args": [
+        {
+          "$fixture": "negative-zero"
+        },
+        null
+      ]
+    },
+    {
+      "id": "digestValue/extended/0889",
+      "args": [
+        {
+          "$fixture": "negative-zero"
+        },
+        false
+      ]
+    },
+    {
+      "id": "digestValue/extended/0890",
+      "args": [
+        {
+          "$fixture": "negative-zero"
+        },
+        true
+      ]
+    },
+    {
+      "id": "digestValue/extended/0891",
+      "args": [
+        {
+          "$fixture": "negative-zero"
+        },
+        ""
+      ]
+    },
+    {
+      "id": "digestValue/extended/0892",
+      "args": [
+        {
+          "$fixture": "negative-zero"
+        },
+        "a"
+      ]
+    },
+    {
+      "id": "digestValue/extended/0893",
+      "args": [
+        {
+          "$fixture": "negative-zero"
+        },
+        "é"
+      ]
+    },
+    {
+      "id": "digestValue/extended/0894",
+      "args": [
+        {
+          "$fixture": "negative-zero"
+        },
+        "é"
+      ]
+    },
+    {
+      "id": "digestValue/extended/0895",
+      "args": [
+        {
+          "$fixture": "negative-zero"
+        },
+        "𐀀"
+      ]
+    },
+    {
+      "id": "digestValue/extended/0896",
+      "args": [
+        {
+          "$fixture": "negative-zero"
+        },
+        "\ud800"
+      ]
+    },
+    {
+      "id": "digestValue/extended/0897",
+      "args": [
+        {
+          "$fixture": "negative-zero"
+        },
+        "\udc00"
+      ]
+    },
+    {
+      "id": "digestValue/extended/0898",
+      "args": [
+        {
+          "$fixture": "negative-zero"
+        },
+        0
+      ]
+    },
+    {
+      "id": "digestValue/extended/0899",
+      "args": [
+        {
+          "$fixture": "negative-zero"
+        },
+        1
+      ]
+    },
+    {
+      "id": "digestValue/extended/0900",
+      "args": [
+        {
+          "$fixture": "negative-zero"
+        },
+        -1
+      ]
+    },
+    {
+      "id": "digestValue/extended/0901",
+      "args": [
+        {
+          "$fixture": "negative-zero"
+        },
+        9007199254740991
+      ]
+    },
+    {
+      "id": "digestValue/extended/0902",
+      "args": [
+        {
+          "$fixture": "negative-zero"
+        },
+        -9007199254740991
+      ]
+    },
+    {
+      "id": "digestValue/extended/0903",
+      "args": [
+        {
+          "$fixture": "negative-zero"
+        },
+        9007199254740992
+      ]
+    },
+    {
+      "id": "digestValue/extended/0904",
+      "args": [
+        {
+          "$fixture": "negative-zero"
+        },
+        1.5
+      ]
+    },
+    {
+      "id": "digestValue/extended/0905",
+      "args": [
+        {
+          "$fixture": "negative-zero"
+        },
+        {
+          "$fixture": "negative-zero"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0906",
+      "args": [
+        {
+          "$fixture": "negative-zero"
+        },
+        {
+          "$fixture": "nan"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0907",
+      "args": [
+        {
+          "$fixture": "negative-zero"
+        },
+        {
+          "$fixture": "infinity"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0908",
+      "args": [
+        {
+          "$fixture": "negative-zero"
+        },
+        {
+          "$fixture": "negative-infinity"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0909",
+      "args": [
+        {
+          "$fixture": "negative-zero"
+        },
+        {
+          "$fixture": "undefined"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0910",
+      "args": [
+        {
+          "$fixture": "negative-zero"
+        },
+        []
+      ]
+    },
+    {
+      "id": "digestValue/extended/0911",
+      "args": [
+        {
+          "$fixture": "negative-zero"
+        },
+        [
+          1,
+          true
+        ]
+      ]
+    },
+    {
+      "id": "digestValue/extended/0912",
+      "args": [
+        {
+          "$fixture": "negative-zero"
+        },
+        [
+          null,
+          "é"
+        ]
+      ]
+    },
+    {
+      "id": "digestValue/extended/0913",
+      "args": [
+        {
+          "$fixture": "negative-zero"
+        },
+        {}
+      ]
+    },
+    {
+      "id": "digestValue/extended/0914",
+      "args": [
+        {
+          "$fixture": "negative-zero"
+        },
+        {
+          "label": "é"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0915",
+      "args": [
+        {
+          "$fixture": "negative-zero"
+        },
+        {
+          "b": 2,
+          "a": 1
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0916",
+      "args": [
+        {
+          "$fixture": "negative-zero"
+        },
+        {
+          "é": 1,
+          "é": 2
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0917",
+      "args": [
+        {
+          "$fixture": "negative-zero"
+        },
+        {
+          "": 1,
+          "~x": 2
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0918",
+      "args": [
+        {
+          "$fixture": "negative-zero"
+        },
+        {
+          "value": {
+            "$fixture": "undefined"
+          }
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0919",
+      "args": [
+        {
+          "$fixture": "negative-zero"
+        },
+        {
+          "value": {
+            "$fixture": "negative-zero"
+          }
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0920",
+      "args": [
+        {
+          "$fixture": "negative-zero"
+        },
+        {
+          "$fixture": "bytes",
+          "hex": "6162"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0921",
+      "args": [
+        {
+          "$fixture": "negative-zero"
+        },
+        {
+          "$fixture": "cycle"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0922",
+      "args": [
+        {
+          "$fixture": "negative-zero"
+        },
+        "2026-11-18T12:34:56.1200+01:30"
+      ]
+    },
+    {
+      "id": "digestValue/extended/0923",
+      "args": [
+        {
+          "$fixture": "negative-zero"
+        },
+        "0000-01-01T00:00:00Z"
+      ]
+    },
+    {
+      "id": "digestValue/extended/0924",
+      "args": [
+        {
+          "$fixture": "negative-zero"
+        },
+        "9999-12-31T23:59:59-14:00"
+      ]
+    },
+    {
+      "id": "digestValue/extended/0925",
+      "args": [
+        1.5,
+        null
+      ]
+    },
+    {
+      "id": "digestValue/extended/0926",
+      "args": [
+        1.5,
+        false
+      ]
+    },
+    {
+      "id": "digestValue/extended/0927",
+      "args": [
+        1.5,
+        true
+      ]
+    },
+    {
+      "id": "digestValue/extended/0928",
+      "args": [
+        1.5,
+        ""
+      ]
+    },
+    {
+      "id": "digestValue/extended/0929",
+      "args": [
+        1.5,
+        "a"
+      ]
+    },
+    {
+      "id": "digestValue/extended/0930",
+      "args": [
+        1.5,
+        "é"
+      ]
+    },
+    {
+      "id": "digestValue/extended/0931",
+      "args": [
+        1.5,
+        "é"
+      ]
+    },
+    {
+      "id": "digestValue/extended/0932",
+      "args": [
+        1.5,
+        "𐀀"
+      ]
+    },
+    {
+      "id": "digestValue/extended/0933",
+      "args": [
+        1.5,
+        "\ud800"
+      ]
+    },
+    {
+      "id": "digestValue/extended/0934",
+      "args": [
+        1.5,
+        "\udc00"
+      ]
+    },
+    {
+      "id": "digestValue/extended/0935",
+      "args": [
+        1.5,
+        0
+      ]
+    },
+    {
+      "id": "digestValue/extended/0936",
+      "args": [
+        1.5,
+        1
+      ]
+    },
+    {
+      "id": "digestValue/extended/0937",
+      "args": [
+        1.5,
+        -1
+      ]
+    },
+    {
+      "id": "digestValue/extended/0938",
+      "args": [
+        1.5,
+        9007199254740991
+      ]
+    },
+    {
+      "id": "digestValue/extended/0939",
+      "args": [
+        1.5,
+        -9007199254740991
+      ]
+    },
+    {
+      "id": "digestValue/extended/0940",
+      "args": [
+        1.5,
+        9007199254740992
+      ]
+    },
+    {
+      "id": "digestValue/extended/0941",
+      "args": [
+        1.5,
+        1.5
+      ]
+    },
+    {
+      "id": "digestValue/extended/0942",
+      "args": [
+        1.5,
+        {
+          "$fixture": "negative-zero"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0943",
+      "args": [
+        1.5,
+        {
+          "$fixture": "nan"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0944",
+      "args": [
+        1.5,
+        {
+          "$fixture": "infinity"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0945",
+      "args": [
+        1.5,
+        {
+          "$fixture": "negative-infinity"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0946",
+      "args": [
+        1.5,
+        {
+          "$fixture": "undefined"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0947",
+      "args": [
+        1.5,
+        []
+      ]
+    },
+    {
+      "id": "digestValue/extended/0948",
+      "args": [
+        1.5,
+        [
+          1,
+          true
+        ]
+      ]
+    },
+    {
+      "id": "digestValue/extended/0949",
+      "args": [
+        1.5,
+        [
+          null,
+          "é"
+        ]
+      ]
+    },
+    {
+      "id": "digestValue/extended/0950",
+      "args": [
+        1.5,
+        {}
+      ]
+    },
+    {
+      "id": "digestValue/extended/0951",
+      "args": [
+        1.5,
+        {
+          "label": "é"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0952",
+      "args": [
+        1.5,
+        {
+          "b": 2,
+          "a": 1
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0953",
+      "args": [
+        1.5,
+        {
+          "é": 1,
+          "é": 2
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0954",
+      "args": [
+        1.5,
+        {
+          "": 1,
+          "~x": 2
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0955",
+      "args": [
+        1.5,
+        {
+          "value": {
+            "$fixture": "undefined"
+          }
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0956",
+      "args": [
+        1.5,
+        {
+          "value": {
+            "$fixture": "negative-zero"
+          }
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0957",
+      "args": [
+        1.5,
+        {
+          "$fixture": "bytes",
+          "hex": "6162"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0958",
+      "args": [
+        1.5,
+        {
+          "$fixture": "cycle"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0959",
+      "args": [
+        1.5,
+        "2026-11-18T12:34:56.1200+01:30"
+      ]
+    },
+    {
+      "id": "digestValue/extended/0960",
+      "args": [
+        1.5,
+        "0000-01-01T00:00:00Z"
+      ]
+    },
+    {
+      "id": "digestValue/extended/0961",
+      "args": [
+        1.5,
+        "9999-12-31T23:59:59-14:00"
+      ]
+    },
+    {
+      "id": "digestValue/extended/0962",
+      "args": [
+        42,
+        null
+      ]
+    },
+    {
+      "id": "digestValue/extended/0963",
+      "args": [
+        42,
+        false
+      ]
+    },
+    {
+      "id": "digestValue/extended/0964",
+      "args": [
+        42,
+        true
+      ]
+    },
+    {
+      "id": "digestValue/extended/0965",
+      "args": [
+        42,
+        ""
+      ]
+    },
+    {
+      "id": "digestValue/extended/0966",
+      "args": [
+        42,
+        "a"
+      ]
+    },
+    {
+      "id": "digestValue/extended/0967",
+      "args": [
+        42,
+        "é"
+      ]
+    },
+    {
+      "id": "digestValue/extended/0968",
+      "args": [
+        42,
+        "é"
+      ]
+    },
+    {
+      "id": "digestValue/extended/0969",
+      "args": [
+        42,
+        "𐀀"
+      ]
+    },
+    {
+      "id": "digestValue/extended/0970",
+      "args": [
+        42,
+        "\ud800"
+      ]
+    },
+    {
+      "id": "digestValue/extended/0971",
+      "args": [
+        42,
+        "\udc00"
+      ]
+    },
+    {
+      "id": "digestValue/extended/0972",
+      "args": [
+        42,
+        0
+      ]
+    },
+    {
+      "id": "digestValue/extended/0973",
+      "args": [
+        42,
+        1
+      ]
+    },
+    {
+      "id": "digestValue/extended/0974",
+      "args": [
+        42,
+        -1
+      ]
+    },
+    {
+      "id": "digestValue/extended/0975",
+      "args": [
+        42,
+        9007199254740991
+      ]
+    },
+    {
+      "id": "digestValue/extended/0976",
+      "args": [
+        42,
+        -9007199254740991
+      ]
+    },
+    {
+      "id": "digestValue/extended/0977",
+      "args": [
+        42,
+        9007199254740992
+      ]
+    },
+    {
+      "id": "digestValue/extended/0978",
+      "args": [
+        42,
+        1.5
+      ]
+    },
+    {
+      "id": "digestValue/extended/0979",
+      "args": [
+        42,
+        {
+          "$fixture": "negative-zero"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0980",
+      "args": [
+        42,
+        {
+          "$fixture": "nan"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0981",
+      "args": [
+        42,
+        {
+          "$fixture": "infinity"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0982",
+      "args": [
+        42,
+        {
+          "$fixture": "negative-infinity"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0983",
+      "args": [
+        42,
+        {
+          "$fixture": "undefined"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0984",
+      "args": [
+        42,
+        []
+      ]
+    },
+    {
+      "id": "digestValue/extended/0985",
+      "args": [
+        42,
+        [
+          1,
+          true
+        ]
+      ]
+    },
+    {
+      "id": "digestValue/extended/0986",
+      "args": [
+        42,
+        [
+          null,
+          "é"
+        ]
+      ]
+    },
+    {
+      "id": "digestValue/extended/0987",
+      "args": [
+        42,
+        {}
+      ]
+    },
+    {
+      "id": "digestValue/extended/0988",
+      "args": [
+        42,
+        {
+          "label": "é"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0989",
+      "args": [
+        42,
+        {
+          "b": 2,
+          "a": 1
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0990",
+      "args": [
+        42,
+        {
+          "é": 1,
+          "é": 2
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0991",
+      "args": [
+        42,
+        {
+          "": 1,
+          "~x": 2
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0992",
+      "args": [
+        42,
+        {
+          "value": {
+            "$fixture": "undefined"
+          }
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0993",
+      "args": [
+        42,
+        {
+          "value": {
+            "$fixture": "negative-zero"
+          }
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0994",
+      "args": [
+        42,
+        {
+          "$fixture": "bytes",
+          "hex": "6162"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0995",
+      "args": [
+        42,
+        {
+          "$fixture": "cycle"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/0996",
+      "args": [
+        42,
+        "2026-11-18T12:34:56.1200+01:30"
+      ]
+    },
+    {
+      "id": "digestValue/extended/0997",
+      "args": [
+        42,
+        "0000-01-01T00:00:00Z"
+      ]
+    },
+    {
+      "id": "digestValue/extended/0998",
+      "args": [
+        42,
+        "9999-12-31T23:59:59-14:00"
+      ]
+    },
+    {
+      "id": "digestValue/extended/0999",
+      "args": [
+        {
+          "$fixture": "nan"
+        },
+        null
+      ]
+    },
+    {
+      "id": "digestValue/extended/1000",
+      "args": [
+        {
+          "$fixture": "nan"
+        },
+        false
+      ]
+    },
+    {
+      "id": "digestValue/extended/1001",
+      "args": [
+        {
+          "$fixture": "nan"
+        },
+        true
+      ]
+    },
+    {
+      "id": "digestValue/extended/1002",
+      "args": [
+        {
+          "$fixture": "nan"
+        },
+        ""
+      ]
+    },
+    {
+      "id": "digestValue/extended/1003",
+      "args": [
+        {
+          "$fixture": "nan"
+        },
+        "a"
+      ]
+    },
+    {
+      "id": "digestValue/extended/1004",
+      "args": [
+        {
+          "$fixture": "nan"
+        },
+        "é"
+      ]
+    },
+    {
+      "id": "digestValue/extended/1005",
+      "args": [
+        {
+          "$fixture": "nan"
+        },
+        "é"
+      ]
+    },
+    {
+      "id": "digestValue/extended/1006",
+      "args": [
+        {
+          "$fixture": "nan"
+        },
+        "𐀀"
+      ]
+    },
+    {
+      "id": "digestValue/extended/1007",
+      "args": [
+        {
+          "$fixture": "nan"
+        },
+        "\ud800"
+      ]
+    },
+    {
+      "id": "digestValue/extended/1008",
+      "args": [
+        {
+          "$fixture": "nan"
+        },
+        "\udc00"
+      ]
+    },
+    {
+      "id": "digestValue/extended/1009",
+      "args": [
+        {
+          "$fixture": "nan"
+        },
+        0
+      ]
+    },
+    {
+      "id": "digestValue/extended/1010",
+      "args": [
+        {
+          "$fixture": "nan"
+        },
+        1
+      ]
+    },
+    {
+      "id": "digestValue/extended/1011",
+      "args": [
+        {
+          "$fixture": "nan"
+        },
+        -1
+      ]
+    },
+    {
+      "id": "digestValue/extended/1012",
+      "args": [
+        {
+          "$fixture": "nan"
+        },
+        9007199254740991
+      ]
+    },
+    {
+      "id": "digestValue/extended/1013",
+      "args": [
+        {
+          "$fixture": "nan"
+        },
+        -9007199254740991
+      ]
+    },
+    {
+      "id": "digestValue/extended/1014",
+      "args": [
+        {
+          "$fixture": "nan"
+        },
+        9007199254740992
+      ]
+    },
+    {
+      "id": "digestValue/extended/1015",
+      "args": [
+        {
+          "$fixture": "nan"
+        },
+        1.5
+      ]
+    },
+    {
+      "id": "digestValue/extended/1016",
+      "args": [
+        {
+          "$fixture": "nan"
+        },
+        {
+          "$fixture": "negative-zero"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/1017",
+      "args": [
+        {
+          "$fixture": "nan"
+        },
+        {
+          "$fixture": "nan"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/1018",
+      "args": [
+        {
+          "$fixture": "nan"
+        },
+        {
+          "$fixture": "infinity"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/1019",
+      "args": [
+        {
+          "$fixture": "nan"
+        },
+        {
+          "$fixture": "negative-infinity"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/1020",
+      "args": [
+        {
+          "$fixture": "nan"
+        },
+        {
+          "$fixture": "undefined"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/1021",
+      "args": [
+        {
+          "$fixture": "nan"
+        },
+        []
+      ]
+    },
+    {
+      "id": "digestValue/extended/1022",
+      "args": [
+        {
+          "$fixture": "nan"
+        },
+        [
+          1,
+          true
+        ]
+      ]
+    },
+    {
+      "id": "digestValue/extended/1023",
+      "args": [
+        {
+          "$fixture": "nan"
+        },
+        [
+          null,
+          "é"
+        ]
+      ]
+    },
+    {
+      "id": "digestValue/extended/1024",
+      "args": [
+        {
+          "$fixture": "nan"
+        },
+        {}
+      ]
+    },
+    {
+      "id": "digestValue/extended/1025",
+      "args": [
+        {
+          "$fixture": "nan"
+        },
+        {
+          "label": "é"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/1026",
+      "args": [
+        {
+          "$fixture": "nan"
+        },
+        {
+          "b": 2,
+          "a": 1
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/1027",
+      "args": [
+        {
+          "$fixture": "nan"
+        },
+        {
+          "é": 1,
+          "é": 2
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/1028",
+      "args": [
+        {
+          "$fixture": "nan"
+        },
+        {
+          "": 1,
+          "~x": 2
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/1029",
+      "args": [
+        {
+          "$fixture": "nan"
+        },
+        {
+          "value": {
+            "$fixture": "undefined"
+          }
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/1030",
+      "args": [
+        {
+          "$fixture": "nan"
+        },
+        {
+          "value": {
+            "$fixture": "negative-zero"
+          }
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/1031",
+      "args": [
+        {
+          "$fixture": "nan"
+        },
+        {
+          "$fixture": "bytes",
+          "hex": "6162"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/1032",
+      "args": [
+        {
+          "$fixture": "nan"
+        },
+        {
+          "$fixture": "cycle"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/1033",
+      "args": [
+        {
+          "$fixture": "nan"
+        },
+        "2026-11-18T12:34:56.1200+01:30"
+      ]
+    },
+    {
+      "id": "digestValue/extended/1034",
+      "args": [
+        {
+          "$fixture": "nan"
+        },
+        "0000-01-01T00:00:00Z"
+      ]
+    },
+    {
+      "id": "digestValue/extended/1035",
+      "args": [
+        {
+          "$fixture": "nan"
+        },
+        "9999-12-31T23:59:59-14:00"
+      ]
+    },
+    {
+      "id": "digestValue/extended/1036",
+      "args": [
+        {
+          "$fixture": "infinity"
+        },
+        null
+      ]
+    },
+    {
+      "id": "digestValue/extended/1037",
+      "args": [
+        {
+          "$fixture": "infinity"
+        },
+        false
+      ]
+    },
+    {
+      "id": "digestValue/extended/1038",
+      "args": [
+        {
+          "$fixture": "infinity"
+        },
+        true
+      ]
+    },
+    {
+      "id": "digestValue/extended/1039",
+      "args": [
+        {
+          "$fixture": "infinity"
+        },
+        ""
+      ]
+    },
+    {
+      "id": "digestValue/extended/1040",
+      "args": [
+        {
+          "$fixture": "infinity"
+        },
+        "a"
+      ]
+    },
+    {
+      "id": "digestValue/extended/1041",
+      "args": [
+        {
+          "$fixture": "infinity"
+        },
+        "é"
+      ]
+    },
+    {
+      "id": "digestValue/extended/1042",
+      "args": [
+        {
+          "$fixture": "infinity"
+        },
+        "é"
+      ]
+    },
+    {
+      "id": "digestValue/extended/1043",
+      "args": [
+        {
+          "$fixture": "infinity"
+        },
+        "𐀀"
+      ]
+    },
+    {
+      "id": "digestValue/extended/1044",
+      "args": [
+        {
+          "$fixture": "infinity"
+        },
+        "\ud800"
+      ]
+    },
+    {
+      "id": "digestValue/extended/1045",
+      "args": [
+        {
+          "$fixture": "infinity"
+        },
+        "\udc00"
+      ]
+    },
+    {
+      "id": "digestValue/extended/1046",
+      "args": [
+        {
+          "$fixture": "infinity"
+        },
+        0
+      ]
+    },
+    {
+      "id": "digestValue/extended/1047",
+      "args": [
+        {
+          "$fixture": "infinity"
+        },
+        1
+      ]
+    },
+    {
+      "id": "digestValue/extended/1048",
+      "args": [
+        {
+          "$fixture": "infinity"
+        },
+        -1
+      ]
+    },
+    {
+      "id": "digestValue/extended/1049",
+      "args": [
+        {
+          "$fixture": "infinity"
+        },
+        9007199254740991
+      ]
+    },
+    {
+      "id": "digestValue/extended/1050",
+      "args": [
+        {
+          "$fixture": "infinity"
+        },
+        -9007199254740991
+      ]
+    },
+    {
+      "id": "digestValue/extended/1051",
+      "args": [
+        {
+          "$fixture": "infinity"
+        },
+        9007199254740992
+      ]
+    },
+    {
+      "id": "digestValue/extended/1052",
+      "args": [
+        {
+          "$fixture": "infinity"
+        },
+        1.5
+      ]
+    },
+    {
+      "id": "digestValue/extended/1053",
+      "args": [
+        {
+          "$fixture": "infinity"
+        },
+        {
+          "$fixture": "negative-zero"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/1054",
+      "args": [
+        {
+          "$fixture": "infinity"
+        },
+        {
+          "$fixture": "nan"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/1055",
+      "args": [
+        {
+          "$fixture": "infinity"
+        },
+        {
+          "$fixture": "infinity"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/1056",
+      "args": [
+        {
+          "$fixture": "infinity"
+        },
+        {
+          "$fixture": "negative-infinity"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/1057",
+      "args": [
+        {
+          "$fixture": "infinity"
+        },
+        {
+          "$fixture": "undefined"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/1058",
+      "args": [
+        {
+          "$fixture": "infinity"
+        },
+        []
+      ]
+    },
+    {
+      "id": "digestValue/extended/1059",
+      "args": [
+        {
+          "$fixture": "infinity"
+        },
+        [
+          1,
+          true
+        ]
+      ]
+    },
+    {
+      "id": "digestValue/extended/1060",
+      "args": [
+        {
+          "$fixture": "infinity"
+        },
+        [
+          null,
+          "é"
+        ]
+      ]
+    },
+    {
+      "id": "digestValue/extended/1061",
+      "args": [
+        {
+          "$fixture": "infinity"
+        },
+        {}
+      ]
+    },
+    {
+      "id": "digestValue/extended/1062",
+      "args": [
+        {
+          "$fixture": "infinity"
+        },
+        {
+          "label": "é"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/1063",
+      "args": [
+        {
+          "$fixture": "infinity"
+        },
+        {
+          "b": 2,
+          "a": 1
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/1064",
+      "args": [
+        {
+          "$fixture": "infinity"
+        },
+        {
+          "é": 1,
+          "é": 2
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/1065",
+      "args": [
+        {
+          "$fixture": "infinity"
+        },
+        {
+          "": 1,
+          "~x": 2
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/1066",
+      "args": [
+        {
+          "$fixture": "infinity"
+        },
+        {
+          "value": {
+            "$fixture": "undefined"
+          }
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/1067",
+      "args": [
+        {
+          "$fixture": "infinity"
+        },
+        {
+          "value": {
+            "$fixture": "negative-zero"
+          }
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/1068",
+      "args": [
+        {
+          "$fixture": "infinity"
+        },
+        {
+          "$fixture": "bytes",
+          "hex": "6162"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/1069",
+      "args": [
+        {
+          "$fixture": "infinity"
+        },
+        {
+          "$fixture": "cycle"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/1070",
+      "args": [
+        {
+          "$fixture": "infinity"
+        },
+        "2026-11-18T12:34:56.1200+01:30"
+      ]
+    },
+    {
+      "id": "digestValue/extended/1071",
+      "args": [
+        {
+          "$fixture": "infinity"
+        },
+        "0000-01-01T00:00:00Z"
+      ]
+    },
+    {
+      "id": "digestValue/extended/1072",
+      "args": [
+        {
+          "$fixture": "infinity"
+        },
+        "9999-12-31T23:59:59-14:00"
+      ]
+    },
+    {
+      "id": "digestValue/extended/1073",
+      "args": [
+        {
+          "$fixture": "negative-infinity"
+        },
+        null
+      ]
+    },
+    {
+      "id": "digestValue/extended/1074",
+      "args": [
+        {
+          "$fixture": "negative-infinity"
+        },
+        false
+      ]
+    },
+    {
+      "id": "digestValue/extended/1075",
+      "args": [
+        {
+          "$fixture": "negative-infinity"
+        },
+        true
+      ]
+    },
+    {
+      "id": "digestValue/extended/1076",
+      "args": [
+        {
+          "$fixture": "negative-infinity"
+        },
+        ""
+      ]
+    },
+    {
+      "id": "digestValue/extended/1077",
+      "args": [
+        {
+          "$fixture": "negative-infinity"
+        },
+        "a"
+      ]
+    },
+    {
+      "id": "digestValue/extended/1078",
+      "args": [
+        {
+          "$fixture": "negative-infinity"
+        },
+        "é"
+      ]
+    },
+    {
+      "id": "digestValue/extended/1079",
+      "args": [
+        {
+          "$fixture": "negative-infinity"
+        },
+        "é"
+      ]
+    },
+    {
+      "id": "digestValue/extended/1080",
+      "args": [
+        {
+          "$fixture": "negative-infinity"
+        },
+        "𐀀"
+      ]
+    },
+    {
+      "id": "digestValue/extended/1081",
+      "args": [
+        {
+          "$fixture": "negative-infinity"
+        },
+        "\ud800"
+      ]
+    },
+    {
+      "id": "digestValue/extended/1082",
+      "args": [
+        {
+          "$fixture": "negative-infinity"
+        },
+        "\udc00"
+      ]
+    },
+    {
+      "id": "digestValue/extended/1083",
+      "args": [
+        {
+          "$fixture": "negative-infinity"
+        },
+        0
+      ]
+    },
+    {
+      "id": "digestValue/extended/1084",
+      "args": [
+        {
+          "$fixture": "negative-infinity"
+        },
+        1
+      ]
+    },
+    {
+      "id": "digestValue/extended/1085",
+      "args": [
+        {
+          "$fixture": "negative-infinity"
+        },
+        -1
+      ]
+    },
+    {
+      "id": "digestValue/extended/1086",
+      "args": [
+        {
+          "$fixture": "negative-infinity"
+        },
+        9007199254740991
+      ]
+    },
+    {
+      "id": "digestValue/extended/1087",
+      "args": [
+        {
+          "$fixture": "negative-infinity"
+        },
+        -9007199254740991
+      ]
+    },
+    {
+      "id": "digestValue/extended/1088",
+      "args": [
+        {
+          "$fixture": "negative-infinity"
+        },
+        9007199254740992
+      ]
+    },
+    {
+      "id": "digestValue/extended/1089",
+      "args": [
+        {
+          "$fixture": "negative-infinity"
+        },
+        1.5
+      ]
+    },
+    {
+      "id": "digestValue/extended/1090",
+      "args": [
+        {
+          "$fixture": "negative-infinity"
+        },
+        {
+          "$fixture": "negative-zero"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/1091",
+      "args": [
+        {
+          "$fixture": "negative-infinity"
+        },
+        {
+          "$fixture": "nan"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/1092",
+      "args": [
+        {
+          "$fixture": "negative-infinity"
+        },
+        {
+          "$fixture": "infinity"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/1093",
+      "args": [
+        {
+          "$fixture": "negative-infinity"
+        },
+        {
+          "$fixture": "negative-infinity"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/1094",
+      "args": [
+        {
+          "$fixture": "negative-infinity"
+        },
+        {
+          "$fixture": "undefined"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/1095",
+      "args": [
+        {
+          "$fixture": "negative-infinity"
+        },
+        []
+      ]
+    },
+    {
+      "id": "digestValue/extended/1096",
+      "args": [
+        {
+          "$fixture": "negative-infinity"
+        },
+        [
+          1,
+          true
+        ]
+      ]
+    },
+    {
+      "id": "digestValue/extended/1097",
+      "args": [
+        {
+          "$fixture": "negative-infinity"
+        },
+        [
+          null,
+          "é"
+        ]
+      ]
+    },
+    {
+      "id": "digestValue/extended/1098",
+      "args": [
+        {
+          "$fixture": "negative-infinity"
+        },
+        {}
+      ]
+    },
+    {
+      "id": "digestValue/extended/1099",
+      "args": [
+        {
+          "$fixture": "negative-infinity"
+        },
+        {
+          "label": "é"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/1100",
+      "args": [
+        {
+          "$fixture": "negative-infinity"
+        },
+        {
+          "b": 2,
+          "a": 1
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/1101",
+      "args": [
+        {
+          "$fixture": "negative-infinity"
+        },
+        {
+          "é": 1,
+          "é": 2
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/1102",
+      "args": [
+        {
+          "$fixture": "negative-infinity"
+        },
+        {
+          "": 1,
+          "~x": 2
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/1103",
+      "args": [
+        {
+          "$fixture": "negative-infinity"
+        },
+        {
+          "value": {
+            "$fixture": "undefined"
+          }
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/1104",
+      "args": [
+        {
+          "$fixture": "negative-infinity"
+        },
+        {
+          "value": {
+            "$fixture": "negative-zero"
+          }
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/1105",
+      "args": [
+        {
+          "$fixture": "negative-infinity"
+        },
+        {
+          "$fixture": "bytes",
+          "hex": "6162"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/1106",
+      "args": [
+        {
+          "$fixture": "negative-infinity"
+        },
+        {
+          "$fixture": "cycle"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/1107",
+      "args": [
+        {
+          "$fixture": "negative-infinity"
+        },
+        "2026-11-18T12:34:56.1200+01:30"
+      ]
+    },
+    {
+      "id": "digestValue/extended/1108",
+      "args": [
+        {
+          "$fixture": "negative-infinity"
+        },
+        "0000-01-01T00:00:00Z"
+      ]
+    },
+    {
+      "id": "digestValue/extended/1109",
+      "args": [
+        {
+          "$fixture": "negative-infinity"
+        },
+        "9999-12-31T23:59:59-14:00"
+      ]
+    },
+    {
+      "id": "digestValue/extended/1110",
+      "args": [
+        {},
+        null
+      ]
+    },
+    {
+      "id": "digestValue/extended/1111",
+      "args": [
+        {},
+        false
+      ]
+    },
+    {
+      "id": "digestValue/extended/1112",
+      "args": [
+        {},
+        true
+      ]
+    },
+    {
+      "id": "digestValue/extended/1113",
+      "args": [
+        {},
+        ""
+      ]
+    },
+    {
+      "id": "digestValue/extended/1114",
+      "args": [
+        {},
+        "a"
+      ]
+    },
+    {
+      "id": "digestValue/extended/1115",
+      "args": [
+        {},
+        "é"
+      ]
+    },
+    {
+      "id": "digestValue/extended/1116",
+      "args": [
+        {},
+        "é"
+      ]
+    },
+    {
+      "id": "digestValue/extended/1117",
+      "args": [
+        {},
+        "𐀀"
+      ]
+    },
+    {
+      "id": "digestValue/extended/1118",
+      "args": [
+        {},
+        "\ud800"
+      ]
+    },
+    {
+      "id": "digestValue/extended/1119",
+      "args": [
+        {},
+        "\udc00"
+      ]
+    },
+    {
+      "id": "digestValue/extended/1120",
+      "args": [
+        {},
+        0
+      ]
+    },
+    {
+      "id": "digestValue/extended/1121",
+      "args": [
+        {},
+        1
+      ]
+    },
+    {
+      "id": "digestValue/extended/1122",
+      "args": [
+        {},
+        -1
+      ]
+    },
+    {
+      "id": "digestValue/extended/1123",
+      "args": [
+        {},
+        9007199254740991
+      ]
+    },
+    {
+      "id": "digestValue/extended/1124",
+      "args": [
+        {},
+        -9007199254740991
+      ]
+    },
+    {
+      "id": "digestValue/extended/1125",
+      "args": [
+        {},
+        9007199254740992
+      ]
+    },
+    {
+      "id": "digestValue/extended/1126",
+      "args": [
+        {},
+        1.5
+      ]
+    },
+    {
+      "id": "digestValue/extended/1127",
+      "args": [
+        {},
+        {
+          "$fixture": "negative-zero"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/1128",
+      "args": [
+        {},
+        {
+          "$fixture": "nan"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/1129",
+      "args": [
+        {},
+        {
+          "$fixture": "infinity"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/1130",
+      "args": [
+        {},
+        {
+          "$fixture": "negative-infinity"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/1131",
+      "args": [
+        {},
+        {
+          "$fixture": "undefined"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/1132",
+      "args": [
+        {},
+        []
+      ]
+    },
+    {
+      "id": "digestValue/extended/1133",
+      "args": [
+        {},
+        [
+          1,
+          true
+        ]
+      ]
+    },
+    {
+      "id": "digestValue/extended/1134",
+      "args": [
+        {},
+        [
+          null,
+          "é"
+        ]
+      ]
+    },
+    {
+      "id": "digestValue/extended/1135",
+      "args": [
+        {},
+        {}
+      ]
+    },
+    {
+      "id": "digestValue/extended/1136",
+      "args": [
+        {},
+        {
+          "label": "é"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/1137",
+      "args": [
+        {},
+        {
+          "b": 2,
+          "a": 1
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/1138",
+      "args": [
+        {},
+        {
+          "é": 1,
+          "é": 2
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/1139",
+      "args": [
+        {},
+        {
+          "": 1,
+          "~x": 2
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/1140",
+      "args": [
+        {},
+        {
+          "value": {
+            "$fixture": "undefined"
+          }
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/1141",
+      "args": [
+        {},
+        {
+          "value": {
+            "$fixture": "negative-zero"
+          }
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/1142",
+      "args": [
+        {},
+        {
+          "$fixture": "bytes",
+          "hex": "6162"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/1143",
+      "args": [
+        {},
+        {
+          "$fixture": "cycle"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/1144",
+      "args": [
+        {},
+        "2026-11-18T12:34:56.1200+01:30"
+      ]
+    },
+    {
+      "id": "digestValue/extended/1145",
+      "args": [
+        {},
+        "0000-01-01T00:00:00Z"
+      ]
+    },
+    {
+      "id": "digestValue/extended/1146",
+      "args": [
+        {},
+        "9999-12-31T23:59:59-14:00"
+      ]
+    },
+    {
+      "id": "digestValue/extended/1147",
+      "args": [
+        [],
+        null
+      ]
+    },
+    {
+      "id": "digestValue/extended/1148",
+      "args": [
+        [],
+        false
+      ]
+    },
+    {
+      "id": "digestValue/extended/1149",
+      "args": [
+        [],
+        true
+      ]
+    },
+    {
+      "id": "digestValue/extended/1150",
+      "args": [
+        [],
+        ""
+      ]
+    },
+    {
+      "id": "digestValue/extended/1151",
+      "args": [
+        [],
+        "a"
+      ]
+    },
+    {
+      "id": "digestValue/extended/1152",
+      "args": [
+        [],
+        "é"
+      ]
+    },
+    {
+      "id": "digestValue/extended/1153",
+      "args": [
+        [],
+        "é"
+      ]
+    },
+    {
+      "id": "digestValue/extended/1154",
+      "args": [
+        [],
+        "𐀀"
+      ]
+    },
+    {
+      "id": "digestValue/extended/1155",
+      "args": [
+        [],
+        "\ud800"
+      ]
+    },
+    {
+      "id": "digestValue/extended/1156",
+      "args": [
+        [],
+        "\udc00"
+      ]
+    },
+    {
+      "id": "digestValue/extended/1157",
+      "args": [
+        [],
+        0
+      ]
+    },
+    {
+      "id": "digestValue/extended/1158",
+      "args": [
+        [],
+        1
+      ]
+    },
+    {
+      "id": "digestValue/extended/1159",
+      "args": [
+        [],
+        -1
+      ]
+    },
+    {
+      "id": "digestValue/extended/1160",
+      "args": [
+        [],
+        9007199254740991
+      ]
+    },
+    {
+      "id": "digestValue/extended/1161",
+      "args": [
+        [],
+        -9007199254740991
+      ]
+    },
+    {
+      "id": "digestValue/extended/1162",
+      "args": [
+        [],
+        9007199254740992
+      ]
+    },
+    {
+      "id": "digestValue/extended/1163",
+      "args": [
+        [],
+        1.5
+      ]
+    },
+    {
+      "id": "digestValue/extended/1164",
+      "args": [
+        [],
+        {
+          "$fixture": "negative-zero"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/1165",
+      "args": [
+        [],
+        {
+          "$fixture": "nan"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/1166",
+      "args": [
+        [],
+        {
+          "$fixture": "infinity"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/1167",
+      "args": [
+        [],
+        {
+          "$fixture": "negative-infinity"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/1168",
+      "args": [
+        [],
+        {
+          "$fixture": "undefined"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/1169",
+      "args": [
+        [],
+        []
+      ]
+    },
+    {
+      "id": "digestValue/extended/1170",
+      "args": [
+        [],
+        [
+          1,
+          true
+        ]
+      ]
+    },
+    {
+      "id": "digestValue/extended/1171",
+      "args": [
+        [],
+        [
+          null,
+          "é"
+        ]
+      ]
+    },
+    {
+      "id": "digestValue/extended/1172",
+      "args": [
+        [],
+        {}
+      ]
+    },
+    {
+      "id": "digestValue/extended/1173",
+      "args": [
+        [],
+        {
+          "label": "é"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/1174",
+      "args": [
+        [],
+        {
+          "b": 2,
+          "a": 1
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/1175",
+      "args": [
+        [],
+        {
+          "é": 1,
+          "é": 2
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/1176",
+      "args": [
+        [],
+        {
+          "": 1,
+          "~x": 2
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/1177",
+      "args": [
+        [],
+        {
+          "value": {
+            "$fixture": "undefined"
+          }
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/1178",
+      "args": [
+        [],
+        {
+          "value": {
+            "$fixture": "negative-zero"
+          }
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/1179",
+      "args": [
+        [],
+        {
+          "$fixture": "bytes",
+          "hex": "6162"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/1180",
+      "args": [
+        [],
+        {
+          "$fixture": "cycle"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/1181",
+      "args": [
+        [],
+        "2026-11-18T12:34:56.1200+01:30"
+      ]
+    },
+    {
+      "id": "digestValue/extended/1182",
+      "args": [
+        [],
+        "0000-01-01T00:00:00Z"
+      ]
+    },
+    {
+      "id": "digestValue/extended/1183",
+      "args": [
+        [],
+        "9999-12-31T23:59:59-14:00"
+      ]
+    },
+    {
+      "id": "digestValue/extended/1184",
+      "args": [
+        {
+          "toString": 42
+        },
+        null
+      ]
+    },
+    {
+      "id": "digestValue/extended/1185",
+      "args": [
+        {
+          "toString": 42
+        },
+        false
+      ]
+    },
+    {
+      "id": "digestValue/extended/1186",
+      "args": [
+        {
+          "toString": 42
+        },
+        true
+      ]
+    },
+    {
+      "id": "digestValue/extended/1187",
+      "args": [
+        {
+          "toString": 42
+        },
+        ""
+      ]
+    },
+    {
+      "id": "digestValue/extended/1188",
+      "args": [
+        {
+          "toString": 42
+        },
+        "a"
+      ]
+    },
+    {
+      "id": "digestValue/extended/1189",
+      "args": [
+        {
+          "toString": 42
+        },
+        "é"
+      ]
+    },
+    {
+      "id": "digestValue/extended/1190",
+      "args": [
+        {
+          "toString": 42
+        },
+        "é"
+      ]
+    },
+    {
+      "id": "digestValue/extended/1191",
+      "args": [
+        {
+          "toString": 42
+        },
+        "𐀀"
+      ]
+    },
+    {
+      "id": "digestValue/extended/1192",
+      "args": [
+        {
+          "toString": 42
+        },
+        "\ud800"
+      ]
+    },
+    {
+      "id": "digestValue/extended/1193",
+      "args": [
+        {
+          "toString": 42
+        },
+        "\udc00"
+      ]
+    },
+    {
+      "id": "digestValue/extended/1194",
+      "args": [
+        {
+          "toString": 42
+        },
+        0
+      ]
+    },
+    {
+      "id": "digestValue/extended/1195",
+      "args": [
+        {
+          "toString": 42
+        },
+        1
+      ]
+    },
+    {
+      "id": "digestValue/extended/1196",
+      "args": [
+        {
+          "toString": 42
+        },
+        -1
+      ]
+    },
+    {
+      "id": "digestValue/extended/1197",
+      "args": [
+        {
+          "toString": 42
+        },
+        9007199254740991
+      ]
+    },
+    {
+      "id": "digestValue/extended/1198",
+      "args": [
+        {
+          "toString": 42
+        },
+        -9007199254740991
+      ]
+    },
+    {
+      "id": "digestValue/extended/1199",
+      "args": [
+        {
+          "toString": 42
+        },
+        9007199254740992
+      ]
+    },
+    {
+      "id": "digestValue/extended/1200",
+      "args": [
+        {
+          "toString": 42
+        },
+        1.5
+      ]
+    },
+    {
+      "id": "digestValue/extended/1201",
+      "args": [
+        {
+          "toString": 42
+        },
+        {
+          "$fixture": "negative-zero"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/1202",
+      "args": [
+        {
+          "toString": 42
+        },
+        {
+          "$fixture": "nan"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/1203",
+      "args": [
+        {
+          "toString": 42
+        },
+        {
+          "$fixture": "infinity"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/1204",
+      "args": [
+        {
+          "toString": 42
+        },
+        {
+          "$fixture": "negative-infinity"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/1205",
+      "args": [
+        {
+          "toString": 42
+        },
+        {
+          "$fixture": "undefined"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/1206",
+      "args": [
+        {
+          "toString": 42
+        },
+        []
+      ]
+    },
+    {
+      "id": "digestValue/extended/1207",
+      "args": [
+        {
+          "toString": 42
+        },
+        [
+          1,
+          true
+        ]
+      ]
+    },
+    {
+      "id": "digestValue/extended/1208",
+      "args": [
+        {
+          "toString": 42
+        },
+        [
+          null,
+          "é"
+        ]
+      ]
+    },
+    {
+      "id": "digestValue/extended/1209",
+      "args": [
+        {
+          "toString": 42
+        },
+        {}
+      ]
+    },
+    {
+      "id": "digestValue/extended/1210",
+      "args": [
+        {
+          "toString": 42
+        },
+        {
+          "label": "é"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/1211",
+      "args": [
+        {
+          "toString": 42
+        },
+        {
+          "b": 2,
+          "a": 1
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/1212",
+      "args": [
+        {
+          "toString": 42
+        },
+        {
+          "é": 1,
+          "é": 2
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/1213",
+      "args": [
+        {
+          "toString": 42
+        },
+        {
+          "": 1,
+          "~x": 2
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/1214",
+      "args": [
+        {
+          "toString": 42
+        },
+        {
+          "value": {
+            "$fixture": "undefined"
+          }
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/1215",
+      "args": [
+        {
+          "toString": 42
+        },
+        {
+          "value": {
+            "$fixture": "negative-zero"
+          }
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/1216",
+      "args": [
+        {
+          "toString": 42
+        },
+        {
+          "$fixture": "bytes",
+          "hex": "6162"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/1217",
+      "args": [
+        {
+          "toString": 42
+        },
+        {
+          "$fixture": "cycle"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/1218",
+      "args": [
+        {
+          "toString": 42
+        },
+        "2026-11-18T12:34:56.1200+01:30"
+      ]
+    },
+    {
+      "id": "digestValue/extended/1219",
+      "args": [
+        {
+          "toString": 42
+        },
+        "0000-01-01T00:00:00Z"
+      ]
+    },
+    {
+      "id": "digestValue/extended/1220",
+      "args": [
+        {
+          "toString": 42
+        },
+        "9999-12-31T23:59:59-14:00"
+      ]
+    },
+    {
+      "id": "digestValue/extended/1221",
+      "args": []
+    },
+    {
+      "id": "digestValue/extended/1222",
+      "args": [
+        "x"
+      ]
+    },
+    {
+      "id": "digestValue/extended/1223",
+      "args": [
+        {
+          "$fixture": "undefined"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/1224",
+      "args": [
+        null
+      ]
+    },
+    {
+      "id": "digestValue/extended/1225",
+      "args": [
+        "x",
+        null,
+        "ignored"
+      ]
+    },
+    {
+      "id": "digestValue/extended/1226",
+      "args": [
+        "x",
+        {},
+        {
+          "$fixture": "cycle"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/1227",
+      "args": [
+        "depth",
+        {
+          "$fixture": "depth",
+          "count": 16,
+          "leaf": "x"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/1228",
+      "args": [
+        {
+          "$fixture": "bytes",
+          "hex": "00ff"
+        },
+        {
+          "$fixture": "depth",
+          "count": 16,
+          "leaf": "é"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/1229",
+      "args": [
+        "depth",
+        {
+          "$fixture": "depth",
+          "count": 64,
+          "leaf": "x"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/1230",
+      "args": [
+        {
+          "$fixture": "bytes",
+          "hex": "00ff"
+        },
+        {
+          "$fixture": "depth",
+          "count": 64,
+          "leaf": "é"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/1231",
+      "args": [
+        "depth",
+        {
+          "$fixture": "depth",
+          "count": 128,
+          "leaf": "x"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/1232",
+      "args": [
+        {
+          "$fixture": "bytes",
+          "hex": "00ff"
+        },
+        {
+          "$fixture": "depth",
+          "count": 128,
+          "leaf": "é"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/1233",
+      "args": [
+        "depth",
+        {
+          "$fixture": "depth",
+          "count": 256,
+          "leaf": "x"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/1234",
+      "args": [
+        {
+          "$fixture": "bytes",
+          "hex": "00ff"
+        },
+        {
+          "$fixture": "depth",
+          "count": 256,
+          "leaf": "é"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/1235",
+      "args": [
+        "depth",
+        {
+          "$fixture": "depth",
+          "count": 1024,
+          "leaf": "x"
+        }
+      ]
+    },
+    {
+      "id": "digestValue/extended/1236",
+      "args": [
+        {
+          "$fixture": "bytes",
+          "hex": "00ff"
+        },
+        {
+          "$fixture": "depth",
+          "count": 1024,
+          "leaf": "é"
+        }
+      ]
+    }
+  ]
+}
