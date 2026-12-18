@@ -193,6 +193,14 @@ async def replay(data):
 
 
 class YamlFileApiTests(unittest.TestCase):
+    def test_unicode_separator_in_existing_quoted_file_value(self):
+        value = "sample\u2028--- string"
+        source = 'format: "unknown"\nname: "' + value + '"\n'
+        actual = asyncio.run(run_case({"path": "input.yaml", "entries": [{"path": "input.yaml", "source": source}]}, {}))
+        self.assertEqual(actual["result"], {"ok": True, "logical": logical_nodes({"format": "unknown", "name": value})})
+        self.assertEqual(actual["before"], actual["after"])
+        self.assertEqual(actual["readAttempts"], ["$ROOT/input.yaml"])
+
     def test_explicit_omissions_observed_during_additional_review(self):
         # These ten original-API observations were collected separately after
         # the first implementation. They do not change the frozen 5045 cohort.
