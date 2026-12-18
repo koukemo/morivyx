@@ -6,6 +6,9 @@ description: 標準機能だけを使う47個の単一ファイルと1パッケ�
 
 # Pythonの中核実装
 
+[YAMLのバイト列から本文を取り出す手順](../../docs/tutorials/python-yaml-source-decode.md)では、`yaml_authoring.decode_yaml_source` を使います。
+ファイルを作成せずに、本文または拒否の理由を確認できます。
+
 [保存前の提案を比較する手順](../../docs/tutorials/python-proposal-review-file-api.md)では、`proposal_review_api.prepare_proposal_review`を使います。
 正本のパスと提案から、操作ごとの前後と意味差分を読み取り専用で計算します。
 

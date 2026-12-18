@@ -626,6 +626,36 @@ def _file_failure(code, path):
     raise ValidationError(code, path)
 
 
+# JavaScript's multiline anchors also treat U+2028 and U+2029 as line breaks.
+_SOURCE_DOCUMENT_MARKER = re.compile(
+    r"(?:\A|(?<=[\r\n\u2028\u2029]))(?:%|(?:---|\.\.\.)(?=[ \t\r\n\u2028\u2029]|\Z))"
+)
+
+
+def _decode_yaml_text(source, path):
+    try:
+        text = source.decode("utf-8", errors="strict")
+    except UnicodeError:
+        _file_failure("PACKAGE_AUTHORING_PROFILE_INVALID", path)
+    if (text.startswith("\ufeff") or "\r" in text or "\t" in text or
+            re.search(r"[\x00-\x08\x0b\x0c\x0e-\x1f]", text) or not text.endswith("\n") or
+            re.search(r"\n *\n$", text)):
+        _file_failure("PACKAGE_AUTHORING_PROFILE_INVALID", path)
+    return text
+
+
+def decode_yaml_source(source, path):
+    """Return decoded YAML source text with diagnostics at the supplied path."""
+    if type(source) is not bytes:
+        raise TypeError("source must be bytes")
+    if type(path) is not str:
+        raise TypeError("path must be a string")
+    text = _decode_yaml_text(source, path)
+    if _SOURCE_DOCUMENT_MARKER.search(text):
+        _file_failure("PACKAGE_AUTHORING_PROFILE_INVALID", path)
+    return text
+
+
 def _read_record_file(path, required=True):
     _file_path(path)
     try:
@@ -636,13 +666,8 @@ def _read_record_file(path, required=True):
             if not required:
                 return None
             _file_failure("PACKAGE_FILE_MISSING", path)
-        try:
-            text = source.decode("utf-8", errors="strict")
-        except UnicodeError:
-            _file_failure("PACKAGE_AUTHORING_PROFILE_INVALID", path)
-        if (text.startswith("\ufeff") or "\r" in text or "\t" in text or
-                re.search(r"[\x00-\x08\x0b\x0c\x0e-\x1f]", text) or not text.endswith("\n") or
-                re.search(r"\n *\n$", text) or re.search(r"^(?:%.*|---(?:[ \t]|$)|\.\.\.(?:[ \t]|$))", text, re.M)):
+        text = _decode_yaml_text(source, path)
+        if re.search(r"^(?:%.*|---(?:[ \t]|$)|\.\.\.(?:[ \t]|$))", text, re.M):
             _file_failure("PACKAGE_AUTHORING_PROFILE_INVALID", path)
         try:
             return _file_check_profile(_file_parse_yaml(text))
