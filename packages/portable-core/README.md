@@ -1,7 +1,7 @@
 ---
 type: Independent Implementation Guide
 title: Pythonの中核実装
-description: Pythonの標準機能を使う47個の単一ファイルと2パッケージで、記録の検査、保存、取込と診断を行う手順を示す。
+description: Pythonの標準機能を使う47個の単一ファイルと4パッケージで、記録の検査、保存、取込と診断を行う手順を示す。
 ---
 
 # Pythonの中核実装
@@ -16,6 +16,7 @@ description: Pythonの標準機能を使う47個の単一ファイルと2パッ�
 固定した1,945例で戻り値、例外と呼出前後の共通項目を照合します。
 [検査値計算の実行例](../../docs/tutorials/python-digest-value-api.md)では、文字列とバイト列の接頭辞を使います。
 [報告を正規化する実行例](../../docs/tutorials/python-report-canonical-api.md)では、報告4入口の戻り値と拒否を確認できます。
+[Pythonでグラフ制約と変更履歴の診断を試す手順](../../docs/tutorials/python-graph-diagnostics.md)では、制約と変更履歴の診断を別々に確認できます。
 [Pythonで判断要求の検査を試す手順](../../docs/tutorials/python-decision-request-checks.md)では、保存前に要求の誤りを確認できます。
 
 [判断を新しい正本へ保存する手順](../../docs/tutorials/python-decision-package-file-api.md)では、作成と改訂をファイルから直接実行します。
