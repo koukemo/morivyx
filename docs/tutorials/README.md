@@ -18,6 +18,7 @@ description: 判断の保存、Schemaの移行、正本の出力と復元及びP
 | 文字列、差分と診断を比較し、Schemaのキーと例外を扱う | [Pythonの補助5入口](python-core-helper-api.md)を直接呼ぶ。固定1,945例と未確認の範囲も確認する |
 | 任意の接頭辞と論理値から検査値を求める | [Pythonの検査値計算](python-digest-value-api.md)で文字列とバイト列の接頭辞を試す |
 | 報告の正規化文字列を取得する | [Pythonで報告を正規化する手順](python-report-canonical-api.md)で4入口の出力を試す |
+| YAML論理値の正規化 | [PythonでYAML論理値の正規化を試す手順](python-yaml-logical-values.md) |
 | グラフ制約と変更履歴の診断 | [Pythonでグラフ制約と変更履歴の診断を試す手順](python-graph-diagnostics.md) |
 | 判断要求の検査 | [Pythonで判断要求の検査を試す手順](python-decision-request-checks.md) |
 | 深い拡張値を通常設定で保存して読み直す | [Node.jsで深いYAMLを扱う](yaml-runtime-repair.md)。旧資料と修正版のソースを分けて全件比較する |
