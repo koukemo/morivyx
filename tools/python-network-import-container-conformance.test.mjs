@@ -6,7 +6,7 @@ import { access, cp, lstat, mkdir, mkdtemp, readFile, readdir, realpath, rm, sym
 import { tmpdir } from "node:os";
 import { basename, dirname, join, resolve } from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
-import test from "node:test";
+import test, { mock } from "node:test";
 import { edit } from "./python-plugin-container-conformance.test.mjs";
 
 export const sha = bytes => createHash("sha256").update(bytes).digest("hex");
@@ -14,6 +14,8 @@ export const NETWORK_CONTAINER_PIN = "152d6a27d5df5c0618e9f1630d522a2f0c8b4b36a3
 const copy = structuredClone;
 const bytesSummary = bytes => ({ bytes: bytes.length, sha256: sha(bytes) });
 const NativeDate = Date;
+const nativeSetTimeout = setTimeout;
+const SHORT_DEADLINE_SUCCESS = "limits/figma-timeoutMs-6";
 function normalize(value, root, nonce, staging) {
   if (typeof value === "string") {
     let out = value.replaceAll(root, "ROOT");
@@ -59,7 +61,7 @@ function foreign(value, spec, state) {
 }
 
 // Only actual root paths, engine nonces and staging names are replaced. Clock values are deliberately controlled.
-export async function nodeNetworkCase(entry, fixture) {
+export async function nodeNetworkCase(entry, fixture, { beforeFirstEngineReply, useNativeDeadline = false } = {}) {
   const spec = JSON.parse(entry.inputText), provider = spec.provider ?? "figma";
   const { runNetworkImportContainer } = await import("../packages/kernel/src/network-import-container.js");
   const convert = await import("../packages/kernel/src/network-import-conversion.js");
@@ -133,6 +135,7 @@ export async function nodeNetworkCase(entry, fixture) {
     calls.push({ args: copy(args), settings: { timeoutMs: settings.timeoutMs, maxOutputBytes: settings.maxOutputBytes,
       signalPresent: settings.signal !== undefined, signalAborted: settings.signal?.aborted ?? null,
       ...(Object.hasOwn(settings, "input") ? { inputBytes: Buffer.byteLength(settings.input), inputSha256: sha(settings.input) } : {}) } });
+    if (calls.length === 1 && beforeFirstEngineReply) await beforeFirstEngineReply();
     // Capture the actual engine name and staging path even when create itself throws.
     if (args[1] === "create") {
       staged = args[args.indexOf("--mount") + 1].match(/source=([^,]+)/u)[1];
@@ -212,6 +215,10 @@ export async function nodeNetworkCase(entry, fixture) {
     if (spec.abortPhase === "before") controller.abort();
     inputBefore = spec.foreign ? null : JSON.stringify(input);
     before = await tree(productRoot);
+    // The successful fixed case holds its logical clock still through the mocked fetch and engine.
+    // Keep wall time from advancing its deadline while owned asynchronous file operations run.
+    const controlDeadline = entry.id === SHORT_DEADLINE_SUCCESS && !useNativeDeadline;
+    if (controlDeadline) mock.timers.enable({ apis: ["setTimeout"] });
     try {
       const pending = runNetworkImportContainer(input, options);
       if (spec.mutateAfterCall) {
@@ -225,6 +232,7 @@ export async function nodeNetworkCase(entry, fixture) {
       outcome = { kind: "return", value: await pending };
     }
     catch (error) { outcome = diagnostic(error); }
+    finally { if (controlDeadline) mock.timers.reset(); }
     const after = await tree(productRoot), staging = staged ? basename(dirname(staged)) : null;
     return { output: normalize({ ...outcome, inputUnchanged: inputBefore === null ? null : JSON.stringify(input) === inputBefore,
       foreignCalls: state.foreignCalls, fetches, calls, cancels: state.cancels, releases: state.releases,
@@ -289,7 +297,7 @@ if (main && process.argv.includes("--node-replay")) {
     }
   }
   test("Python reproduces every network framing and acquisition-to-container outcome", async () => {
-    assert.match(runPython(["-m", "unittest", "test_network_import_container"]).stderr, /Ran 7 tests/);
+    assert.match(runPython(["-m", "unittest", "test_network_import_container"]).stderr, /Ran 9 tests/);
     await verifyReplay(runPython(["test_network_import_container.py", "--replay"]).stdout);
   });
   test("47 public production modules reproduce the frozen exchange without Node or Git", async () => {
@@ -314,6 +322,25 @@ if (main && process.argv.includes("--node-replay")) {
     const child = spawnSync(process.execPath, [fileURLToPath(import.meta.url), "--node-replay"], { encoding: "utf8", timeout: 60000, maxBuffer: 1024 * 1024 });
     assert.equal(child.error, undefined); assert.equal(child.status, 0, child.stderr);
     assert.deepEqual(JSON.parse(child.stdout), { valid: true, count: 554 });
+  });
+  if (hasNodeSource) test("the fixed 20 ms success depends on logical time, while a native deadline can expire", async () => {
+    const fixture = JSON.parse(await readFile(join(core, "fixtures/network-import-container-vectors.json")));
+    const entry = fixture.cases.find(row => row.id === SHORT_DEADLINE_SUCCESS);
+    assert.ok(entry);
+    let wallDelay = 0;
+    const beforeFirstEngineReply = async () => {
+      const started = performance.now();
+      await new Promise(resolve => nativeSetTimeout(resolve, 60));
+      wallDelay = performance.now() - started;
+    };
+    const controlled = await nodeNetworkCase(entry, fixture, { beforeFirstEngineReply });
+    assert.ok(wallDelay > 20);
+    assert.equal(controlled.output.calls.length, 7);
+    assert.deepEqual(controlled.output, entry.expected);
+
+    const native = await nodeNetworkCase(entry, fixture, { beforeFirstEngineReply, useNativeDeadline: true });
+    assert.equal(native.output.kind, "throw");
+    assert.equal(native.output.code, "NETWORK_IMPORT_TIMEOUT");
   });
   if (hasNodeSource) test("additional clock and native byte boundaries preserve original outcomes", async () => {
     const fixture = JSON.parse(await readFile(join(core, "fixtures/network-import-container-vectors.json")));

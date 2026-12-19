@@ -2,6 +2,7 @@
 
 import asyncio
 import copy
+from contextlib import nullcontext
 import hashlib
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 import json
@@ -25,6 +26,9 @@ from plugin_runtime import _json_text
 from schema_validation import ValidationError
 
 PIN = "152d6a27d5df5c0618e9f1630d522a2f0c8b4b36a32b8defcd3014762976b843"
+SHORT_FETCH_CANCEL_CASES = ("limits/figma-timeoutMs-5", "grant/acquisition-timeoutMs-1", "grant/execution-timeoutMs-1")
+SHORT_DEADLINE_SUCCESS = "limits/figma-timeoutMs-6"
+FIXTURE_DEADLINES_MS = {**dict.fromkeys(SHORT_FETCH_CANCEL_CASES, 1), SHORT_DEADLINE_SUCCESS: 20}
 
 
 def sha(value):
@@ -98,8 +102,36 @@ class HostError(Exception):
     pass
 
 
-async def run_case(entry, vectors, controls=None):
+def short_deadline_on_fixture_clock(state, timeout_ms, expire_before_fetch):
+    loop = asyncio.get_running_loop()
+    schedule = loop.call_later
+
+    def call_later(delay, callback, *args, context=None):
+        if delay != timeout_ms / 1000:
+            return schedule(delay, callback, *args, context=context)
+        expires_at = state["clock"] + timeout_ms
+        if expire_before_fetch and args == ("TIMEOUT",) and getattr(callback, "__module__", None) == net.__name__:
+            def expire():
+                state["clock"] = expires_at
+                callback(*args)
+
+            return loop.call_soon(expire, context=context)
+        # Keep the deadline on the fixed fixture clock while the mocked
+        # acquisition and engine complete or the fetch signals cancellation.
+        return asyncio.TimerHandle(expires_at / 1000, callback, args, loop, context)
+
+    return patch.object(loop, "call_later", call_later)
+
+
+async def run_case(entry, vectors, controls=None, *, expire_before_fetch=False, use_native_deadline=False,
+                   before_first_engine_reply=None):
     spec = json.loads(entry["inputText"])
+    fixture_ms = FIXTURE_DEADLINES_MS.get(entry["id"]) if controls is None and not use_native_deadline else None
+    assert not expire_before_fetch or fixture_ms == 1
+    if fixture_ms == 1:
+        assert spec.get("abortPhase") == "fetch" and not spec.get("advanceMs")
+    if fixture_ms == 20:
+        assert not spec.get("abortPhase") and not spec.get("advanceMs")
     provider = spec.get("provider", "figma")
     original = vectors["providers"][provider]
     outer = os.path.realpath(tempfile.mkdtemp(prefix="morivyx-network-case-"))
@@ -225,6 +257,8 @@ async def run_case(entry, vectors, controls=None):
         if "input" in settings:
             recorded.update(inputBytes=len(settings["input"].encode("utf-8")), inputSha256=sha(settings["input"]))
         calls.append({"args": copy.deepcopy(args), "settings": recorded})
+        if len(calls) == 1 and before_first_engine_reply is not None:
+            await before_first_engine_reply()
         if args[1] == "create":
             state["staged"] = re.search(r"source=([^,]+)", args[args.index("--mount") + 1])[1]
             state["nonce"] = args[args.index("--label") + 1].split("=")[1]
@@ -280,9 +314,13 @@ async def run_case(entry, vectors, controls=None):
         raise AssertionError("unexpected owned engine operation")
 
     try:
+        deadline_clock = (
+            short_deadline_on_fixture_clock(state, fixture_ms, expire_before_fetch)
+            if fixture_ms is not None else nullcontext()
+        )
         with patch.object(tempfile, "tempdir", product_root), patch.object(net, "_now_ms", lambda: state["clock"]), \
              patch.object(net, "_now", lambda: vectors["time"]), \
-             patch.object(plugin_container, "time", SimpleNamespace(monotonic=lambda: state["clock"] / 1000)):
+             patch.object(plugin_container, "time", SimpleNamespace(monotonic=lambda: state["clock"] / 1000)), deadline_clock:
             operation = spec.get("operation")
             if operation in ("pack", "read", "convert"):
                 rows = [{"path": row["path"], "bytes": b"x" * row["length"] if "length" in row else row.get("text", "").encode("utf-8")}
@@ -346,7 +384,8 @@ async def run_case(entry, vectors, controls=None):
                     def replaced(*_args):
                         raise HostError("replaced host adapter")
                     options.update(fetchImpl=replaced, transport=replaced, now=lambda: "invalid")
-                outcome = {"kind": "return", "value": await pending}
+                result = await asyncio.wait_for(pending, timeout=5) if fixture_ms is not None else await pending
+                outcome = {"kind": "return", "value": result}
             except Exception as error:
                 outcome = diagnostic(error)
             # Best-effort cancellation microtasks are part of the observed settlement.
@@ -381,6 +420,37 @@ class NetworkContainerTests(unittest.TestCase):
         for row, entry in zip(rows, vectors["cases"]):
             with self.subTest(case=entry["id"]):
                 self.assertEqual(row["outcome"], entry["expected"])
+
+    def test_short_deadline_can_expire_before_fixture_fetch(self):
+        vectors = fixture()
+        by_id = {entry["id"]: entry for entry in vectors["cases"]}
+        for case_id in SHORT_FETCH_CANCEL_CASES:
+            with self.subTest(case=case_id):
+                entry = by_id[case_id]
+                expected = {**entry["expected"], "code": "NETWORK_IMPORT_TIMEOUT", "fetches": [], "cancels": 0}
+                result = asyncio.run(run_case(entry, vectors, expire_before_fetch=True))
+                self.assertEqual(result, expected)
+
+    def test_short_success_uses_fixture_clock_while_native_deadline_can_expire(self):
+        vectors = fixture()
+        entry = next(row for row in vectors["cases"] if row["id"] == SHORT_DEADLINE_SUCCESS)
+        delays = []
+
+        async def before_first_engine_reply():
+            loop = asyncio.get_running_loop()
+            started = loop.time()
+            await asyncio.sleep(0.06)
+            delays.append(loop.time() - started)
+
+        controlled = asyncio.run(run_case(entry, vectors, before_first_engine_reply=before_first_engine_reply))
+        self.assertGreater(delays[0], 0.02)
+        self.assertEqual(len(controlled["calls"]), 7)
+        self.assertEqual(controlled, entry["expected"])
+
+        native = asyncio.run(run_case(entry, vectors, use_native_deadline=True,
+                                      before_first_engine_reply=before_first_engine_reply))
+        self.assertEqual(native["kind"], "throw")
+        self.assertEqual(native["code"], "NETWORK_IMPORT_TIMEOUT")
 
     def test_owned_local_connection_full_exchange_and_short_read(self):
         vectors = fixture()
