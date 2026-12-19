@@ -15,6 +15,7 @@ Node.jsのKernel、Pythonの独立した中核、Coreの仕様と適合検査を
 [Pythonの比較と診断の補助5入口](docs/tutorials/python-core-helper-api.md)では、既存モジュールから呼び出す実行例と、固定資料を使う確認方法を説明します。
 [Pythonの検査値計算](docs/tutorials/python-digest-value-api.md)では、任意の接頭辞と論理値から検査値を求めます。
 [Pythonで報告を正規化する手順](docs/tutorials/python-report-canonical-api.md)では、意味差分など4入口の使い方を説明します。
+[PythonでYAML論理値の正規化を試す手順](docs/tutorials/python-yaml-logical-values.md)では、項目名の衝突と循環参照を区別できます。
 [Pythonでグラフ制約と変更履歴の診断を試す手順](docs/tutorials/python-graph-diagnostics.md)では、制約と変更履歴の診断を別々に確認できます。
 [Pythonで判断要求の検査を試す手順](docs/tutorials/python-decision-request-checks.md)では、保存前に要求の誤りを確認できます。
 
