@@ -168,14 +168,32 @@ async def observe(row):
         shutil.rmtree(directory)
 
 
-async def main():
-    vectors = json.load(sys.stdin)
+async def main(progress=None):
+    def mark(stage):
+        if progress is not None:
+            progress.write((stage + "\n").encode("ascii"))
+
+    mark("ready")
+    text = sys.stdin.read()
+    mark("received")
+    vectors = json.loads(text)
+    del text
+    mark("decoded")
     observations = []
-    for row in vectors["cases"]:
+    for index, row in enumerate(vectors["cases"], 1):
         observations.append(await observe(row))
+        mark(f"observed-{index}")
+    mark("writing")
     json.dump({"format": "morivyx.proposal-review-file-api-observations/1", "observations": observations}, sys.stdout, ensure_ascii=False, indent=2)
     sys.stdout.write("\n")
+    if progress is not None:
+        sys.stdout.flush()
+        mark("flushed")
 
 
 if __name__ == "__main__":
-    asyncio.run(main())
+    if sys.argv[1:] == ["--progress"]:
+        with open("progress.log", "xb", buffering=0) as progress:
+            asyncio.run(main(progress))
+    else:
+        asyncio.run(main())

@@ -62,7 +62,31 @@ test("published Node replays every frozen proposal observation", async () => {
   assert.deepEqual(await observe(vectors), expected);
 });
 
-async function pythonObservations(inputVectors) {
+const referenceStages = ["ready", "received", "decoded",
+  ...vectors.cases.map((_, index) => "observed-" + (index + 1)), "writing", "flushed"];
+
+function lastCompleted(text) {
+  let last = "no confirmed stage";
+  for (const stage of referenceStages) {
+    if (!text.startsWith(stage + "\n")) break;
+    last = stage;
+    text = text.slice(stage.length + 1);
+  }
+  return last;
+}
+
+test("reference progress stops at the first incomplete or unexpected marker", () => {
+  const prefix = "ready\nreceived\ndecoded\n";
+  assert.equal(lastCompleted(""), "no confirmed stage");
+  assert.equal(lastCompleted("ready\nreceived"), "ready");
+  assert.equal(lastCompleted(prefix + "unexpected text\nobserved-1\n"), "decoded");
+  assert.equal(lastCompleted(prefix + "observed-2\n"), "decoded");
+  const rows = vectors.cases.map((_, index) => "observed-" + (index + 1) + "\n").join("");
+  assert.equal(lastCompleted(prefix + rows + "writing\nflushed"), "writing");
+  assert.equal(lastCompleted(prefix + rows + "writing\nflushed\n"), "flushed");
+});
+
+async function pythonObservations(inputVectors, trace) {
   const temporary = await mkdtemp(join(tmpdir(), "morivyx-proposal-hermetic-"));
   try {
     const core = join(temporary, "core"); await mkdir(core);
@@ -77,16 +101,29 @@ async function pythonObservations(inputVectors) {
     const interpreter = spawnSync(requested, ["-B", "-c", "import sys;assert sys.version_info >= (3,14);print(sys.executable)"], { encoding: "utf8" });
     assert.equal(interpreter.status, 0, interpreter.stderr || `Python 3.14 or later required: ${requested}`);
     const executable = interpreter.stdout.trim();
-    const result = spawnSync(executable, ["-B", driver], { cwd: temporary, input: JSON.stringify(inputVectors),
+    const args = ["-B", driver];
+    if (trace) args.push("--progress");
+    const result = spawnSync(executable, args, { cwd: temporary, input: JSON.stringify(inputVectors),
+      ...(trace ? { timeout: 30_000, killSignal: "SIGKILL" } : {}),
       env: { PATH: "/nonexistent", LANG: "C.UTF-8", PYTHONPATH: core, PYTHONNOUSERSITE: "1", PYTHONDONTWRITEBYTECODE: "1" }, encoding: "utf8", maxBuffer: 32 * 1024 * 1024 });
-    assert.equal(result.status, 0, result.stderr);
-    assert.equal(result.stderr, "");
+    if (trace) {
+      const log = await readFile(join(temporary, "progress.log"), "utf8").catch(() => "");
+      const last = lastCompleted(log);
+      trace.diagnostic("proposal reference progress: " + last);
+      if (result.error?.code === "ETIMEDOUT") assert.fail("proposal reference timed out after 30000 ms");
+      assert.equal(result.status, 0, "proposal reference failed");
+      assert.ok(!result.stderr, "unexpected proposal reference diagnostics");
+      assert.equal(last, "flushed");
+    } else {
+      assert.equal(result.status, 0, result.stderr);
+      assert.equal(result.stderr, "");
+    }
     return JSON.parse(result.stdout);
   } finally { await rm(temporary, { recursive: true, force: true }); }
 }
 
-test("Python proposal file API matches all fields with only 47 public modules and its package", async () => {
-  assert.deepEqual(await pythonObservations(vectors), expected);
+test("Python proposal file API matches all fields with only 47 public modules and its package", async t => {
+  assert.deepEqual(await pythonObservations(vectors, t), expected);
 });
 
 export function supplementaryVectors() {
