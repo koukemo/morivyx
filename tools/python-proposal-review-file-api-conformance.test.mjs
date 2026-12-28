@@ -62,12 +62,11 @@ test("published Node replays every frozen proposal observation", async () => {
   assert.deepEqual(await observe(vectors), expected);
 });
 
-const referenceStages = ["ready", "received", "decoded",
-  ...vectors.cases.map((_, index) => "observed-" + (index + 1)), "writing", "flushed"];
-
-function lastCompleted(text) {
+function lastCompleted(text, cases = vectors.cases) {
+  const stages = ["ready", "received", "decoded",
+    ...cases.map((_, index) => "observed-" + (index + 1)), "writing", "flushed"];
   let last = "no confirmed stage";
-  for (const stage of referenceStages) {
+  for (const stage of stages) {
     if (!text.startsWith(stage + "\n")) break;
     last = stage;
     text = text.slice(stage.length + 1);
@@ -84,9 +83,15 @@ test("reference progress stops at the first incomplete or unexpected marker", ()
   const rows = vectors.cases.map((_, index) => "observed-" + (index + 1) + "\n").join("");
   assert.equal(lastCompleted(prefix + rows + "writing\nflushed"), "writing");
   assert.equal(lastCompleted(prefix + rows + "writing\nflushed\n"), "flushed");
+  for (const cases of [supplementaryVectors().cases, vectors.cases.slice(0, 4)]) {
+    const log = prefix + cases.map((_, i) => "observed-" + (i + 1) + "\n").join("");
+    assert.equal(lastCompleted(log + "writing", cases), "observed-" + cases.length);
+    assert.equal(lastCompleted(log + "unexpected\nwriting\n", cases), "observed-" + cases.length);
+    assert.equal(lastCompleted(log + "writing\nflushed\n", cases), "flushed");
+  }
 });
 
-async function pythonObservations(inputVectors, trace) {
+async function pythonObservations(inputVectors, trace, label = "reference") {
   const temporary = await mkdtemp(join(tmpdir(), "morivyx-proposal-hermetic-"));
   try {
     const core = join(temporary, "core"); await mkdir(core);
@@ -108,10 +113,10 @@ async function pythonObservations(inputVectors, trace) {
       env: { PATH: "/nonexistent", LANG: "C.UTF-8", PYTHONPATH: core, PYTHONNOUSERSITE: "1", PYTHONDONTWRITEBYTECODE: "1" }, encoding: "utf8", maxBuffer: 32 * 1024 * 1024 });
     if (trace) {
       const log = await readFile(join(temporary, "progress.log"), "utf8").catch(() => "");
-      const last = lastCompleted(log);
-      trace.diagnostic("proposal reference progress: " + last);
-      if (result.error?.code === "ETIMEDOUT") assert.fail("proposal reference timed out after 30000 ms");
-      assert.equal(result.status, 0, "proposal reference failed");
+      const last = lastCompleted(log, inputVectors.cases);
+      trace.diagnostic("proposal " + label + " progress: " + last);
+      if (result.error?.code === "ETIMEDOUT") assert.fail("proposal " + label + " timed out after 30000 ms");
+      assert.equal(result.status, 0, "proposal " + label + " failed");
       assert.ok(!result.stderr, "unexpected proposal reference diagnostics");
       assert.equal(last, "flushed");
     } else {
@@ -176,7 +181,7 @@ export function supplementaryVectors() {
 test("supplementary differential cases retain complete diagnostics and filesystem order", async t => {
   const supplementary = supplementaryVectors();
   t.diagnostic(`${supplementary.cases.length} post-implementation differential cases; separate from the frozen 139-case oracle`);
-  const reference = await observe(supplementary), actual = await pythonObservations(supplementary);
+  const reference = await observe(supplementary), actual = await pythonObservations(supplementary, t, "supplementary");
   const differences = reference.observations.flatMap((row, i) => {
     try { assert.deepEqual(actual.observations[i], row); return []; }
     catch { return [{ name: row.name, expected: row.threw ?? row.returned, actual: actual.observations[i].threw ?? actual.observations[i].returned }]; }
@@ -200,7 +205,7 @@ test("resulting revision diagnostics distinguish boundary conflicts from record 
   row.input.resultingRevision.parentRevision = row.input.changeSet.baseRevision;
   cases.push(row);
   const input = { format: vectors.format, provenance: "Post-implementation revision diagnostics; original frozen oracle remains unchanged", cases };
-  const reference = await observe(input), actual = await pythonObservations(input);
+  const reference = await observe(input), actual = await pythonObservations(input, t, "revision");
   t.diagnostic("4 additional post-implementation revision-record cases");
   assert.deepEqual(actual, reference);
 });
